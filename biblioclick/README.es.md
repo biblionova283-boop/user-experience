@@ -45,10 +45,12 @@ Solo lo que registran las fuentes; no se infiere nada.
 - ● Portada pública con 8 entradas por facultad y 2 rutas complementarias (multidisciplinar y posgrados).
 - ● Guía de búsqueda con los operadores AND, OR, NOT y ayuda opcional de ecuación de búsqueda.
 - ● Los recursos suscritos se alcanzan con cuenta institucional (acceso restringido).
+- ● El código fuente de la página pública muestra un sitio WordPress con el tema Divi y secciones de Elementor, incluidos 6 widgets HTML, con CSS en línea (13 bloques de estilo) y JavaScript (33 etiquetas de script), leído el 3 de diciembre de 2026 sin iniciar sesión.
+- ◐ Según quien lo gestiona, las páginas llevan HTML, CSS y JavaScript propios que se ven desde el editor de WordPress; el editor no se abrió en esta revisión.
 
 **Aún sin documentar, por confirmar con quien lo gestiona:**
 
-- ◌ Sobre qué está construido el sitio y cómo se mantienen las páginas por facultad
+- ◌ Cómo se mantienen las páginas por facultad y las listas de recursos
 - ◌ Cómo se configura el acceso a los recursos suscritos
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>

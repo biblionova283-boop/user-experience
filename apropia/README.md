@@ -47,11 +47,12 @@ Only what the sources record; nothing is inferred.
 - ● Structure on the platform: 5 main lessons and 9 missions, with 5 announced hours.
 - ◐ A 5-hour certificate is announced.
 - ◐ Per the project owner, the course redirects to the platform where people can get certified in the courses available there.
+- ◐ Per the project owner, it was built by the BiblioNova team with artificial intelligence connected through MCP, which also provided the design.
 
 **Not documented yet, to confirm with the owner:**
 
-- ◌ Who built the content and with which authoring tools
 - ◌ How the missions are evaluated and what the certificate requires
+- ◌ Which AI assistant and which MCP connection were used
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 

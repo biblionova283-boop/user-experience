@@ -45,10 +45,12 @@ Only what the sources record; nothing is inferred.
 - ● Public landing page with 8 faculty entries and 2 complementary routes (multidisciplinary and postgraduate).
 - ● A search guide with the operators AND, OR, NOT and an optional search-equation helper.
 - ● Subscribed resources are reached with an institutional account (restricted access).
+- ● The public page source shows a WordPress site with the Divi theme and Elementor sections, including 6 HTML widgets, with inline CSS (13 style blocks) and JavaScript (33 script tags), read on 3 Dec 2026 without signing in.
+- ◐ Per the project owner, the pages hold custom HTML, CSS and JavaScript that can be seen from the WordPress editor; the editor was not opened in this review.
 
 **Not documented yet, to confirm with the owner:**
 
-- ◌ What the site is built on and how the faculty pages are maintained
+- ◌ How the faculty pages and resource lists are maintained
 - ◌ How access to subscribed resources is configured
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>

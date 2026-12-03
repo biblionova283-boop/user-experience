@@ -24,7 +24,7 @@ To support searching, citing, research, open science and legal queries.
 - **8** on the current page
 
 - Source A, historical record: 5 assistants (academic search, research mentor, constitutional law, open science, open-access publishing).
-- Source B, own current page: 8 assistants; the list was not re-read and there are no verified names.
+- Source B, the owner's documentation: 8 assistants, listed in the technical section below.
 - They are two sources with different dates: not a series, and no growth or usage is inferred.
 
 ## Documentation route
@@ -42,14 +42,26 @@ To support searching, citing, research, open science and legal queries.
 
 Only what the sources record; nothing is inferred.
 
-- ◐ Its own page lists 8 AI agents built on Google Gemini (the list was not re-read).
-- ◐ The earlier registry lists 5 agents, each one a Gemini “Gem”: academic search, research mentor, constitutional law, open science and open-access publishing.
+- ◐ Per the owner's documentation (8 formats dated 5 Nov 2026, read locally on 3 Dec 2026), the suite has 8 AI agents, each one created as a Gem in Google Gemini and published on the project's own page.
+- ◐ The 5 agents of the earlier registry (academic search, research mentor, constitutional law, open science, open-access publishing) match the topics of agents 01 to 05; agents 06 to 08 (maths, football training, Git) are additional.
+- ◐ Each agent has written instructions (4,000 to 11,800 characters) and a knowledge base of documents, listed below. The text of the instructions was not read; only their size and the files are recorded.
 - ◐ The public hub repository mentions a folder of these Gems on the route of this project.
+
+| Agent | What it does | Knowledge base | Instructions (characters) |
+| --- | --- | --- | --- |
+| 01 Astra Biblio | Turns a topic or keywords into Boolean search equations ready to paste into the library portal and the subscribed databases, and guides citation in APA 7, Vancouver, IEEE and a national standard. It does not deliver results: it teaches how to find them. | Portal manual, four citation guides, operators guide, 3 ASTRA files (library resources, keywords, portal) | 10,800 |
+| 02 MentorMind | Mentor that guides theses, monographs, articles and proposals step by step, from the problem and the question to the objectives and the method, checking coherence. Grounded in three research-method authors; commands /pregunta, /objetivos and /diseno. It does not build the project: it teaches to think like a researcher. Connects with Astra Biblio to look for sources. | Theoretical framework, research template, research types, standards guide, methodology documents and a knowledge file (8 files) | 6,100 |
+| 03 ATLAS | Guide to publishing open access without paying the article fee: tells whether a journal is covered by the national consortium agreements and accompanies the author in five phases. | Infographic, transformative-agreements guide, a 2026 journal list (spreadsheet), a folder of journal lists, knowledge file | 11,800 |
+| 04 Eccar, open-science advisor | Guides on the university's open-science strategy: its four pillars, the 2026–2028 implementation plan and the supporting infrastructure, in line with the UNESCO 2021 Recommendation, the national open-science policy and the FAIR principles. | Open-science folder and a knowledge file | 5,300 |
+| 05 LexBot Constitucional | Supports the study of constitutional law: state structure, rights, constitutional actions, constitutional review and case law. Teaches how to verify in the Constitution, the court's records and the legal databases. It is not legal advice. | Academic PDFs (including material on one constitutional action) and a knowledge file with official sources | 4,900 |
+| 06 El Piloso | Maths assistant that explains concepts and solves exercises step by step with Pólya's method, from arithmetic to calculus, statistics and financial maths. It checks the student's procedure, gives hints rather than only answers and recommends free books. | A maths PDF and a knowledge file | 4,000 |
+| 07 ProCoach Fútbol | Tactical planning and training method for adult football: designs sessions, microcycles, game systems and tasks (objective, organisation, load, variants), combining tactical, structured and classical periodisation. | A knowledge file | 4,500 |
+| 08 Asesor de Git | Teaches Git and version control progressively, with a free book as the main source: a route of 6 levels from first commits to branches, GitHub and workflows, with practical challenges and warnings before commands that can lose work. | 7 files: Git notes, cheat sheet, best practices, branching, git-flow, the book and a knowledge file | 4,300 |
 
 **Not documented yet, to confirm with the owner:**
 
-- ◌ The instructions and knowledge sources of each agent (the “own methodology”)
-- ◌ How the 5 and the 8 agents relate
+- ◌ The full text of each agent's instructions (only the size is recorded)
+- ◌ Usage of each agent, with a definition and a period
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 

@@ -47,11 +47,12 @@ Solo lo que registran las fuentes; no se infiere nada.
 - ● Estructura en la plataforma: 5 lecciones principales y 9 misiones, con 5 horas anunciadas.
 - ◐ Se anuncia un certificado de 5 horas.
 - ◐ Según quien lo gestiona, el curso redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
+- ◐ Según quien lo gestiona, lo construyó el equipo de BiblioNova con inteligencia artificial conectada por MCP, que también aportó el diseño.
 
 **Aún sin documentar, por confirmar con quien lo gestiona:**
 
-- ◌ Quién construyó el contenido y con qué herramientas de autoría
 - ◌ Cómo se evalúan las misiones y qué exige el certificado
+- ◌ Qué asistente de IA y qué conexión MCP se usaron
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
