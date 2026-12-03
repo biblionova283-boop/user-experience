@@ -38,6 +38,21 @@ Acompañar la búsqueda, la citación, la investigación, la ciencia abierta y l
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ◐ Su página propia lista 8 agentes de IA construidos sobre Google Gemini (la lista no se releyó).
+- ◐ El registro anterior enumera 5 agentes, cada uno un «Gem» de Gemini: búsqueda académica, mentor de investigación, jurídico constitucional, ciencia abierta y publicación en acceso abierto.
+- ◐ El repositorio público del hub menciona una carpeta con estos Gems en la ruta de este proyecto.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Las instrucciones y fuentes de conocimiento de cada agente (la «metodología propia»)
+- ◌ Cómo se relacionan los 5 y los 8 agentes
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

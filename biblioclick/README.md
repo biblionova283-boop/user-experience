@@ -38,6 +38,21 @@ So that each person reaches resources relevant to their discipline among many su
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● Public landing page with 8 faculty entries and 2 complementary routes (multidisciplinary and postgraduate).
+- ● A search guide with the operators AND, OR, NOT and an optional search-equation helper.
+- ● Subscribed resources are reached with an institutional account (restricted access).
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ What the site is built on and how the faculty pages are maintained
+- ◌ How access to subscribed resources is configured
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

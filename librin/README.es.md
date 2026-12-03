@@ -39,6 +39,26 @@ Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o sopo
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● Un repositorio de código público, leído sin iniciar sesión el 3 de diciembre de 2026: interfaz HTML y servidor Node.js/Express.
+- ● Según su README, el servidor llama a la API de Groq con el modelo llama-3.3-70b-versatile; la clave se lee de una variable de entorno. La documentación anterior describía otro proveedor y no coincide con el servidor actual.
+- ● Dependencias declaradas: express, cors y dotenv.
+- ● Seis rutas POST: /api/chat, /api/verificar, /api/reserva, /api/renovar, /api/prestamo y /api/soporte.
+- ● Las operaciones bibliotecarias dependen de flujos n8n fuera del repositorio (webhook local en el puerto 5678); el README nombra 3 rutas de flujo frente a las 6 rutas del servidor.
+- ● El repositorio incluye además un conector PHP y archivos de otras propuestas.
+- ● El README indica que no se ejecutaron las instrucciones durante la centralización y que no se probó la disponibilidad del proveedor ni del modelo. En esta revisión no se descargó ni ejecutó código.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Los flujos n8n y sus permisos
+- ◌ Si está desplegado y qué implementación se mantiene (Express o el conector PHP)
+- ◌ Autenticación, exposición de archivos y CORS antes de cualquier despliegue
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

@@ -39,6 +39,22 @@ To build the skills to choose AI tools and apply them with judgement in academic
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● It lives as a module of a third-party learning platform (type “open module”, library group), seen with authorised access on 3 Dec 2026.
+- ● Structure on the platform: 5 main lessons and 9 missions, with 5 announced hours.
+- ◐ A 5-hour certificate is announced.
+- ◐ Per the project owner, the course redirects to the platform where people can get certified in the courses available there.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ Who built the content and with which authoring tools
+- ◌ How the missions are evaluated and what the certificate requires
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

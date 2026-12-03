@@ -39,6 +39,22 @@ Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● Vive como un módulo de una plataforma de aprendizaje de terceros (tipo «módulo abierto», grupo biblioteca), visto con acceso autorizado el 3 de diciembre de 2026.
+- ● Estructura en la plataforma: 5 lecciones principales y 9 misiones, con 5 horas anunciadas.
+- ◐ Se anuncia un certificado de 5 horas.
+- ◐ Según quien lo gestiona, el curso redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Quién construyó el contenido y con qué herramientas de autoría
+- ◌ Cómo se evalúan las misiones y qué exige el certificado
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

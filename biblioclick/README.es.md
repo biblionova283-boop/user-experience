@@ -38,6 +38,21 @@ Que cada persona llegue a recursos pertinentes para su disciplina entre muchas b
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Cómo se construyó (técnico)
+
+Solo lo que registran las fuentes; no se infiere nada.
+
+- ● Portada pública con 8 entradas por facultad y 2 rutas complementarias (multidisciplinar y posgrados).
+- ● Guía de búsqueda con los operadores AND, OR, NOT y ayuda opcional de ecuación de búsqueda.
+- ● Los recursos suscritos se alcanzan con cuenta institucional (acceso restringido).
+
+**Aún sin documentar, por confirmar con quien lo gestiona:**
+
+- ◌ Sobre qué está construido el sitio y cómo se mantienen las páginas por facultad
+- ◌ Cómo se configura el acceso a los recursos suscritos
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## Qué se vio, qué se declara y qué falta
 
 **● Visto**

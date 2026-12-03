@@ -39,6 +39,26 @@ According to its routes, to let people verify, book, renew and request loans or 
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ● A public code repository, read without signing in on 3 Dec 2026: an HTML interface plus a Node.js/Express server.
+- ● Per its README, the server calls the Groq API with the model llama-3.3-70b-versatile; the key is read from an environment variable. Earlier documentation described another provider and does not match the current server.
+- ● Declared dependencies: express, cors and dotenv.
+- ● Six POST routes: /api/chat, /api/verificar, /api/reserva, /api/renovar, /api/prestamo and /api/soporte.
+- ● Library operations depend on n8n flows kept outside the repository (local webhook on port 5678); the README names 3 flow routes for the 6 server routes.
+- ● The repository also holds a PHP connector and files from other proposals.
+- ● The README states that the instructions were not run during centralisation and that provider and model availability was not tested. No code was downloaded or run in this review.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The n8n flows and their permissions
+- ◌ Whether it is deployed, and which implementation is kept (Express or the PHP connector)
+- ◌ Authentication, file exposure and CORS before any deployment
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**

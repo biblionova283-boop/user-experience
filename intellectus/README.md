@@ -38,6 +38,21 @@ To support searching, citing, research, open science and legal queries.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## How it was built (technical)
+
+Only what the sources record; nothing is inferred.
+
+- ◐ Its own page lists 8 AI agents built on Google Gemini (the list was not re-read).
+- ◐ The earlier registry lists 5 agents, each one a Gemini “Gem”: academic search, research mentor, constitutional law, open science and open-access publishing.
+- ◐ The public hub repository mentions a folder of these Gems on the route of this project.
+
+**Not documented yet, to confirm with the owner:**
+
+- ◌ The instructions and knowledge sources of each agent (the “own methodology”)
+- ◌ How the 5 and the 8 agents relate
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
 ## What was seen, what is declared and what is missing
 
 **● Seen**
