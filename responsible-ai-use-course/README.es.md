@@ -1,0 +1,59 @@
+[English](README.md) · **Español**
+
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# N.º 01 · Curso de uso responsable de la IA
+
+**Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
+
+> Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria.
+
+## Para quién
+
+Estudiantes, docentes y personal administrativo.
+
+## Por qué se creó (según el registro)
+
+Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio en tareas académicas, de enseñanza e investigación. El problema de origen: por documentar.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Datos leídos
+
+- **5** lecciones
+- **9** misiones
+- **5 h** anunciadas
+
+- Las 5 lecciones, tal como se listan: (1) Introducción a la IA en la vida universitaria; (2) Redacción y estructura de textos académicos; (3) Imágenes y presentaciones; (4) Videos académicos; (5) Aplicaciones para investigación.
+- Las 9 misiones no están asignadas a lecciones en lo leído.
+- La plataforma lista 10 entradas numeradas; una es un registro de asistencia, no un módulo.
+
+## Ruta de documentación
+
+| Paso | Estado | Detalle |
+| --- | --- | --- |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Diagnóstico del problema y punto de partida |
+| 2 · Lo que se hizo | ● Visto | Estructura inspeccionada con acceso autorizado, 3 dic 2026; La plataforma lista 10 entradas: una es registro de asistencia, no un módulo |
+| 3 · El después | ◌ Por validar | Sin comparación antes/después |
+| 4 · La evidencia | ◐ Declarado | Acceso: restringida |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Qué se vio, qué se declara y qué falta
+
+**● Visto**
+
+- Estructura inspeccionada con acceso autorizado, 3 dic 2026
+- La plataforma lista 10 entradas: una es registro de asistencia, no un módulo
+
+**◐ Declarado**
+
+- Certificado de 5 h anunciado
+
+**◌ Por validar**
+
+- Inscritos, finalización y resultado de aprendizaje
+
+---
+
+Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.

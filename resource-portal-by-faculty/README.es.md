@@ -1,0 +1,57 @@
+[English](README.md) · **Español**
+
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# N.º 02 · Portal de recursos por facultad
+
+**Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
+
+> Portada que organiza los recursos digitales de la biblioteca por facultad, programa y área de conocimiento.
+
+## Para quién
+
+Estudiantes, docentes e investigadores de todas las facultades.
+
+## Por qué se creó (según el registro)
+
+Que cada persona llegue a recursos pertinentes para su disciplina entre muchas bases suscritas. El diagnóstico de partida: por documentar.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Datos leídos
+
+- **8** facultades
+- **2** entradas complementarias
+- **3** operadores de búsqueda
+
+- Guía de búsqueda con 3 operadores listados: AND, OR, NOT, y ayuda opcional de ecuación de búsqueda.
+- Las 8 facultades y las 2 entradas complementarias (multidisciplinar y posgrados) se cuentan; no se nombran aquí.
+
+## Ruta de documentación
+
+| Paso | Estado | Detalle |
+| --- | --- | --- |
+| 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se llegaba a los recursos y cuánto se tardaba |
+| 2 · Lo que se hizo | ● Visto | Portada pública y guía de búsqueda revisadas |
+| 3 · El después | ◌ Por validar | Sin comparación antes/después |
+| 4 · La evidencia | ● Visto | Acceso: abierta |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Qué se vio, qué se declara y qué falta
+
+**● Visto**
+
+- Portada pública y guía de búsqueda revisadas
+
+**◐ Declarado**
+
+- Recursos suscritos solo con cuenta institucional
+
+**◌ Por validar**
+
+- Prueba de pertinencia: éxito de tarea, tiempo, valoración docente
+
+---
+
+Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.

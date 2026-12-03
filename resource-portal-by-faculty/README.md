@@ -1,3 +1,5 @@
+**English** · [Español](README.es.md)
+
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
 # No. 02 · Resource Portal by Faculty
