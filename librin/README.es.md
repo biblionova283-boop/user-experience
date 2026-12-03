@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 04 · Chatbot de servicios
+# N.º 04 · Librín
 
 **Estado registrado:** ◇ En proyección · **Frente:** P1 Experiencia al usuario
 
@@ -33,7 +33,7 @@ Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o sopo
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Alcance, funciones y público |
-| 2 · Lo que se hizo | ● Visto | README leído; código revisado el 13 nov 2026 |
+| 2 · Lo que existe hoy | ● Visto | README leído; código revisado el 13 nov 2026 |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

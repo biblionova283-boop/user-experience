@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 04 · Services Chatbot
+# No. 04 · Librín
 
 **Registered state:** ◇ Planned · **Front:** P1 User experience
 
@@ -33,7 +33,7 @@ According to its routes, to let people verify, book, renew and request loans or 
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Scope, functions and audience |
-| 2 · What was done | ● Seen | README read; code reviewed on 13 Nov 2026 |
+| 2 · What exists today | ● Seen | README read; code reviewed on 13 Nov 2026 |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 02 · Resource Portal by Faculty
+# No. 02 · BiblioClick
 
 **Registered state:** ● In operation · **Front:** P1 User experience
 
@@ -32,7 +32,7 @@ So that each person reaches resources relevant to their discipline among many su
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: How resources were reached and how long it took |
-| 2 · What was done | ● Seen | Public landing page and search guide reviewed |
+| 2 · What exists today | ● Seen | Public landing page and search guide reviewed |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

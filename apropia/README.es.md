@@ -2,11 +2,11 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 01 · Curso de uso responsable de la IA
+# N.º 01 · ApropIA
 
 **Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
 
-> Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria.
+> Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 
 ## Para quién
 
@@ -33,7 +33,7 @@ Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Diagnóstico del problema y punto de partida |
-| 2 · Lo que se hizo | ● Visto | Estructura inspeccionada con acceso autorizado, 3 dic 2026; La plataforma lista 10 entradas: una es registro de asistencia, no un módulo |
+| 2 · Lo que existe hoy | ● Visto | Estructura inspeccionada con acceso autorizado, 3 dic 2026; La plataforma lista 10 entradas: una es registro de asistencia, no un módulo |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ◐ Declarado | Acceso: restringida |
 

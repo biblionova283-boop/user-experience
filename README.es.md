@@ -14,10 +14,10 @@ Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 14 servici
 
 | N.º | Iniciativa | Estado | Acceso a la evidencia |
 | --- | --- | --- | --- |
-| 01 | [Curso de uso responsable de la IA](responsible-ai-use-course/README.es.md) | ● En operación | restringida |
-| 02 | [Portal de recursos por facultad](resource-portal-by-faculty/README.es.md) | ● En operación | abierta |
-| 03 | [Suite de asistentes de IA](ai-assistants-suite/README.es.md) | ● En operación | abierta |
-| 04 | [Chatbot de servicios](services-chatbot/README.es.md) | ◇ En proyección | abierta |
+| 01 | [ApropIA](apropia/README.es.md) | ● En operación | restringida |
+| 02 | [BiblioClick](biblioclick/README.es.md) | ● En operación | abierta |
+| 03 | [Intellectus](intellectus/README.es.md) | ● En operación | abierta |
+| 04 | [Librín](librin/README.es.md) | ◇ En proyección | abierta |
 
 ## Cómo leer las fichas
 

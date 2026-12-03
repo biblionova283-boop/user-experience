@@ -14,10 +14,10 @@ This repository gathers the sheets of 4 initiatives from a set of 14 digital ser
 
 | No. | Initiative | State | Access to the evidence |
 | --- | --- | --- | --- |
-| 01 | [Responsible AI Use Course](responsible-ai-use-course/README.md) | ● In operation | restricted |
-| 02 | [Resource Portal by Faculty](resource-portal-by-faculty/README.md) | ● In operation | open |
-| 03 | [AI Assistants Suite](ai-assistants-suite/README.md) | ● In operation | open |
-| 04 | [Services Chatbot](services-chatbot/README.md) | ◇ Planned | open |
+| 01 | [ApropIA](apropia/README.md) | ● In operation | restricted |
+| 02 | [BiblioClick](biblioclick/README.md) | ● In operation | open |
+| 03 | [Intellectus](intellectus/README.md) | ● In operation | open |
+| 04 | [Librín](librin/README.md) | ◇ Planned | open |
 
 ## How to read the sheets
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 03 · Suite de asistentes de IA
+# N.º 03 · Intellectus
 
 **Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
 
@@ -32,7 +32,7 @@ Acompañar la búsqueda, la citación, la investigación, la ciencia abierta y l
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◐ Dato histórico | Registro histórico de 5 asistentes: dato de otra fuente, no el proceso previo |
-| 2 · Lo que se hizo | ● Visto | Página propia con 8 asistentes (auditoría previa, no releída) |
+| 2 · Lo que existe hoy | ● Visto | Página propia con 8 asistentes (auditoría previa, no releída) |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 

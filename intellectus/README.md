@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 03 · AI Assistants Suite
+# No. 03 · Intellectus
 
 **Registered state:** ● In operation · **Front:** P1 User experience
 
@@ -32,7 +32,7 @@ To support searching, citing, research, open science and legal queries.
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◐ Historical figure | Historical record of 5 assistants: data from another source, not the earlier process |
-| 2 · What was done | ● Seen | Own page with 8 assistants (earlier audit, not re-read) |
+| 2 · What exists today | ● Seen | Own page with 8 assistants (earlier audit, not re-read) |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ● Seen | Access: open |
 

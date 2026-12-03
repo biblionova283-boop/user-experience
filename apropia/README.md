@@ -2,11 +2,11 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# No. 01 · Responsible AI Use Course
+# No. 01 · ApropIA
 
 **Registered state:** ● In operation · **Front:** P1 User experience
 
-> Introductory, hands-on course on the responsible use of artificial intelligence in university life.
+> Introductory, hands-on course on the responsible use of artificial intelligence in university life. It links to the platform where participants can get certified in the courses available there.
 
 ## For whom
 
@@ -33,7 +33,7 @@ To build the skills to choose AI tools and apply them with judgement in academic
 | Step | State | Detail |
 | --- | --- | --- |
 | 1 · The before | ◌ No baseline | To document: Problem diagnosis and starting point |
-| 2 · What was done | ● Seen | Structure inspected with authorised access, 3 Dec 2026; The platform lists 10 entries: one is an attendance record, not a module |
+| 2 · What exists today | ● Seen | Structure inspected with authorised access, 3 Dec 2026; The platform lists 10 entries: one is an attendance record, not a module |
 | 3 · The after | ◌ To validate | No before/after comparison |
 | 4 · The evidence | ◐ Declared | Access: restricted |
 

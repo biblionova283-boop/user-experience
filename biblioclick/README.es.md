@@ -2,7 +2,7 @@
 
 <p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
 
-# N.º 02 · Portal de recursos por facultad
+# N.º 02 · BiblioClick
 
 **Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
 
@@ -32,7 +32,7 @@ Que cada persona llegue a recursos pertinentes para su disciplina entre muchas b
 | Paso | Estado | Detalle |
 | --- | --- | --- |
 | 1 · El antes | ◌ Sin línea base | Por documentar: Cómo se llegaba a los recursos y cuánto se tardaba |
-| 2 · Lo que se hizo | ● Visto | Portada pública y guía de búsqueda revisadas |
+| 2 · Lo que existe hoy | ● Visto | Portada pública y guía de búsqueda revisadas |
 | 3 · El después | ◌ Por validar | Sin comparación antes/después |
 | 4 · La evidencia | ● Visto | Acceso: abierta |
 
