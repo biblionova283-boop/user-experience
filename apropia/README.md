@@ -48,11 +48,14 @@ Only what the sources record; nothing is inferred.
 - ◐ A 5-hour certificate is announced.
 - ◐ Per the project owner, the course redirects to the platform where people can get certified in the courses available there.
 - ◐ Per the project owner, it was built by the BiblioNova team with artificial intelligence connected through MCP, which also provided the design.
+- ● In the AI account used by the team there is an update planner for this course (inventory of the course as published in October 2026). It lists what was renewed: a cover with banner, statistics and text cards; a short Apps Script section with an example; descriptions and internal sections for lessons 1 to 10; a section on the agent suite; criteria for choosing models; an ethics section; a visual identity with an animated guide robot built as animated SVG that stops with the reduced-motion preference; and an interactive “Missions with your guide” section.
+- ● The same planner sets out a 7-phase plan for the teaching team: academic diagnosis, instructional design, content and sources, tone, ethics and integrity, validation and pilot, and publication and maintenance. None of its 28 tasks was ticked when it was read.
+- ◌ The MCP connection itself was not found: searching that account for the course name, the platform name and “MCP” did not surface a session showing the course being built through MCP.
 
 **Not documented yet, to confirm with the owner:**
 
 - ◌ How the missions are evaluated and what the certificate requires
-- ◌ Which AI assistant and which MCP connection were used
+- ◌ Which AI session and which MCP connection were used to build and publish the course
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 

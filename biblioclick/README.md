@@ -46,12 +46,15 @@ Only what the sources record; nothing is inferred.
 - ● A search guide with the operators AND, OR, NOT and an optional search-equation helper.
 - ● Subscribed resources are reached with an institutional account (restricted access).
 - ● The public page source shows a WordPress site with the Divi theme and Elementor sections, including 6 HTML widgets, with inline CSS (13 style blocks) and JavaScript (33 script tags), read on 3 Dec 2026 without signing in.
-- ◐ Per the project owner, the pages hold custom HTML, CSS and JavaScript that can be seen from the WordPress editor; the editor was not opened in this review.
+- ● The site's admin panel, opened read-only with the session already active (nothing was changed), confirms WordPress 7.1.2 with the child theme “Divi Child” active over the Divi theme.
+- ● Elementor is active with several add-on plugins (extra widgets, charts, sliders and a document embedder), alongside form plugins (Contact Form 7 and WPForms), a pop-up plugin, a redirect manager, a cache plugin, an SEO plugin, a visit-statistics plugin and a backup plugin.
+- ◐ Per the project owner, the pages hold custom HTML, CSS and JavaScript; the page source confirms inline code and HTML widgets, but the individual page editors were not opened.
 
 **Not documented yet, to confirm with the owner:**
 
 - ◌ How the faculty pages and resource lists are maintained
 - ◌ How access to subscribed resources is configured
+- ◌ What the visit-statistics plugin records (no figures were read)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 

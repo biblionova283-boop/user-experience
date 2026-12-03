@@ -48,11 +48,14 @@ Solo lo que registran las fuentes; no se infiere nada.
 - ◐ Se anuncia un certificado de 5 horas.
 - ◐ Según quien lo gestiona, el curso redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 - ◐ Según quien lo gestiona, lo construyó el equipo de BiblioNova con inteligencia artificial conectada por MCP, que también aportó el diseño.
+- ● En la cuenta de IA que usa el equipo hay un planner de actualización de este curso (inventario del curso tal como estaba publicado en octubre de 2026). Lista lo renovado: una portada con banner, estadísticas y tarjetas de texto; una sección de Apps Script con un ejemplo corto; descripciones y secciones internas de las lecciones 1 a 10; una sección sobre la suite de agentes; criterios para elegir modelos; una sección de ética; una identidad visual con un robot guía animado, hecha con SVG animado que se detiene con la preferencia de reducir movimiento; y una sección interactiva «Misiones con tu guía».
+- ● El mismo planner plantea un plan de 7 fases para el equipo docente: diagnóstico académico, diseño instruccional, contenido y fuentes, tono, ética e integridad, validación y piloto, y publicación y mantenimiento. Ninguna de sus 28 tareas estaba marcada cuando se leyó.
+- ◌ La conexión MCP en sí no se encontró: al buscar en esa cuenta el nombre del curso, el de la plataforma y «MCP» no apareció una sesión que muestre el curso construyéndose por MCP.
 
 **Aún sin documentar, por confirmar con quien lo gestiona:**
 
 - ◌ Cómo se evalúan las misiones y qué exige el certificado
-- ◌ Qué asistente de IA y qué conexión MCP se usaron
+- ◌ Qué sesión de IA y qué conexión MCP se usaron para construir y publicar el curso
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 

@@ -46,12 +46,15 @@ Solo lo que registran las fuentes; no se infiere nada.
 - ● Guía de búsqueda con los operadores AND, OR, NOT y ayuda opcional de ecuación de búsqueda.
 - ● Los recursos suscritos se alcanzan con cuenta institucional (acceso restringido).
 - ● El código fuente de la página pública muestra un sitio WordPress con el tema Divi y secciones de Elementor, incluidos 6 widgets HTML, con CSS en línea (13 bloques de estilo) y JavaScript (33 etiquetas de script), leído el 3 de diciembre de 2026 sin iniciar sesión.
-- ◐ Según quien lo gestiona, las páginas llevan HTML, CSS y JavaScript propios que se ven desde el editor de WordPress; el editor no se abrió en esta revisión.
+- ● El panel de administración del sitio, abierto en modo lectura con la sesión ya activa (no se cambió nada), confirma WordPress 7.1.2 con el tema hijo «Divi Child» activo sobre el tema Divi.
+- ● Elementor está activo con varios complementos (widgets adicionales, gráficos, controles deslizantes e incrustación de documentos), junto con plugins de formularios (Contact Form 7 y WPForms), de ventanas emergentes, de redirecciones, de caché, de SEO, de estadísticas de visitas y de copias de seguridad.
+- ◐ Según quien lo gestiona, las páginas llevan HTML, CSS y JavaScript propios; el código fuente confirma código en línea y widgets HTML, pero no se abrieron los editores de cada página.
 
 **Aún sin documentar, por confirmar con quien lo gestiona:**
 
 - ◌ Cómo se mantienen las páginas por facultad y las listas de recursos
 - ◌ Cómo se configura el acceso a los recursos suscritos
+- ◌ Qué registra el plugin de estadísticas de visitas (no se leyó ninguna cifra)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
