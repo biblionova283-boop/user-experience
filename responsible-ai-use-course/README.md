@@ -1,0 +1,57 @@
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# No. 01 · Responsible AI Use Course
+
+**Registered state:** ● In operation · **Front:** P1 User experience
+
+> Introductory, hands-on course on the responsible use of artificial intelligence in university life.
+
+## For whom
+
+Students, teachers and administrative staff.
+
+## Why it was created (per the registry)
+
+To build the skills to choose AI tools and apply them with judgement in academic, teaching and research tasks. The original problem: to document.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Figures read
+
+- **5** lessons
+- **9** missions
+- **5 h** announced
+
+- The 5 lessons, as listed: (1) Introduction to AI in university life; (2) Writing and structuring academic texts; (3) Images and presentations; (4) Academic videos; (5) Applications for research.
+- The 9 missions are not assigned to lessons in what was read.
+- The platform lists 10 numbered entries; one is an attendance record, not a module.
+
+## Documentation route
+
+| Step | State | Detail |
+| --- | --- | --- |
+| 1 · The before | ◌ No baseline | To document: Problem diagnosis and starting point |
+| 2 · What was done | ● Seen | Structure inspected with authorised access, 3 Dec 2026; The platform lists 10 entries: one is an attendance record, not a module |
+| 3 · The after | ◌ To validate | No before/after comparison |
+| 4 · The evidence | ◐ Declared | Access: restricted |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## What was seen, what is declared and what is missing
+
+**● Seen**
+
+- Structure inspected with authorised access, 3 Dec 2026
+- The platform lists 10 entries: one is an attendance record, not a module
+
+**◐ Declared**
+
+- 5-hour certificate announced
+
+**◌ To validate**
+
+- Enrolment, completion and learning outcome
+
+---
+
+A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.

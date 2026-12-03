@@ -1,0 +1,55 @@
+<p align="center"><img src="../assets/ficha.svg" alt="" width="100%"></p>
+
+# No. 02 · Resource Portal by Faculty
+
+**Registered state:** ● In operation · **Front:** P1 User experience
+
+> Landing page that organises the library's digital resources by faculty, programme and field of knowledge.
+
+## For whom
+
+Students, teachers and researchers of every faculty.
+
+## Why it was created (per the registry)
+
+So that each person reaches resources relevant to their discipline among many subscribed databases. The starting diagnosis: to document.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Figures read
+
+- **8** faculties
+- **2** complementary entries
+- **3** search operators
+
+- Search guide with 3 listed operators: AND, OR, NOT, and an optional search-equation helper.
+- The 8 faculties and the 2 complementary entries (multidisciplinary and postgraduate) are counted; they are not named here.
+
+## Documentation route
+
+| Step | State | Detail |
+| --- | --- | --- |
+| 1 · The before | ◌ No baseline | To document: How resources were reached and how long it took |
+| 2 · What was done | ● Seen | Public landing page and search guide reviewed |
+| 3 · The after | ◌ To validate | No before/after comparison |
+| 4 · The evidence | ● Seen | Access: open |
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## What was seen, what is declared and what is missing
+
+**● Seen**
+
+- Public landing page and search guide reviewed
+
+**◐ Declared**
+
+- Subscribed resources only with an institutional account
+
+**◌ To validate**
+
+- Relevance test: task success, time, teacher rating
+
+---
+
+A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
