@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Librín · Réplica / Replica</title>
+<style>
+:root{--verde:#7FB536;--verde-t:#4D7A17;--verde-f:#F0F9E8;--carbon:#444;--tinta:#333;--suave:#5F6672;--sans:"Century Gothic","Avenir Next","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:#f6f8f4;line-height:1.5}
+.top{position:sticky;top:0;z-index:30;background:var(--carbon);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;padding:.55rem 1rem}
+.top a.brand{color:#fff;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}.top a.brand:hover,.top a.brand:focus-visible{border-color:var(--verde)}
+.top b{font-size:.9rem}.top b i{font-style:normal;color:var(--verde)}
+.top .sp{display:none}
+.top button,.top a.b{font:500 .8rem/1 var(--sans);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.4rem .85rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.top button:hover,.top a.b:hover{background:rgba(255,255,255,.14)}
+.top button[aria-pressed=true]{background:var(--verde);color:#1d2b0b;border-color:var(--verde);font-weight:600}
+.top a.who{margin-left:auto;background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:700}.top a.who small{font-weight:500;opacity:.8}.top a.who:hover{background:#9ccc5a}
+.top svg{width:1rem;height:1rem;fill:currentColor}
+.aviso{max-width:58rem;margin:1rem auto 0;padding:.7rem 1rem;border:1px solid #DCEFC6;background:var(--verde-f);border-radius:12px;font-size:.84rem;color:var(--suave)}
+main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
+#root{background:#fff;border-radius:18px;padding:1rem;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+#root img{max-width:100%}
+.gon{outline:3px solid var(--verde);outline-offset:4px;border-radius:12px}
+.guia{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:40;width:min(46rem,calc(100% - 1.2rem));background:var(--carbon);color:#fff;border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.guia[hidden]{display:none}
+.guia .gp{height:4px;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;margin:0 0 .6rem}.guia .gp i{display:block;height:100%;width:0;background:var(--verde);transition:width .4s}
+.guia .gk{margin:0;font:600 .66rem/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.guia .gt{margin:.15rem 0 .3rem;font:700 1.02rem/1.25 var(--sans)}
+.guia .gx{margin:0;font-size:.9rem;line-height:1.45;color:#eef1f3}
+.guia .gb{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem;align-items:center}
+.guia button,.guia a{font:500 .82rem/1 var(--sans);border-radius:999px;padding:.5rem .95rem;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.guia button:hover:not(:disabled),.guia a:hover{background:rgba(255,255,255,.14)}
+.guia button:disabled{opacity:.4;cursor:default}.guia .pr{background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:600}
+.guia svg{width:1rem;height:1rem;fill:currentColor}
+:focus-visible{outline:3px solid var(--verde-t);outline-offset:2px}
+@media (max-width:36rem){.top a.who small{display:none}#root{padding:.6rem;border-radius:12px}main{padding:0 .6rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.guia,.aviso{display:none}}
+#root{padding:1rem}
+#librin{font-family:var(--sans);color:#1f2933}
+.lh{padding:.4rem .2rem 1rem}.lpill{display:inline-block;font:700 .7rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;background:#fff4d6;color:#7a5a00;border:1px solid #f0d58a;border-radius:999px;padding:.35rem .7rem}
+.lh h1{margin:.5rem 0 .3rem;font-size:clamp(1.8rem,4vw,2.4rem)}.lh p{margin:0;color:#5F6672;max-width:40rem}
+.lg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem;align-items:start}
+.lchat{border:1px solid #e3e8dc;border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column;min-height:30rem}
+.lbar{display:flex;align-items:center;gap:.7rem;padding:.8rem 1rem;background:#4D7A17;color:#fff}.lbar small{display:block;opacity:.85;font-size:.75rem}
+.lav{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:#fff;color:#4D7A17;font-weight:800}
+.lmsgs{flex:1;display:flex;flex-direction:column;gap:.5rem;padding:1rem;background:#f6f8f4;overflow:auto;max-height:26rem}
+.lm{max-width:88%;padding:.6rem .85rem;border-radius:14px;font-size:.92rem;line-height:1.45;white-space:pre-line;animation:lmin .3s ease backwards}
+.lm.bot{align-self:flex-start;background:#fff;border:1px solid #e3e8dc;border-bottom-left-radius:4px}.lm.me{align-self:flex-end;background:#7FB536;color:#1d2b0b;border-bottom-right-radius:4px}
+.lm a{color:#0b4fa8;font-weight:600}
+.lm.typ{display:flex;gap:.25rem;padding:.8rem}.lm.typ i{width:.45rem;height:.45rem;border-radius:50%;background:#9aa3ad;animation:ltyp 1s infinite}.lm.typ i:nth-child(2){animation-delay:.15s}.lm.typ i:nth-child(3){animation-delay:.3s}
+.lchips{display:flex;flex-wrap:wrap;gap:.4rem;padding:.7rem 1rem;border-top:1px solid #eef2ea}
+.lc{font:600 .8rem/1 var(--sans);color:#4D7A17;background:#fff;border:1.5px solid #7FB536;border-radius:999px;padding:.5rem .8rem;cursor:pointer}.lc:hover,.lc:focus-visible{background:#F0F9E8}
+.lform{display:flex;gap:.5rem;padding:.7rem 1rem 1rem}.lform input{flex:1;min-width:0;font:inherit;padding:.6rem .8rem;border:1px solid #cfd6c8;border-radius:12px}
+.lform button{font:700 .85rem/1 var(--sans);color:#1d2b0b;background:#7FB536;border:0;border-radius:12px;padding:.6rem 1rem;cursor:pointer}
+.lpend{border:1px solid #e3e8dc;border-radius:18px;background:#fff;padding:1rem 1.1rem}.lpend h2{margin:0 0 .6rem;font-size:1.05rem}
+.lpend ol{margin:0;padding-left:1.2rem;display:grid;gap:.6rem}.lpend li b{display:block;font-size:.9rem}.lpend li span{font-size:.82rem;color:#5F6672}.lpend p{margin:.8rem 0 0;font-size:.76rem;color:#5F6672}
+@keyframes lmin{from{opacity:0;transform:translateY(6px)}}@keyframes ltyp{0%,100%{opacity:.3}50%{opacity:1}}
+@media (max-width:48rem){.lg{grid-template-columns:1fr}.lchat{min-height:26rem}}
+@media (prefers-reduced-motion:reduce){.lm,.lm.typ i{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" id="brand" href="https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio" title="Volver al tablero"><b>Librín <i>· <span data-t="rep">Réplica</span></i></b></a>
+  <span class="sp"></span>
+  <button type="button" id="bg" aria-pressed="false"><span data-t="guide">Guía</span></button>
+  <button type="button" id="l-es" aria-pressed="true" lang="es">ES</button>
+  <button type="button" id="l-en" aria-pressed="false" lang="en">EN</button>
+  <a class="b" href="https://github.com/biblionova283-boop/user-experience/tree/main/librin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="repo">Ver en GitHub</span></a>
+</header>
+<p class="aviso" data-t="note">Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones. Se puede recorrer superficialmente; si intentas salir verás un aviso de «hasta aquí».</p>
+<main><div id="root"><div id="librin"><header class="lh"><span class="lpill">En proyección · prototipo</span><h1>Librín</h1><p>Asistente conversacional de la biblioteca digital: pregunta, verifica, reserva, renueva o pide soporte desde un chat.</p></header><div class="lg"><section class="lchat" aria-label="Conversación de ejemplo"><div class="lbar"><span class="lav" aria-hidden="true">L</span><div><b>Librín</b><small>Respuestas de ejemplo, sin datos reales</small></div></div><div class="lmsgs" id="lmsgs" aria-live="polite"></div><div class="lchips" role="group" aria-label="Ejemplos para probar"><button type="button" class="lc" data-f="buscar">Buscar un libro</button><button type="button" class="lc" data-f="prestamos">Ver mis préstamos</button><button type="button" class="lc" data-f="renovar">Renovar un préstamo</button><button type="button" class="lc" data-f="espacio">Reservar un espacio</button><button type="button" class="lc" data-f="ayuda">Necesito ayuda</button></div><form class="lform" id="lform"><input id="lin" type="text" autocomplete="off" placeholder="Escribe aquí (solo respondo a los ejemplos)" aria-label="Escribe tu mensaje"><button type="submit">Enviar</button></form></section><aside class="lpend"><h2>Lo que falta para salir a producción</h2><ol><li><b>Credenciales y acceso de red</b><span>El proveedor del catálogo debe entregar las credenciales y confirmarse el acceso de red desde el servidor de automatizaciones.</span></li><li><b>Flujos de automatización</b><span>Recepción y validación de credenciales, búsqueda de libros, consulta y renovación de préstamos.</span></li><li><b>Conversación sin botones</b><span>Reemplazar los botones por un modelo conversacional en lenguaje natural.</span></li><li><b>Pruebas de integración</b><span>Verificar que la conexión con el catálogo funcione de punta a punta en la sede.</span></li><li><b>Despliegue y expansión</b><span>Lanzamiento en la sede principal y, después, extensión a las demás sedes.</span></li></ol><p>Estado registrado en el tablero de planificación del proyecto; no es una medición.</p></aside></div></div></div></main>
+<section class="guia" id="guia" role="region" aria-label="Guía" hidden>
+  <div class="gp" aria-hidden="true"><i></i></div>
+  <p class="gk"></p><h2 class="gt"></h2><p class="gx" aria-live="polite"></p>
+  <div class="gb">
+    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button>
+    <a id="gh" href="https://github.com/biblionova283-boop/user-experience/tree/main/librin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span></span></a>
+  </div>
+</section>
+<script>
+(function () {
+  var D = {"dict":{"Buscar un libro":"Find a book","Ver mis préstamos":"See my loans","Renovar un préstamo":"Renew a loan","Reservar un espacio":"Book a space","Necesito ayuda":"I need help","Credenciales y acceso de red":"Credentials and network access","El proveedor del catálogo debe entregar las credenciales y confirmarse el acceso de red desde el servidor de automatizaciones.":"The catalogue provider must hand over the credentials and network access from the automation server must be confirmed.","Flujos de automatización":"Automation flows","Recepción y validación de credenciales, búsqueda de libros, consulta y renovación de préstamos.":"Receiving and validating credentials, book search, loan lookup and renewal.","Conversación sin botones":"Conversation without buttons","Reemplazar los botones por un modelo conversacional en lenguaje natural.":"Replace the buttons with a natural-language conversational model.","Pruebas de integración":"Integration tests","Verificar que la conexión con el catálogo funcione de punta a punta en la sede.":"Check that the connection to the catalogue works end to end on site.","Despliegue y expansión":"Launch and expansion","Lanzamiento en la sede principal y, después, extensión a las demás sedes.":"Launch at the main site and, later, extension to the other sites.","En proyección · prototipo":"In planning · prototype","Asistente conversacional de la biblioteca digital: pregunta, verifica, reserva, renueva o pide soporte desde un chat.":"Conversational assistant of the digital library: ask, verify, reserve, renew or request support from a chat.","Conversación de ejemplo":"Sample conversation","Respuestas de ejemplo, sin datos reales":"Sample answers, no real data","Ejemplos para probar":"Examples to try","Escribe aquí (solo respondo a los ejemplos)":"Type here (I only answer the examples)","Escribe tu mensaje":"Type your message","Enviar":"Send","Lo que falta para salir a producción":"What is left before launch","Estado registrado en el tablero de planificación del proyecto; no es una medición.":"Status as recorded on the project's planning board; it is not a measurement."},"attrs":[["Ejemplos para probar","Examples to try"],["Conversación de ejemplo","Sample conversation"],["Escribe tu mensaje","Type your message"],["Escribe aquí (solo respondo a los ejemplos)","Type here (I only answer the examples)"]],"guide":[{"sel":".lh","es":["Librín","Un asistente conversacional para la biblioteca digital. Todavía está en proyección: lo que ves es un prototipo con respuestas de ejemplo, sin servidor ni datos reales."],"en":["Librín","A conversational assistant for the digital library. It is still in planning: what you see is a prototype with sample answers, no server and no real data."]},{"sel":".lchips","es":["Pruébalo","Elige un ejemplo: buscar un libro, ver o renovar préstamos, reservar un espacio o pedir ayuda. Son los cinco servicios que el proyecto documenta."],"en":["Try it","Pick an example: find a book, see or renew loans, book a space or ask for help. These are the five services the project documents."]},{"sel":"#lform","es":["También puedes escribir","Escribe con tus palabras (por ejemplo «renovar» o «cubículo»). El prototipo reconoce palabras clave; el modelo conversacional real aún está por construir."],"en":["You can also type","Write in your own words (for example 'renew' or 'room'). The prototype recognises keywords; the real conversational model is yet to be built."]},{"sel":".lpend","es":["Lo que falta","Credenciales y acceso al catálogo, flujos de automatización, conversación sin botones, pruebas y despliegue. Es el estado registrado en el tablero de planificación, no una medición."],"en":["What is left","Credentials and catalogue access, automation flows, conversation without buttons, tests and launch. This is the status recorded on the planning board, not a measurement."]}]};
+  var UI = {
+    es: { rep: "Réplica", guide: "Guía", repo: "Ver en GitHub", back: "Volver al tablero", who: "← Volver al tablero", whos: "· ¿Quién somos?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio", note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones. Se puede recorrer superficialmente; si intentas salir verás un aviso de «hasta aquí».", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", step: "Paso", of: "de", gh: "Ficha técnica en GitHub" },
+    en: { rep: "Replica", guide: "Guide", repo: "View on GitHub", back: "Back to the board", who: "← Back to the board", whos: "· Who are we?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/#inicio", note: "Demo replica for blind review: logos, names and locations were removed. It can be explored superficially; if you try to leave you will see a 'this is as far as it goes' notice.", prev: "Back", next: "Next", fin: "Finish", close: "Close", step: "Step", of: "of", gh: "Technical sheet on GitHub" }
+  };
+  var lang = "es", root = document.getElementById("root"), nodes = [], attrs = [];
+  var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+  while ((n = w.nextNode())) { var t = n.nodeValue.replace(/\s+/g, " ").trim(); if (t && D.dict[t] != null) nodes.push({ n: n, es: n.nodeValue, key: t }); }
+  [].forEach.call(root.querySelectorAll("[alt],[title],[aria-label]"), function (e) { ["alt", "title", "aria-label"].forEach(function (a) { var v = e.getAttribute(a); if (v) attrs.push({ e: e, a: a, es: v }); }); });
+  function tr(v) { for (var i = 0; i < D.attrs.length; i++) if (v.indexOf(D.attrs[i][0]) === 0) return D.attrs[i][1] + v.slice(D.attrs[i][0].length); return v; }
+  function setLang(l) {
+    lang = l; document.documentElement.lang = l;
+    nodes.forEach(function (o) { o.n.nodeValue = l === "es" ? o.es : o.es.replace(/^(\s*)[\s\S]*?(\s*)$/, function (m, a, b) { return a + D.dict[o.key] + b; }); });
+    attrs.forEach(function (o) { o.e.setAttribute(o.a, l === "es" ? o.es : tr(o.es)); });
+    [].forEach.call(document.querySelectorAll("[data-t]"), function (e) { e.textContent = UI[l][e.getAttribute("data-t")]; });
+    var br = document.getElementById("brand"); br.setAttribute("href", UI[l].whoh); br.setAttribute("title", UI[l].back + " " + UI[l].whos); window.demoLang = l; document.dispatchEvent(new CustomEvent("demolang", { detail: l }));
+    document.getElementById("l-es").setAttribute("aria-pressed", l === "es"); document.getElementById("l-en").setAttribute("aria-pressed", l === "en");
+    try { history.replaceState(null, "", "?lang=" + l); } catch (e) {}
+    if (!panel.hidden) show(paso);
+  }
+  var panel = document.getElementById("guia"), paso = 0, marked = null, kids = root.firstElementChild ? root.firstElementChild.children : [];
+  function show(i) {
+    paso = Math.max(0, Math.min(D.guide.length - 1, i)); var g = D.guide[paso], U = UI[lang];
+    if (marked) marked.classList.remove("gon");
+    var el = kids[g.sel] || root.querySelector(g.sel); marked = el || null;
+    if (el) { el.classList.add("gon"); el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "center" }); }
+    panel.querySelector(".gk").textContent = U.step + " " + (paso + 1) + " " + U.of + " " + D.guide.length;
+    panel.querySelector(".gt").textContent = g[lang][0]; panel.querySelector(".gx").textContent = g[lang][1];
+    panel.querySelector(".gp i").style.width = ((paso + 1) / D.guide.length * 100) + "%";
+    var a = document.getElementById("ga"), s = document.getElementById("gn"), c = document.getElementById("gs");
+    a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === D.guide.length - 1 ? U.fin : U.next; c.textContent = U.close;
+    panel.querySelector("#gh span").textContent = U.gh;
+  }
+  function open() { panel.hidden = false; document.getElementById("bg").setAttribute("aria-pressed", "true"); show(0); document.getElementById("gn").focus({ preventScroll: true }); }
+  function close() { panel.hidden = true; document.getElementById("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); }
+  document.getElementById("bg").addEventListener("click", function () { panel.hidden ? open() : close(); });
+  document.getElementById("ga").addEventListener("click", function () { show(paso - 1); });
+  document.getElementById("gn").addEventListener("click", function () { paso >= D.guide.length - 1 ? close() : show(paso + 1); });
+  document.getElementById("gs").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (panel.hidden) return; if (e.key === "Escape") close(); else if (e.key === "ArrowRight") { e.preventDefault(); document.getElementById("gn").click(); } else if (e.key === "ArrowLeft") { e.preventDefault(); show(paso - 1); } });
+  document.getElementById("l-es").addEventListener("click", function () { setLang("es"); });
+  document.getElementById("l-en").addEventListener("click", function () { setLang("en"); });
+  var q = /[?&]lang=(es|en)/.exec(location.search);
+  setLang(q ? q[1] : ((navigator.language || "es").slice(0, 2) === "en" ? "en" : "es"));
+})();
+</script>
+<script>(function(){var D=[{"id":"buscar","q":["Busco libros de estadística aplicada","I am looking for books on applied statistics"],"a":["Encontré 3 resultados de ejemplo:\n1. «Estadística aplicada · Ejemplo A» · 2 ejemplares disponibles\n2. «Probabilidad para todos · Ejemplo B» · 1 disponible\n3. «Datos y decisiones · Ejemplo C» · en préstamo\n¿Quieres que te reserve alguno?","I found 3 sample results:\n1. 'Applied statistics · Example A' · 2 copies available\n2. 'Probability for everyone · Example B' · 1 available\n3. 'Data and decisions · Example C' · on loan\nWould you like me to reserve one?"],"login":false},{"id":"prestamos","q":["¿Qué préstamos tengo?","What loans do I have?"],"a":["Para mostrarte tus préstamos primero debo verificar quién eres. Inicia sesión y te los muestro aquí mismo. Ejemplo de lo que verías:\n• «Libro de ejemplo D» · vence en 3 días\n• «Libro de ejemplo E» · vence en 12 días","To show your loans I first need to verify who you are. Sign in and I will list them right here. An example of what you would see:\n• 'Example book D' · due in 3 days\n• 'Example book E' · due in 12 days"],"login":true},{"id":"renovar","q":["Quiero renovar el libro que vence pronto","I want to renew the book that is due soon"],"a":["«Libro de ejemplo D» vence en 3 días y se puede renovar. Si confirmas, lo renuevo por 7 días más y te aviso la nueva fecha.","'Example book D' is due in 3 days and can be renewed. If you confirm, I will renew it for 7 more days and tell you the new date."],"login":false},{"id":"espacio","q":["Necesito un cubículo de estudio","I need a study room"],"a":["Con gusto. ¿Para qué día y a qué hora? ¿Cuántas personas serán? Con eso reviso qué espacios de ejemplo están libres y los aparto a tu nombre.","Happy to. For which day and at what time? How many people? With that I check which sample spaces are free and hold one in your name."],"login":false},{"id":"ayuda","q":["Necesito hablar con alguien","I need to talk to someone"],"a":["Claro. Puedo dejar tu consulta registrada y pasarla al equipo de la biblioteca para que te respondan en su horario de atención. ¿Quieres que lo haga?","Of course. I can log your question and pass it to the library team so they answer you during opening hours. Shall I do it?"],"login":false}];var box=document.getElementById('lmsgs'),form=document.getElementById('lform'),inp=document.getElementById('lin');
+var GREET=['Hola, soy Librín. Puedo ayudarte con la biblioteca digital. Esto es un prototipo: elige un ejemplo y verás cómo respondería.','Hi, I am Librín. I can help with the digital library. This is a prototype: pick an example to see how I would answer.'];
+var LOGIN=['Iniciar sesión','Sign in'],NOMATCH=['En este prototipo solo respondo a los ejemplos de abajo. Pruébalos.','In this prototype I only answer the examples below. Try them.'];
+var log=[];function L(){return window.demoLang==='en'?1:0}
+function bubble(cls,t,login){var d=document.createElement('div');d.className='lm '+cls;d.textContent=t;if(login){d.appendChild(document.createElement('br'));var a=document.createElement('a');a.href='#';a.textContent=LOGIN[L()];d.appendChild(a)}box.appendChild(d);box.scrollTop=box.scrollHeight;return d}
+var PH=['Escribe aquí (solo respondo a los ejemplos)','Type here (I only answer the examples)'];function render(){inp.placeholder=PH[L()];box.textContent='';log.forEach(function(m){bubble(m.c,m.t instanceof Array?m.t[L()]:m.t,m.l)})}
+function say(who,t,login){log.push({c:who,t:t,l:login});bubble(who,t[L()],login)}
+function ask(f){say('me',f.q);var ty=document.createElement('div');ty.className='lm bot typ';ty.innerHTML='<i></i><i></i><i></i>';box.appendChild(ty);box.scrollTop=box.scrollHeight;setTimeout(function(){ty.remove();say('bot',f.a,f.login)},900)}
+document.querySelectorAll('.lc').forEach(function(b){b.addEventListener('click',function(){D.forEach(function(f){if(f.id===b.getAttribute('data-f'))ask(f)})})});
+form.addEventListener('submit',function(e){e.preventDefault();var v=inp.value.trim();if(!v)return;inp.value='';log.push({c:'me',t:v});bubble('me',v);var hit=null,w=v.toLowerCase();var K={buscar:['libro','book','buscar','search','busco'],prestamos:['prestamo','préstamo','loan'],renovar:['renov'],espacio:['cubic','espacio','sala','room','space'],ayuda:['ayuda','help','alguien','someone','soporte']};D.forEach(function(f){K[f.id].forEach(function(k){if(w.indexOf(k)>-1&&!hit)hit=f})});setTimeout(function(){if(hit){say('bot',hit.a,hit.login)}else{say('bot',NOMATCH)}},700)});
+say('bot',GREET);document.addEventListener('demolang',render);})();</script>
+<script>(function () {
+  var G = {
+    es: { k: "Zona protegida", t: "¡Hasta aquí llega el mapa!", x: "Seguir te sacaría de la réplica hacia un recurso real. Para cuidar la revisión ciega, el recorrido termina aquí: lo que viste es lo que se puede explorar.", ok: "Entendido ▶", back: "Volver al tablero", lv: "Nivel de la réplica completado", gt: "¡Este Gem vive en Gemini!", gx: "En el sitio real, este botón abre el agente como un Gem dentro de Google Gemini. En la réplica no se abre para cuidar la revisión ciega: lo que ves aquí es todo lo que se puede explorar." },
+    en: { k: "Protected zone", t: "This is as far as the map goes!", x: "Going further would take you out of the replica to a real resource. To protect the blind review, the tour ends here: what you saw is what can be explored.", ok: "Got it ▶", back: "Back to the board", lv: "Replica level completed", gt: "This Gem lives in Gemini!", gx: "On the real site this button opens the agent as a Gem inside Google Gemini. In the replica it does not open, to protect the blind review: what you see here is everything that can be explored." }
+  };
+  var BOARD = { es: "https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio", en: "https://biblionova283-boop.github.io/ecosystem-dashboard/#inicio" };
+  var st = document.createElement("style");
+  st.textContent = ".gt-ov{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:1rem;background:rgba(34,34,34,.72);backdrop-filter:blur(2px)}" +
+    ".gt-ov.on{display:flex}" +
+    ".gt-box{position:relative;width:min(26rem,100%);background:#fff;border:3px solid #444;border-radius:20px;padding:1.4rem 1.3rem 1.2rem;text-align:center;box-shadow:7px 7px 0 #4D7A17;font-family:var(--sans,system-ui,sans-serif);color:#333}" +
+    ".gt-ov.on .gt-box{animation:gtpop .45s cubic-bezier(.2,1.4,.4,1)}" +
+    ".gt-lv{display:inline-block;margin:0 0 .7rem;padding:.25rem .7rem;border-radius:999px;background:#444;color:#7FB536;font:700 .64rem/1 var(--sans,system-ui);letter-spacing:.16em;text-transform:uppercase}" +
+    ".gt-ic{width:4.2rem;height:4.2rem;margin:0 auto .5rem;display:grid;place-items:center;border-radius:18px;background:#F0F9E8;border:3px solid #7FB536;font-size:2.1rem}" +
+    ".gt-ov.on .gt-ic span{display:inline-block;animation:gtshake .7s ease .35s 2}" +
+    ".gt-k{margin:0;font:700 .7rem/1 var(--sans,system-ui);letter-spacing:.16em;text-transform:uppercase;color:#4D7A17}" +
+    ".gt-box h2{margin:.35rem 0 .5rem;font-size:1.35rem;line-height:1.2;color:#333}" +
+    ".gt-box p.gt-x{margin:0 0 1rem;font-size:.9rem;line-height:1.5;color:#5F6672}" +
+    ".gt-bar{display:flex;justify-content:center;gap:.3rem;margin:0 0 1rem}.gt-bar i{width:1.4rem;height:.55rem;border-radius:3px;background:#7FB536}.gt-bar i:last-child{background:#DCEFC6}" +
+    ".gt-b{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}" +
+    ".gt-b button,.gt-b a{font:700 .86rem/1 var(--sans,system-ui);border-radius:999px;padding:.7rem 1.2rem;cursor:pointer;text-decoration:none;border:2px solid #444}" +
+    ".gt-b .p{background:#7FB536;color:#1d2b0b;box-shadow:0 4px 0 #4D7A17}.gt-b .p:hover{transform:translateY(1px);box-shadow:0 3px 0 #4D7A17}" +
+    ".gt-b .s{background:#fff;color:#444}.gt-b .s:hover{background:#F0F9E8}" +
+    ".gt-b :focus-visible{outline:3px solid #4D7A17;outline-offset:3px}" +
+    "@keyframes gtpop{from{opacity:0;transform:scale(.6) translateY(20px)}to{opacity:1;transform:none}}" +
+    "@keyframes gtshake{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}" +
+    "@media (prefers-reduced-motion:reduce){.gt-ov.on .gt-box,.gt-ov.on .gt-ic span{animation:none}}";
+  document.head.appendChild(st);
+  var ov = document.createElement("div");
+  ov.className = "gt-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "gt-t");
+  ov.innerHTML = '<div class="gt-box"><p class="gt-lv"></p><div class="gt-ic" aria-hidden="true"><span>🔒</span></div><p class="gt-k"></p><h2 id="gt-t"></h2><p class="gt-x"></p><div class="gt-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="gt-b"><button type="button" class="p"></button><a class="s" href="#"></a></div></div>';
+  document.body.appendChild(ov);
+  var last = null, gemMode = false;
+  function lang() { return window.demoLang === "en" ? "en" : "es"; }
+  function paint() {
+    var g = G[lang()];
+    ov.querySelector(".gt-lv").textContent = g.lv; ov.querySelector(".gt-k").textContent = g.k; ov.querySelector("h2").textContent = gemMode && g.gt ? g.gt : g.t;
+    ov.querySelector(".gt-x").textContent = gemMode && g.gx ? g.gx : g.x; ov.querySelector(".p").textContent = g.ok;
+    var a = ov.querySelector(".s"); a.textContent = g.back; a.href = BOARD[lang()];
+  }
+  function show(gem) { gemMode = !!gem; last = document.activeElement; paint(); ov.classList.add("on"); ov.querySelector(".p").focus({ preventScroll: true }); }
+  function hide() { ov.classList.remove("on"); if (last && last.focus) last.focus({ preventScroll: true }); }
+  ov.addEventListener("click", function (e) { if (e.target === ov) hide(); });
+  ov.querySelector(".p").addEventListener("click", hide);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && ov.classList.contains("on")) { e.stopPropagation(); hide(); } }, true);
+  document.addEventListener("demolang", function () { if (ov.classList.contains("on")) paint(); });
+  /* any link that would leave the replica */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("#root a[href]") : null;
+    if (!a) return;
+    var h = a.getAttribute("href") || "";
+    if (h === "#" || /^https?:/i.test(h)) { e.preventDefault(); e.stopPropagation(); show(a.getAttribute("data-gem") === "1"); }
+  }, true);
+  /* and anything the page opens by script (search results, tutorial) */
+  window.open = function () { show(false); return null; };
+})();
+</script></body>
+</html>
