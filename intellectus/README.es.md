@@ -4,7 +4,7 @@
 
 # N.º 03 · Intellectus
 
-**Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
+**Estado registrado:** ● En operación · **Pilar:** Experiencia al usuario
 
 > Conjunto de asistentes de IA entrenados con una metodología propia.
 

@@ -4,7 +4,7 @@
 
 # N.º 04 · Librín
 
-**Estado registrado:** ◇ En proyección · **Frente:** P1 Experiencia al usuario
+**Estado registrado:** ◇ En proyección · **Pilar:** Experiencia al usuario
 
 > Asistente conversacional de servicios de la biblioteca digital, con interfaz web y servidor.
 

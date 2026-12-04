@@ -4,7 +4,7 @@
 
 # No. 02 · BiblioClick
 
-**Registered state:** ● In operation · **Front:** P1 User experience
+**Registered state:** ● In operation · **Pillar:** User experience
 
 > Landing page that organises the library's digital resources by faculty, programme and field of knowledge.
 

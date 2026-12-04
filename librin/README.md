@@ -4,7 +4,7 @@
 
 # No. 04 · Librín
 
-**Registered state:** ◇ Planned · **Front:** P1 User experience
+**Registered state:** ◇ Planned · **Pillar:** User experience
 
 > Conversational assistant for the digital library's services, with a web interface and a server.
 

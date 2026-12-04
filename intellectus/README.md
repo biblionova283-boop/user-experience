@@ -4,7 +4,7 @@
 
 # No. 03 · Intellectus
 
-**Registered state:** ● In operation · **Front:** P1 User experience
+**Registered state:** ● In operation · **Pillar:** User experience
 
 > Set of AI assistants trained with an in-house methodology.
 

@@ -4,7 +4,7 @@
 
 # N.º 02 · BiblioClick
 
-**Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
+**Estado registrado:** ● En operación · **Pilar:** Experiencia al usuario
 
 > Portada que organiza los recursos digitales de la biblioteca por facultad, programa y área de conocimiento.
 

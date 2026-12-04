@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.svg" alt="User experience. Digital services that bring resources and learning closer to every student and teacher." width="100%"></p>
 
-# P1 · User experience
+# 1 · User experience
 
 Digital services that bring resources and learning closer to every student and teacher.
 

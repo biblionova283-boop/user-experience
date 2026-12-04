@@ -4,7 +4,7 @@
 
 # N.º 01 · ApropIA
 
-**Estado registrado:** ● En operación · **Frente:** P1 Experiencia al usuario
+**Estado registrado:** ● En operación · **Pilar:** Experiencia al usuario
 
 > Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 

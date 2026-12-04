@@ -4,7 +4,7 @@
 
 # No. 01 · ApropIA
 
-**Registered state:** ● In operation · **Front:** P1 User experience
+**Registered state:** ● In operation · **Pillar:** User experience
 
 > Introductory, hands-on course on the responsible use of artificial intelligence in university life. It links to the platform where participants can get certified in the courses available there.
 

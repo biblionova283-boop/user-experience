@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/banner.es.svg" alt="Experiencia al usuario. Servicios digitales que acercan los recursos y el aprendizaje a cada estudiante y docente." width="100%"></p>
 
-# P1 · Experiencia al usuario
+# 1 · Experiencia al usuario
 
 Servicios digitales que acercan los recursos y el aprendizaje a cada estudiante y docente.
 
