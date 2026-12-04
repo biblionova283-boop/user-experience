@@ -4,7 +4,7 @@
 
 # N.º 01 · ApropIA
 
-**Estado registrado:** ● En operación · **Pilar:** Experiencia al usuario
+**Estado registrado:** ● En operación · **Pilar:** Experiencia de usuario
 
 > Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 
@@ -25,7 +25,7 @@ Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio
 Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
 
 - **818** usuarios inscritos, según la lista de participantes de la plataforma leída el 4 de diciembre de 2026 (el panel, con corte al 9 de octubre, decía 741).
-- Es la cifra del panel. El recuento de las demás experiencias lo aportó el equipo y no se verificó en la plataforma.
+- El recuento de las demás experiencias lo aportó el equipo y no se verificó en la plataforma.
 
 ## Datos leídos
 

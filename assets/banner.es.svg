@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Experiencia al usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora."><title>Experiencia al usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0F9E8"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><style>text{font-family:Poppins,"Century Gothic","Avenir Next","Segoe UI",Arial,sans-serif}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Experiencia de usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora."><title>Experiencia de usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0F9E8"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><style>text{font-family:Poppins,"Century Gothic","Avenir Next","Segoe UI",Arial,sans-serif}
 .b1{animation:rise 5s ease-in-out infinite alternate}.b2{animation:rise 6s ease-in-out -2s infinite alternate}
 @keyframes rise{from{transform:translateY(0)}to{transform:translateY(-8px)}}
 .d{animation:blink 1.4s ease-in-out infinite}.d2{animation-delay:.2s}.d3{animation-delay:.4s}
@@ -21,7 +21,7 @@
 .bub{animation:rise 5s ease-in-out infinite alternate}.bub2{animation-delay:-1.3s}.bub3{animation-delay:-2.6s}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="900" height="200" rx="18" fill="url(#bg)" stroke="#DCEFC6"/>
   <rect x="40" y="52" width="46" height="5" rx="2.5" fill="#7FB536"><animate attributeName="width" values="12;46;12" dur="5s" repeatCount="indefinite"/></rect>
-  <text x="40" y="100" font-size="34" font-weight="700" fill="#333">Experiencia al usuario</text>
+  <text x="40" y="100" font-size="34" font-weight="700" fill="#333">Experiencia de usuario</text>
   <text x="40" y="132" font-size="15" fill="#5F6672">La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.</text>
   <text x="40" y="172" font-size="12" font-weight="600" letter-spacing="2" fill="#4D7A17">BIBLIONOVA</text>
   <g transform="translate(500,0)"><g class="m">

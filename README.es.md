@@ -1,8 +1,8 @@
 [English](README.md) · **Español**
 
-<p align="center"><img src="assets/banner.es.svg" alt="Experiencia al usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora." width="100%"></p>
+<p align="center"><img src="assets/banner.es.svg" alt="Experiencia de usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora." width="100%"></p>
 
-# 1 · Experiencia al usuario
+# 1 · Experiencia de usuario
 
 La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.
 

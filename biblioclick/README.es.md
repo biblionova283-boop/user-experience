@@ -4,7 +4,7 @@
 
 # N.º 02 · BiblioClick
 
-**Estado registrado:** ● En operación · **Pilar:** Experiencia al usuario
+**Estado registrado:** ● En operación · **Pilar:** Experiencia de usuario
 
 > Portada que organiza los recursos digitales de la biblioteca por facultad, programa y área de conocimiento.
 
@@ -24,22 +24,22 @@ Que cada persona llegue a recursos pertinentes para su disciplina entre muchas b
 
 Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
 
-- **1.689.441** vistas desde el 1 de enero de 2021 y **486.504** en los últimos 12 meses (10 oct 2025 – 9 oct 2026).
-- **9** micromundos (por facultad y área) suman **444.078** vistas; el portal general, **1.245.363**; juntos dan las **1.689.441**. Visitantes*: **682.344** (464.129 del portal + 218.215 de los micromundos).
+- **486.504** vistas en los últimos 12 meses (10 oct 2025 – 9 oct 2026): **125.751** en los 9 micromundos y **360.753** en el portal general.
+- El panel guarda además un acumulado (**1.689.441** vistas) cuyo conteo arranca el 1 de enero de 2021, antes de que existieran los micromundos; por eso no se usa como historia del servicio.
 
-| Micromundo (facultad) | Vistas | Visitantes\* |
+| Micromundo (facultad), últimos 12 meses | Vistas | Visitantes\* |
 | --- | ---: | ---: |
-| Ciencias de la Salud y del Deporte | 239.306 | 112.579 |
-| Ciencias Administrativas, Económicas y Financieras | 72.430 | 34.805 |
-| Ciencias Sociales y Humanas | 44.172 | 23.140 |
-| Derecho | 39.414 | 20.036 |
-| Ingeniería y Ciencias Básicas | 25.011 | 13.784 |
-| Diseño, Comunicación y Bellas Artes | 13.195 | 7.589 |
-| Educación | 9.123 | 5.455 |
+| Ciencias de la Salud y del Deporte | 64.970 | 31.292 |
+| Ciencias Administrativas, Económicas y Financieras | 21.990 | 11.783 |
+| Ciencias Sociales y Humanas | 12.680 | 7.992 |
+| Derecho | 11.015 | 6.407 |
+| Ingeniería y Ciencias Básicas | 6.602 | 4.482 |
+| Diseño, Comunicación y Bellas Artes | 3.967 | 2.824 |
+| Educación | 3.100 | 2.207 |
 | Multidisciplinar | 992 | 541 |
-| Posgrados | 435 | 286 |
+| Posgrados (Dirección Nacional) | 435 | 286 |
 
-\*Suma de visitantes de cada página: una persona puede contarse varias veces; por eso las vistas son la cifra más estable.
+- Son vistas de página, no personas. \*Visitantes: suma de los de cada página; una persona puede contarse varias veces.
 
 ## Datos leídos
 

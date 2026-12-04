@@ -25,7 +25,7 @@ To build the skills to choose AI tools and apply them with judgement in academic
 Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
 
 - **818** enrolled users, per the platform participant list read on 4 December 2026 (the panel, at 9 October, said 741).
-- This is the panel figure. The count of the other experiences was supplied by the team and not checked on the platform.
+- The count of the other experiences was supplied by the team and not checked on the platform.
 
 ## Figures read
 

@@ -24,22 +24,22 @@ So that each person reaches resources relevant to their discipline among many su
 
 Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
 
-- **1,689,441** views since 1 January 2021 and **486,504** in the last 12 months (10 Oct 2025 – 9 Oct 2026).
-- **9** micromundos (by faculty and area) add up to **444,078** views; the general portal has **1,245,363**; together they make **1,689,441**. Visitors*: **682,344** (464,129 portal + 218,215 micromundos).
+- **486,504** views in the last 12 months (10 Oct 2025 – 9 Oct 2026): **125,751** in the 9 micro-worlds and **360,753** in the general portal.
+- The panel also keeps a cumulative figure (**1,689,441** views) whose count starts on 1 January 2021, before the micro-worlds existed, so it is not used as the service history.
 
-| Micromundo (faculty) | Views | Visitors\* |
+| Micro-world (faculty), last 12 months | Views | Visitors\* |
 | --- | ---: | ---: |
-| Health and Sport Sciences | 239,306 | 112,579 |
-| Administrative, Economic and Financial Sciences | 72,430 | 34,805 |
-| Social Sciences and Humanities | 44,172 | 23,140 |
-| Law | 39,414 | 20,036 |
-| Engineering and Basic Sciences | 25,011 | 13,784 |
-| Design, Communication and Fine Arts | 13,195 | 7,589 |
-| Education | 9,123 | 5,455 |
+| Health and Sport Sciences | 64,970 | 31,292 |
+| Administrative, Economic and Financial Sciences | 21,990 | 11,783 |
+| Social Sciences and Humanities | 12,680 | 7,992 |
+| Law | 11,015 | 6,407 |
+| Engineering and Basic Sciences | 6,602 | 4,482 |
+| Design, Communication and Fine Arts | 3,967 | 2,824 |
+| Education | 3,100 | 2,207 |
 | Multidisciplinary | 992 | 541 |
-| Postgraduate | 435 | 286 |
+| Postgraduate (National Office) | 435 | 286 |
 
-\*Sum of the visitors of each page: one person can be counted several times, so views are the steadier figure.
+- These are page views, not people. \*Visitors: sum of each page; one person can be counted several times.
 
 ## Figures read
 
