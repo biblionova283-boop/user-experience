@@ -26,7 +26,7 @@ Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o sopo
 - **Personalidad** (según su instrucción de sistema): amable, entusiasta, paciente y servicial; tono cálido y cercano, emojis con moderación, respuestas breves.
 - **Dos modos:** conversación libre sobre la biblioteca y flujos guiados con botones: acceso a la biblioteca digital, reserva de espacios, préstamo, soporte, bases de datos y renovación de reserva.
 - **Reglas que aparecen en el código:** cuatro tipos de espacio (individual, doble, grupal, sala interactiva), reservas de 45 minutos y una sola reserva activa por documento.
-- **Réplica:** la demostración reproduce esa apariencia y esos flujos con respuestas de ejemplo; no hay servidor ni datos reales.
+- **Réplica:** la demostración reproduce esa apariencia y esos flujos con respuestas de ejemplo y un catálogo ficticio que se consulta según lo que la persona pide (libros, espacios libres); no hay servidor ni datos reales.
 
 ## Datos leídos
 
