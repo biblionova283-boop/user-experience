@@ -33,6 +33,7 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
 .guia button,.guia a{font:500 .82rem/1 var(--sans);border-radius:999px;padding:.5rem .95rem;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
 .guia button:hover:not(:disabled),.guia a:hover{background:rgba(255,255,255,.14)}
 .guia button:disabled{opacity:.4;cursor:default}.guia .pr{background:var(--verde);border-color:var(--verde);color:#1d2b0b;font-weight:600}
+.guia button[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
 .guia svg{width:1rem;height:1rem;fill:currentColor}
 :focus-visible{outline:3px solid var(--verde-t);outline-offset:2px}
 @media (max-width:36rem){.top a.who small{display:none}#root{padding:.6rem;border-radius:12px}main{padding:0 .6rem}}
@@ -97,7 +98,7 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
   <div class="gp" aria-hidden="true"><i></i></div>
   <p class="gk"></p><h2 class="gt"></h2><p class="gx" aria-live="polite"></p>
   <div class="gb">
-    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button>
+    <button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button><button type="button" id="gs"></button><button type="button" id="gv" aria-pressed="false"></button>
     <a id="gh" href="https://github.com/biblionova283-boop/user-experience/tree/main/librin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span></span></a>
   </div>
 </section>
@@ -105,8 +106,8 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
 (function () {
   var D = {"dict":{"En proyección · prototipo":"In planning · prototype","La mascota y asistente virtual de la biblioteca digital: amable, entusiasta y paciente. Conversa libremente y guía con botones el acceso, las reservas, los préstamos y el soporte.":"The mascot and virtual assistant of the digital library: friendly, enthusiastic and patient. It chats freely and guides access, bookings, loans and support with buttons.","Conversación de ejemplo":"Sample conversation","Biblioteca · sede principal":"Library · main site","Cerrar el chat":"Close the chat","Opciones":"Options","Escribe tu mensaje":"Type your message","Enviar":"Send","¡Hola! 👋 Soy Librín. ¿En qué te ayudo hoy?":"Hi! 👋 I am Librín. How can I help you today?","Abrir o cerrar el chat de Librín":"Open or close the Librín chat","Conexión con el catálogo":"Connection to the catalogue","Chat":"Chat","Servidor":"Server","Catálogo":"Catalogue","Cada pregunta consulta un catálogo de ejemplo (títulos ficticios): en la versión real, Librín leería los datos de la biblioteca para responder según lo que haya.":"Each question queries a sample catalogue (fictitious titles): in the real version Librín would read the library data to answer according to what is available.","Lo que falta para salir a producción":"What is left before launch","Flujos de automatización":"Automation flows","Los flujos externos (verificar, reservar, renovar) no están en el repositorio: hay que confirmarlos con sus permisos antes de probar acciones.":"The external flows (verify, book, renew) are not in the repository: they must be confirmed, with their permissions, before testing any action.","Una sola implementación":"A single implementation","Hay un servidor propio y un conector antiguo; falta decidir cuál se mantiene.":"There is a dedicated server and an old connector; it remains to decide which one is kept.","Seguridad antes de desplegar":"Security before launch","Validar autenticación, acceso abierto entre sitios y archivos expuestos; hoy la verificación de disponibilidad responde «libre» si el flujo no contesta.":"Validate authentication, open cross-site access and exposed files; today the availability check answers 'free' if the flow does not respond.","Pruebas":"Tests","No hay pruebas ejecutadas ni se comprobó la disponibilidad del proveedor del modelo.":"No tests have been run and the availability of the model provider was not checked.","Despliegue":"Launch","Una página estática no ejecuta el servidor: tenerla accesible no acredita un asistente operativo.":"A static page does not run the server: having it reachable does not prove a working assistant.","Según la revisión del código del proyecto; no se ejecutó ni se probó nada.":"According to the review of the project's code; nothing was run or tested."},"attrs":[["Conversación de ejemplo","Sample conversation"],["Opciones","Options"],["Escribe tu mensaje","Type your message"],["Cerrar el chat","Close the chat"],["Abrir o cerrar el chat de Librín","Open or close the Librín chat"]],"guide":[{"sel":".lh","es":["Librín","La mascota y asistente virtual de la biblioteca digital. Todavía está en proyección: lo que ves es un prototipo con respuestas de ejemplo, sin servidor ni datos reales."],"en":["Librín","The mascot and virtual assistant of the digital library. It is still in planning: what you see is a prototype with sample answers, no server and no real data."]},{"sel":"#lwin","es":["La ventana de chat","Así se ve el asistente: cabecera con su cara, un punto verde de estado y respuestas amables. Los botones llevan por flujos guiados; también puedes escribir."],"en":["The chat window","This is the assistant: a header with its face, a green status dot and friendly answers. The buttons lead through guided flows; you can also type."]},{"sel":"#lchips","es":["Seis caminos","Acceso, reservar, préstamo, soporte, bases de datos y renovar reserva. Cada uno pregunta lo necesario y termina con un registro de ejemplo; nada se guarda."],"en":["Six paths","Access, book, loan, support, databases and renew booking. Each one asks what is needed and ends with a sample record; nothing is stored."]},{"sel":"#lb","es":["La burbuja","En el sitio, Librín vive como una burbuja flotante con su avatar y un saludo. Tócala para abrir o cerrar el chat."],"en":["The bubble","On the site, Librín lives as a floating bubble with its avatar and a greeting. Tap it to open or close the chat."]},{"sel":".lpend","es":["Lo que falta","Confirmar los flujos externos, elegir una sola implementación, revisar la seguridad, probar y desplegar. Sale de la revisión del código, no de una medición."],"en":["What is left","Confirm the external flows, choose a single implementation, review security, test and launch. It comes from the code review, not from a measurement."]}]};
   var UI = {
-    es: { rep: "Réplica", guide: "Guía", repo: "Ver en GitHub", back: "Volver al tablero", who: "← Volver al tablero", whos: "· ¿Quién somos?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio", note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones. Se puede recorrer superficialmente; si intentas salir verás un aviso de «hasta aquí».", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", step: "Paso", of: "de", gh: "Ficha técnica en GitHub" },
-    en: { rep: "Replica", guide: "Guide", repo: "View on GitHub", back: "Back to the board", who: "← Back to the board", whos: "· Who are we?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/#inicio", note: "Demo replica for blind review: logos, names and locations were removed. It can be explored superficially; if you try to leave you will see a 'this is as far as it goes' notice.", prev: "Back", next: "Next", fin: "Finish", close: "Close", step: "Step", of: "of", gh: "Technical sheet on GitHub" }
+    es: { rep: "Réplica", guide: "Guía", repo: "Ver en GitHub", back: "Volver al tablero", who: "← Volver al tablero", whos: "· ¿Quién somos?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio", note: "Réplica de demostración para revisión ciega: se retiraron logos, nombres y ubicaciones. Se puede recorrer superficialmente; si intentas salir verás un aviso de «hasta aquí».", voz: "🔊 Narrar", prev: "Anterior", next: "Siguiente", fin: "Terminar", close: "Cerrar", step: "Paso", of: "de", gh: "Ficha técnica en GitHub" },
+    en: { rep: "Replica", guide: "Guide", repo: "View on GitHub", back: "Back to the board", who: "← Back to the board", whos: "· Who are we?", whoh: "https://biblionova283-boop.github.io/ecosystem-dashboard/#inicio", note: "Demo replica for blind review: logos, names and locations were removed. It can be explored superficially; if you try to leave you will see a 'this is as far as it goes' notice.", voz: "🔊 Narrate", prev: "Back", next: "Next", fin: "Finish", close: "Close", step: "Step", of: "of", gh: "Technical sheet on GitHub" }
   };
   var lang = "es", root = document.getElementById("root"), nodes = [], attrs = [];
   var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
@@ -135,9 +136,32 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
     var a = document.getElementById("ga"), s = document.getElementById("gn"), c = document.getElementById("gs");
     a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === D.guide.length - 1 ? U.fin : U.next; c.textContent = U.close;
     panel.querySelector("#gh span").textContent = U.gh;
+    document.getElementById("gv").textContent = U.voz;
+    say();
   }
+  var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voz = false, tm = null, gv = document.getElementById("gv");
+  if (!synth) gv.hidden = true;
+  function stopVoz() { if (synth) synth.cancel(); clearTimeout(tm); }
+  function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
+  function say() {
+    stopVoz();
+    if (!voz || !synth || panel.hidden) return;
+    var g = D.guide[paso], u = new SpeechSynthesisUtterance(g[lang][0] + ". " + g[lang][1]), done = false;
+    u.lang = lang === "es" ? "es-ES" : "en-US";
+    function nx() { if (done) return; done = true; if (!voz || panel.hidden) return; if (paso >= D.guide.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
+    u.onend = nx; u.onerror = nx; synth.speak(u);
+  }
+  gv.addEventListener("click", function () {
+    voz = !voz; gv.setAttribute("aria-pressed", voz ? "true" : "false");
+    if (voz) { try { localStorage.setItem("bn-voz", "demo" + Date.now()); } catch (x) {} say(); } else stopVoz();
+  });
+  if (synth) synth.cancel();
+  try { localStorage.setItem("bn-voz", "enter" + Date.now()); } catch (x) {}
+  window.addEventListener("storage", function (e) { if (e.key === "bn-voz" && voz) offVoz(); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) offVoz(); });
+  window.addEventListener("pagehide", offVoz);
   function open() { panel.hidden = false; document.getElementById("bg").setAttribute("aria-pressed", "true"); show(0); document.getElementById("gn").focus({ preventScroll: true }); }
-  function close() { panel.hidden = true; document.getElementById("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); }
+  function close() { offVoz(); panel.hidden = true; document.getElementById("bg").setAttribute("aria-pressed", "false"); if (marked) marked.classList.remove("gon"); }
   document.getElementById("bg").addEventListener("click", function () { panel.hidden ? open() : close(); });
   document.getElementById("ga").addEventListener("click", function () { show(paso - 1); });
   document.getElementById("gn").addEventListener("click", function () { paso >= D.guide.length - 1 ? close() : show(paso + 1); });
