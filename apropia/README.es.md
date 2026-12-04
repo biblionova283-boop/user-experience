@@ -8,7 +8,7 @@
 
 > Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 
-**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=es) — el catálogo de experiencias de aprendizaje (ApropIA destacada, con el conteo de inscritos al pasar el cursor; reconstruido con el recuento del equipo) seguido de la página del curso ApropIA sin logos, nombres ni lugares, con guía, cambio ES/EN y un aviso de «hasta aquí» cuando un enlace saldría de la réplica.
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=es&v=2) — el catálogo de experiencias de aprendizaje (ApropIA destacada, con el conteo de inscritos al pasar el cursor; reconstruido con el recuento del equipo) seguido de la página del curso ApropIA sin logos, nombres ni lugares, con guía, cambio ES/EN y un aviso de «hasta aquí» cuando un enlace saldría de la réplica.
 
 ## Para quién
 

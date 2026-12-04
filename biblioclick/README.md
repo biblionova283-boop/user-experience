@@ -8,7 +8,7 @@
 
 > Landing page that organises the library's digital resources by faculty, programme and field of knowledge.
 
-**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/biblioclick/demo/?lang=en) — the real page, cleaned of logos, names and locations, with a guide and an ES/EN switch.
+**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/biblioclick/demo/?lang=en&v=2) — the real page, cleaned of logos, names and locations, with a guide and an ES/EN switch.
 
 ## For whom
 

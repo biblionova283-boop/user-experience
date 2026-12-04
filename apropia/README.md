@@ -8,7 +8,7 @@
 
 > Introductory, hands-on course on the responsible use of artificial intelligence in university life. It links to the platform where participants can get certified in the courses available there.
 
-**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=en) — the learning-experiences catalogue (ApropIA highlighted, enrolment count on hover; rebuilt from the team recount) followed by the ApropIA course page cleaned of logos, names and places, with a guide, an ES/EN switch and a "this is as far as it goes" notice when a link would leave the replica.
+**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=en&v=2) — the learning-experiences catalogue (ApropIA highlighted, enrolment count on hover; rebuilt from the team recount) followed by the ApropIA course page cleaned of logos, names and places, with a guide, an ES/EN switch and a "this is as far as it goes" notice when a link would leave the replica.
 
 ## For whom
 

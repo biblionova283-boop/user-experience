@@ -8,7 +8,7 @@
 
 > Conversational assistant for the digital library's services, with a web interface and a server.
 
-**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=en) — a demonstration chat with sample answers (no server, no real data), built from what the documentation and the planning board record; it lists what is left before launch, with a guide and an ES/EN switch.
+**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=en&v=2) — a demonstration chat with sample answers (no server, no real data), built from what the documentation and the planning board record; it lists what is left before launch, with a guide and an ES/EN switch.
 
 ## For whom
 

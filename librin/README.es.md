@@ -8,7 +8,7 @@
 
 > Asistente conversacional de servicios de la biblioteca digital, con interfaz web y servidor.
 
-**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=es) — un chat de demostración con respuestas de ejemplo (sin servidor ni datos reales), construido a partir de lo que registran la documentación y el tablero de planificación; incluye lo que falta para salir a producción, guía y cambio ES/EN.
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=es&v=2) — un chat de demostración con respuestas de ejemplo (sin servidor ni datos reales), construido a partir de lo que registran la documentación y el tablero de planificación; incluye lo que falta para salir a producción, guía y cambio ES/EN.
 
 ## Para quién
 
