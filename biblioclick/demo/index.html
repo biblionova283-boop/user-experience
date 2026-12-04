@@ -1001,8 +1001,8 @@ new MutationObserver(function(){run()}).observe(document.getElementById("root"),
 document.addEventListener("demolang",run);run()})();
 (function () {
   var G = {
-    es: { k: "Zona protegida", t: "¡Hasta aquí llega el mapa!", x: "Seguir te sacaría de la réplica hacia un recurso real. Para cuidar la revisión ciega, el recorrido termina aquí: lo que viste es lo que se puede explorar.", ok: "Entendido ▶", back: "Volver al tablero", lv: "Nivel de la réplica completado" },
-    en: { k: "Protected zone", t: "This is as far as the map goes!", x: "Going further would take you out of the replica to a real resource. To protect the blind review, the tour ends here: what you saw is what can be explored.", ok: "Got it ▶", back: "Back to the board", lv: "Replica level completed" }
+    es: { k: "Zona protegida", t: "¡Hasta aquí llega el mapa!", x: "Seguir te sacaría de la réplica hacia un recurso real. Para cuidar la revisión ciega, el recorrido termina aquí: lo que viste es lo que se puede explorar.", ok: "Entendido ▶", back: "Volver al tablero", lv: "Nivel de la réplica completado", gt: "¡Este Gem vive en Gemini!", gx: "En el sitio real, este botón abre el agente como un Gem dentro de Google Gemini. En la réplica no se abre para cuidar la revisión ciega: lo que ves aquí es todo lo que se puede explorar." },
+    en: { k: "Protected zone", t: "This is as far as the map goes!", x: "Going further would take you out of the replica to a real resource. To protect the blind review, the tour ends here: what you saw is what can be explored.", ok: "Got it ▶", back: "Back to the board", lv: "Replica level completed", gt: "This Gem lives in Gemini!", gx: "On the real site this button opens the agent as a Gem inside Google Gemini. In the replica it does not open, to protect the blind review: what you see here is everything that can be explored." }
   };
   var BOARD = { es: "https://biblionova283-boop.github.io/ecosystem-dashboard/es.html#inicio", en: "https://biblionova283-boop.github.io/ecosystem-dashboard/#inicio" };
   var st = document.createElement("style");
@@ -1030,15 +1030,15 @@ document.addEventListener("demolang",run);run()})();
   ov.className = "gt-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "gt-t");
   ov.innerHTML = '<div class="gt-box"><p class="gt-lv"></p><div class="gt-ic" aria-hidden="true"><span>🔒</span></div><p class="gt-k"></p><h2 id="gt-t"></h2><p class="gt-x"></p><div class="gt-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="gt-b"><button type="button" class="p"></button><a class="s" href="#"></a></div></div>';
   document.body.appendChild(ov);
-  var last = null;
+  var last = null, gemMode = false;
   function lang() { return window.demoLang === "en" ? "en" : "es"; }
   function paint() {
     var g = G[lang()];
-    ov.querySelector(".gt-lv").textContent = g.lv; ov.querySelector(".gt-k").textContent = g.k; ov.querySelector("h2").textContent = g.t;
-    ov.querySelector(".gt-x").textContent = g.x; ov.querySelector(".p").textContent = g.ok;
+    ov.querySelector(".gt-lv").textContent = g.lv; ov.querySelector(".gt-k").textContent = g.k; ov.querySelector("h2").textContent = gemMode && g.gt ? g.gt : g.t;
+    ov.querySelector(".gt-x").textContent = gemMode && g.gx ? g.gx : g.x; ov.querySelector(".p").textContent = g.ok;
     var a = ov.querySelector(".s"); a.textContent = g.back; a.href = BOARD[lang()];
   }
-  function show() { last = document.activeElement; paint(); ov.classList.add("on"); ov.querySelector(".p").focus({ preventScroll: true }); }
+  function show(gem) { gemMode = !!gem; last = document.activeElement; paint(); ov.classList.add("on"); ov.querySelector(".p").focus({ preventScroll: true }); }
   function hide() { ov.classList.remove("on"); if (last && last.focus) last.focus({ preventScroll: true }); }
   ov.addEventListener("click", function (e) { if (e.target === ov) hide(); });
   ov.querySelector(".p").addEventListener("click", hide);
@@ -1049,10 +1049,10 @@ document.addEventListener("demolang",run);run()})();
     var a = e.target.closest ? e.target.closest("#root a[href]") : null;
     if (!a) return;
     var h = a.getAttribute("href") || "";
-    if (h === "#" || /^https?:/i.test(h)) { e.preventDefault(); e.stopPropagation(); show(); }
+    if (h === "#" || /^https?:/i.test(h)) { e.preventDefault(); e.stopPropagation(); show(a.getAttribute("data-gem") === "1"); }
   }, true);
   /* and anything the page opens by script (search results, tutorial) */
-  window.open = function () { show(); return null; };
+  window.open = function () { show(false); return null; };
 })();
 </script>
 </body>

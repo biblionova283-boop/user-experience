@@ -8,7 +8,7 @@
 
 > Conjunto de asistentes de IA entrenados con una metodología propia.
 
-**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es) — página reconstruida con los datos documentados de los ocho agentes (sus instrucciones se ejecutan en un asistente de terceros, por eso no hay chat), con guía y cambio ES/EN.
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es) — la página de la suite tal como la ve la comunidad (ocho Gems de Gemini), sin logos, nombres, lugares ni enlaces a los Gems, con guía y cambio ES/EN. «Abrir en Gemini» muestra un aviso de «hasta aquí».
 
 ## Para quién
 
