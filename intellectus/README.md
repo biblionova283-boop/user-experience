@@ -8,6 +8,8 @@
 
 > Set of AI assistants trained with an in-house methodology.
 
+**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=en) — the real page, cleaned of logos, names and locations, with a guide and an ES/EN switch.
+
 ## For whom
 
 Students, teachers and researchers.

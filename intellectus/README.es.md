@@ -8,6 +8,8 @@
 
 > Conjunto de asistentes de IA entrenados con una metodología propia.
 
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es) — la página real, sin logos, nombres ni ubicaciones, con guía y cambio ES/EN.
+
 ## Para quién
 
 Estudiantes, docentes e investigadores.
