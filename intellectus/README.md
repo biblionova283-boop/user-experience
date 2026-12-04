@@ -6,7 +6,7 @@
 
 **Registered state:** ● In operation · **Pillar:** User experience
 
-> Set of AI assistants trained with an in-house methodology.
+> A suite of artificial-intelligence agents (Gems) trained with an in-house methodology, to make searching, citing and researching with AI friendlier.
 
 **Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=en) — the suite page as the community sees it (eight Gemini Gems), cleaned of logos, names, places and Gem links, with a guide and an ES/EN switch. "Open in Gemini" shows a "this is as far as it goes" notice.
 

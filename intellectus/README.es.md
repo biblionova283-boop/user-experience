@@ -6,7 +6,7 @@
 
 **Estado registrado:** ● En operación · **Pilar:** Experiencia de usuario
 
-> Conjunto de asistentes de IA entrenados con una metodología propia.
+> Suite de agentes de inteligencia artificial (Gems) entrenados con una metodología propia, para que buscar, citar e investigar con IA sea más amigable.
 
 **Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es) — la página de la suite tal como la ve la comunidad (ocho Gems de Gemini), sin logos, nombres, lugares ni enlaces a los Gems, con guía y cambio ES/EN. «Abrir en Gemini» muestra un aviso de «hasta aquí».
 
