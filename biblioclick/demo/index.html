@@ -1077,13 +1077,13 @@ document.addEventListener("demolang",run);run()})();
     });
   }
   window.addEventListener("resize", function () { var f = box.querySelector("iframe"); if (f) fit(f); });
-  function open(name) {
+  function open(name, term) {
     cur = name;
     var u = UI[L()];
     document.getElementById("root").style.display = "none";
     box.innerHTML = "<div class='bcm-bar'><button type='button' class='bcm-back'>" + u.back + "</button><p class='bcm-note'>" + u.note + "</p></div><iframe title='" + name.replace(/'/g, "") + "'></iframe>" + strip();
     var f = box.querySelector("iframe");
-    f.addEventListener("load", function () { hook(f); });
+    f.addEventListener("load", function () { hook(f); if (term) setTimeout(function () { mark(f, term); }, 450); });
     f.srcdoc = DOCS[name];
     box.classList.add("on"); window.scrollTo(0, 0);
     box.querySelector(".bcm-back").focus({ preventScroll: true });
@@ -1093,11 +1093,53 @@ document.addEventListener("demolang",run);run()})();
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cur && !document.querySelector(".gt-ov.on")) close(); });
   document.addEventListener("demolang", paint);
   var ga = document.getElementById("ga"); if (ga) ga.addEventListener("click", function () { if (cur) close(); });
+  function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  var TXT = {};
+  function plain(k) { if (TXT[k] == null) { var d = new DOMParser().parseFromString(DOCS[k], "text/html"); d.querySelectorAll("style,script").forEach(function (e) { e.remove(); }); TXT[k] = norm(d.body.textContent.replace(/\s+/g, " ")); } return TXT[k]; }
+  function mark(f, term) {
+    try {
+      var d = f.contentDocument, w = d.createTreeWalker(d.body, NodeFilter.SHOW_TEXT), n, q = norm(term);
+      while ((n = w.nextNode())) { if (n.parentNode.tagName === "SCRIPT" || n.parentNode.tagName === "STYLE") continue; if (norm(n.nodeValue).indexOf(q) >= 0) { var el = n.parentNode; el.style.outline = "3px solid #7FB536"; el.style.outlineOffset = "3px"; el.style.borderRadius = "6px"; window.scrollTo({ top: f.getBoundingClientRect().top + window.pageYOffset + el.getBoundingClientRect().top - 140, behavior: "smooth" }); return; } }
+    } catch (e) {}
+  }
+  function search(term) {
+    var q = norm(term).trim(); if (q.length < 2) return false;
+    var best = null, bn = 0, k, c, i;
+    for (k in DOCS) { if (norm(k).indexOf(q) >= 0) { best = k; bn = 1e9; break; } }
+    if (!best) for (k in DOCS) { var p = plain(k); c = 0; i = p.indexOf(q); while (i >= 0 && c < 999) { c++; i = p.indexOf(q, i + q.length); } if (c > bn) { bn = c; best = k; } }
+    if (!best) return false;
+    open(best, bn === 1e9 ? "" : term); return true;
+  }
   document.addEventListener("click", function (e) {
-    var a = e.target.closest ? e.target.closest("#root .card .btn-ver") : null; if (!a) return;
-    var card = a.closest(".card"), h3 = card && card.querySelector("h3"); if (!h3) return;
-    var name = h3.textContent.replace(/\s+/g, " ").trim(); if (!DOCS[name]) return;
-    e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); open(name);
+    if (cur || !e.target.closest) return;
+    var b = e.target.closest("#root button"); if (!b || !/Buscar|Search/.test(b.textContent)) return;
+    var inp = document.querySelector("#root input[type=text]"); if (!inp || !inp.value) return;
+    if (search(inp.value)) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
+  }, true);
+  document.addEventListener("keydown", function (e) {
+    if (cur || e.key !== "Enter" || !e.target || e.target.tagName !== "INPUT" || !e.target.closest("#root")) return;
+    if (search(e.target.value)) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
+  }, true);
+  var ALIAS = { "Posgrados": "Dirección Nacional de Posgrados" };
+  function facName(t) {
+    t = String(t || "").replace(/[^A-Za-zÁÉÍÓÚÜáéíóúüñÑ,\s]/g, " ").replace(/\s+/g, " ").trim();
+    if (DOCS[t]) return t; if (ALIAS[t]) return ALIAS[t];
+    var k, best = null; for (k in DOCS) { if (t.indexOf(k) >= 0 && (!best || k.length > best.length)) best = k; }
+    return best;
+  }
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || cur) return;
+    var name = null;
+    var card = e.target.closest("#root .card");
+    if (card) { var h3 = card.querySelector("h3"); name = h3 ? facName(h3.textContent) : null; }
+    if (!name) {
+      var a = e.target.closest("#root a.pill, #bibModal a, #root .search-results a, #root a[data-fac]");
+      if (a && !a.hasAttribute("data-gem") && !/Gemini|AstraBiblio/.test(a.textContent)) name = facName(a.textContent);
+    }
+    if (!name) return;
+    e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+    var md = document.getElementById("bibModal"); if (md) md.classList.remove("active");
+    open(name);
   }, true);
 })();
 
