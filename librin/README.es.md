@@ -4,7 +4,7 @@
 
 # N.º 04 · Librín
 
-**Estado registrado:** ◇ En proyección · **Pilar:** Experiencia al usuario
+**Estado registrado:** ○ Por documentar · **Pilar:** Experiencia al usuario
 
 > Asistente conversacional de servicios de la biblioteca digital, con interfaz web y servidor.
 
@@ -27,6 +27,12 @@ Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o sopo
 - **Dos modos:** conversación libre sobre la biblioteca y flujos guiados con botones: acceso a la biblioteca digital, reserva de espacios, préstamo, soporte, bases de datos y renovación de reserva.
 - **Reglas que aparecen en el código:** cuatro tipos de espacio (individual, doble, grupal, sala interactiva), reservas de 45 minutos y una sola reserva activa por documento.
 - **Réplica:** la demostración reproduce esa apariencia y esos flujos con respuestas de ejemplo y un catálogo ficticio que se consulta según lo que la persona pide (libros, espacios libres); no hay servidor ni datos reales.
+
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+Estado: **por documentar**, sin enlace publicado.
 
 ## Datos leídos
 

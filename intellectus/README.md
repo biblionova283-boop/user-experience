@@ -20,6 +20,23 @@ To support searching, citing, research, open science and legal queries.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+- **8** assistants in operation, each with a published link:
+
+- **Astra_Biblio** — academic search
+- **MentorMind** — research mentor
+- **LexBot Constitucional** — legal assistant
+- **Asesor de Ciencia Abierta** — science and publishing
+- **ATLAS** — bibliometrics and impact
+- **Google Scholar** — research training
+- **Normas APA 7** — citation and style
+- **Estilo Vancouver** — citation in health sciences
+
+- They are grouped under Intellectus because they match the 8 of its own page; to be confirmed with the owner.
+
 ## Figures read
 
 - **5** in the historical record

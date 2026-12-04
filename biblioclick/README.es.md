@@ -20,6 +20,27 @@ Que cada persona llegue a recursos pertinentes para su disciplina entre muchas b
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+- **1.689.441** vistas desde el 1 de enero de 2021 y **486.504** en los últimos 12 meses (10 oct 2025 – 9 oct 2026).
+- **9** micromundos (por facultad y área) suman **444.078** vistas; el portal general, **1.245.363**; juntos dan las **1.689.441**. Visitantes*: **682.344** (464.129 del portal + 218.215 de los micromundos).
+
+| Micromundo (facultad) | Vistas | Visitantes\* |
+| --- | ---: | ---: |
+| Ciencias de la Salud y del Deporte | 239.306 | 112.579 |
+| Ciencias Administrativas, Económicas y Financieras | 72.430 | 34.805 |
+| Ciencias Sociales y Humanas | 44.172 | 23.140 |
+| Derecho | 39.414 | 20.036 |
+| Ingeniería y Ciencias Básicas | 25.011 | 13.784 |
+| Diseño, Comunicación y Bellas Artes | 13.195 | 7.589 |
+| Educación | 9.123 | 5.455 |
+| Multidisciplinar | 992 | 541 |
+| Posgrados | 435 | 286 |
+
+\*Suma de visitantes de cada página: una persona puede contarse varias veces; por eso las vistas son la cifra más estable.
+
 ## Datos leídos
 
 - **8** facultades

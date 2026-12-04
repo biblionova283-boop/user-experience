@@ -17,7 +17,7 @@ Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 14 servici
 | 01 | [ApropIA](apropia/README.es.md) | ● En operación | restringida |
 | 02 | [BiblioClick](biblioclick/README.es.md) | ● En operación | abierta |
 | 03 | [Intellectus](intellectus/README.es.md) | ● En operación | abierta |
-| 04 | [Librín](librin/README.es.md) | ◇ En proyección | abierta |
+| 04 | [Librín](librin/README.es.md) | ○ Por documentar | abierta |
 
 ## Cómo leer las fichas
 
@@ -26,7 +26,7 @@ Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 14 servici
 - **◌ Por validar:** falta verlo; se nombra el dato que falta.
 - Un cero junto a un conteo indica algo no encontrado o no probado.
 
-Los estados son: ● en operación, ◐ en desarrollo, ◇ en proyección, ○ por verificar. Los conteos describen la selección, no resultados.
+Los estados son: ● en operación, ◐ en desarrollo, ○ por documentar. Los conteos describen la selección, no resultados.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

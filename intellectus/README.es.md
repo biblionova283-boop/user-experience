@@ -20,6 +20,23 @@ Acompañar la búsqueda, la citación, la investigación, la ciencia abierta y l
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+- **8** asistentes en operación, cada uno con enlace publicado:
+
+- **Astra_Biblio** — búsqueda académica
+- **MentorMind** — mentor de investigación
+- **LexBot Constitucional** — asistente jurídico
+- **Asesor de Ciencia Abierta** — ciencia y publicación
+- **ATLAS** — bibliometría e impacto
+- **Google Scholar** — formación investigativa
+- **Normas APA 7** — citación y estilo
+- **Estilo Vancouver** — citación en ciencias de la salud
+
+- Se agrupan bajo Intellectus porque coinciden con los 8 de su propia página; por confirmar con quien lo gestiona.
+
 ## Datos leídos
 
 - **5** en el registro histórico

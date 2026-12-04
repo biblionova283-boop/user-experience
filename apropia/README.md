@@ -20,6 +20,13 @@ To build the skills to choose AI tools and apply them with judgement in academic
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Library tracking panel (cut-off 9 October 2026)
+
+Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+
+- **741** enrolled users.
+- This is the panel figure. The count of the other experiences was supplied by the team and not checked on the platform.
+
 ## Figures read
 
 - **5** lessons

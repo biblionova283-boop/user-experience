@@ -17,7 +17,7 @@ This repository gathers the sheets of 4 initiatives from a set of 14 digital ser
 | 01 | [ApropIA](apropia/README.md) | ● In operation | restricted |
 | 02 | [BiblioClick](biblioclick/README.md) | ● In operation | open |
 | 03 | [Intellectus](intellectus/README.md) | ● In operation | open |
-| 04 | [Librín](librin/README.md) | ◇ Planned | open |
+| 04 | [Librín](librin/README.md) | ○ To document | open |
 
 ## How to read the sheets
 
@@ -26,7 +26,7 @@ This repository gathers the sheets of 4 initiatives from a set of 14 digital ser
 - **◌ To validate:** still to be seen; the missing item is named.
 - A zero next to a count means something was not found or not tested.
 
-States: ● in operation, ◐ in development, ◇ planned, ○ to verify. Counts describe the selection, not results.
+States: ● in operation, ◐ in development, ○ to document. Counts describe the selection, not results.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

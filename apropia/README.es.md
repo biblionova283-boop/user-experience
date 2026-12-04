@@ -20,6 +20,13 @@ Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+
+Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+
+- **741** usuarios inscritos.
+- Es la cifra del panel. El recuento de las demás experiencias lo aportó el equipo y no se verificó en la plataforma.
+
 ## Datos leídos
 
 - **5** lecciones
