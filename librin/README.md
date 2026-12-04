@@ -12,13 +12,21 @@
 
 ## For whom
 
-To document.
+Students, teachers, alumni and external users of the digital library (the profiles the assistant distinguishes when guiding access).
 
 ## Why it was created (per the registry)
 
-According to its routes, to let people verify, book, renew and request loans or support from a chat. Scope and audience: to document.
+According to its routes, to let people verify, book, renew and request loans or support from a chat. The formal motivation is not documented.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## How it looks and behaves
+
+- **Mascot:** Librín is a book with a friendly face (orange spine, blue cover, classification label); it lives as a floating bubble with a greeting and opens a blue chat window with a green status dot.
+- **Personality** (per its system prompt): friendly, enthusiastic, patient and helpful; warm, close tone, moderate emojis, short answers.
+- **Two modes:** free conversation about the library and guided flows with buttons: access to the digital library, space booking, loan, support, databases and booking renewal.
+- **Rules present in the code:** four kinds of space (individual, double, group, interactive room), 45-minute bookings and one active booking per ID.
+- **Replica:** the demo reproduces that look and those flows with sample answers; there is no server and no real data.
 
 ## Figures read
 

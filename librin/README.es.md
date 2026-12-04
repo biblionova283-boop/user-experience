@@ -12,13 +12,21 @@
 
 ## Para quién
 
-Por documentar.
+Estudiantes, docentes, egresados y usuarios externos de la biblioteca digital (son los perfiles que el asistente distingue al guiar el acceso).
 
 ## Por qué se creó (según el registro)
 
-Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o soporte desde un chat. Alcance y público: por documentar.
+Según sus rutas, permitir verificar, reservar, renovar y pedir préstamo o soporte desde un chat. La motivación formal no está documentada.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## Cómo se ve y cómo se comporta
+
+- **Mascota:** Librín es un libro con cara amable (lomo naranja, tapa azul, etiqueta de clasificación); vive como una burbuja flotante con un saludo y abre una ventana de chat azul con un punto verde de estado.
+- **Personalidad** (según su instrucción de sistema): amable, entusiasta, paciente y servicial; tono cálido y cercano, emojis con moderación, respuestas breves.
+- **Dos modos:** conversación libre sobre la biblioteca y flujos guiados con botones: acceso a la biblioteca digital, reserva de espacios, préstamo, soporte, bases de datos y renovación de reserva.
+- **Reglas que aparecen en el código:** cuatro tipos de espacio (individual, doble, grupal, sala interactiva), reservas de 45 minutos y una sola reserva activa por documento.
+- **Réplica:** la demostración reproduce esa apariencia y esos flujos con respuestas de ejemplo; no hay servidor ni datos reales.
 
 ## Datos leídos
 
