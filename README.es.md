@@ -1,10 +1,10 @@
 [English](README.md) · **Español**
 
-<p align="center"><img src="assets/banner.es.svg" alt="Experiencia al usuario. Servicios digitales que acercan los recursos y el aprendizaje a cada estudiante y docente." width="100%"></p>
+<p align="center"><img src="assets/banner.es.svg" alt="Experiencia al usuario. La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora." width="100%"></p>
 
 # 1 · Experiencia al usuario
 
-Servicios digitales que acercan los recursos y el aprendizaje a cada estudiante y docente.
+La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.
 
 Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 14 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
 

@@ -1,10 +1,10 @@
 **English** · [Español](README.es.md)
 
-<p align="center"><img src="assets/banner.svg" alt="User experience. Digital services that bring resources and learning closer to every student and teacher." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="User experience. The classic library service of guiding, teaching how to search and bringing resources closer, now digital and available at any hour." width="100%"></p>
 
 # 1 · User experience
 
-Digital services that bring resources and learning closer to every student and teacher.
+The classic library service of guiding, teaching how to search and bringing resources closer, now digital and available at any hour.
 
 This repository gathers the sheets of 4 initiatives from a set of 14 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
 
