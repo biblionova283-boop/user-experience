@@ -8,6 +8,8 @@
 
 > Portada que organiza los recursos digitales de la biblioteca por facultad, programa y área de conocimiento.
 
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/biblioclick/demo/?lang=es) — la página real, sin logos, nombres ni ubicaciones, con guía y cambio ES/EN.
+
 ## Para quién
 
 Estudiantes, docentes e investigadores de todas las facultades.

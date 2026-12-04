@@ -8,6 +8,8 @@
 
 > Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
 
+**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=es) — la página real, sin logos, nombres ni ubicaciones, con guía y cambio ES/EN.
+
 ## Para quién
 
 Estudiantes, docentes y personal administrativo.

@@ -8,6 +8,8 @@
 
 > Introductory, hands-on course on the responsible use of artificial intelligence in university life. It links to the platform where participants can get certified in the courses available there.
 
+**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=en) — the real page, cleaned of logos, names and locations, with a guide and an ES/EN switch.
+
 ## For whom
 
 Students, teachers and administrative staff.
