@@ -143,12 +143,13 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
   if (!synth) gv.hidden = true;
   function stopVoz() { if (synth) synth.cancel(); clearTimeout(tm); }
   function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
+  var sayId = 0;
   function say() {
-    stopVoz();
+    stopVoz(); var my = ++sayId;
     if (!voz || !synth || panel.hidden) return;
-    var g = D.guide[paso], u = new SpeechSynthesisUtterance(g[lang][0] + ". " + g[lang][1]), done = false;
+    var g = D.guide[paso], u = new SpeechSynthesisUtterance((g[lang][0] + ". " + g[lang][1]).replace(/[←→✕✓✦]/g, "")), done = false;
     u.lang = lang === "es" ? "es-ES" : "en-US";
-    function nx() { if (done) return; done = true; if (!voz || panel.hidden) return; if (paso >= D.guide.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
+    function nx() { if (done || my !== sayId) return; done = true; if (!voz || panel.hidden) return; if (paso >= D.guide.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
     u.onend = nx; u.onerror = nx; synth.speak(u);
   }
   gv.addEventListener("click", function () {
