@@ -6,6 +6,8 @@
 
 **Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+
 > Intellectus reúne ocho asistentes de IA con metodología propia para que buscar, citar e investigar con inteligencia artificial sea más amigable y más confiable.
 
 **Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/11q6WIjb3jRdUzZYRMaSPDasaTk4-uN3-a-B8XOlSmSc/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es)
@@ -74,14 +76,16 @@ La persona abre la página de la suite, elige el agente que necesita y lo abre e
 | Agentes en el panel | 8 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Cifra reportada; coincide con la página. |
 | Agentes en el registro histórico | 5 | Registro anterior. | Dato de otra fuente, no forma una serie. |
 | Instrucciones por agente | 4.000 a 11.800 caracteres | Documentación del responsable. | Solo se registra el tamaño. |
+| Visitantes (incluye Catalog-IA) | 42.303 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Usuarios alcanzados; la hoja no indica periodo. |
+| Vistas (incluye Catalog-IA) | 476.092 | Sin periodo informado. Misma fuente. | Vistas de página, no personas. |
 
-Son conteos de lo que existe, no de uso: no hay conversaciones, usuarios ni satisfacción medidos. Esta ficha no infiere crecimiento ni impacto.
+Los conteos de agentes describen lo que existe. Los visitantes y las vistas son de uso de las páginas, reportados en la hoja de estadística del equipo sin periodo informado; no hay conversaciones por agente ni satisfacción medidas. Esta ficha no infiere crecimiento ni impacto.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
 | Grupo | Impacto esperado | Evidencia hasta hoy |
 | --- | --- | --- |
-| Estudiantes | Aprender a construir ecuaciones de búsqueda, citar y estructurar un trabajo con apoyo de IA. | Ocho agentes publicados; sin medición de uso. |
+| Estudiantes | Aprender a construir ecuaciones de búsqueda, citar y estructurar un trabajo con apoyo de IA. | Ocho agentes publicados; 42.303 visitantes y 476.092 vistas reportados en la hoja de estadística del equipo (sin periodo informado); sin medición de uso por agente. |
 | Docentes | Un apoyo para guiar tesis y trabajos y para enseñar uso responsable de la IA. | Sin medición. |
 | Gestión | Un canal de atención a cualquier hora que refuerza los servicios de la biblioteca. | Sin medición. |
 
@@ -101,7 +105,7 @@ Los impactos son expectativas de diseño; se confirmarán cuando existan registr
 **Dificultades**
 
 - No se leyó el texto completo de las instrucciones de cada agente, solo su tamaño.
-- El uso por agente no se mide.
+- El uso por agente no se mide, y los visitantes y vistas reportados no tienen periodo informado.
 - Los agentes dependen de una plataforma de terceros para su ejecución.
 
 **Continuidad**

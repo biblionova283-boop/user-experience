@@ -6,6 +6,8 @@
 
 **Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
+**Data cut-off: 7 December 2026 (team statistics sheet)**
+
 > Intellectus brings together eight AI assistants with their own methodology so that searching, citing and researching with artificial intelligence is friendlier and more reliable.
 
 **Full technical sheet:** [Google Docs](https://docs.google.com/document/d/11q6WIjb3jRdUzZYRMaSPDasaTk4-uN3-a-B8XOlSmSc/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=en)
@@ -74,14 +76,16 @@ The person opens the suite's page, chooses the agent they need and opens it in G
 | Agents in the dashboard | 8 | 9 October 2026. Library tracking dashboard. | Reported figure; matches the page. |
 | Agents in the historical record | 5 | Earlier record. | Data from another source, does not form a series. |
 | Instructions per agent | 4,000 to 11,800 characters | Lead's documentation. | Only the size is recorded. |
+| Visitors (includes Catalog-IA) | 42,303 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Users reached; the sheet gives no period. |
+| Views (includes Catalog-IA) | 476,092 | No period reported. Same source. | Page views, not people. |
 
-These are counts of what exists, not of use: no conversations, users or satisfaction have been measured. This sheet does not infer growth or impact.
+The agent counts describe what exists. Visitors and views are page-use figures reported in the team statistics sheet with no period reported; no per-agent conversations or satisfaction have been measured. This sheet does not infer growth or impact.
 
 ## 6. Impact on students, teaching staff and management
 
 | Group | Expected impact | Evidence to date |
 | --- | --- | --- |
-| Students | Learn to build search equations, cite and structure a piece of work with AI support. | Eight agents published; no measurement of use. |
+| Students | Learn to build search equations, cite and structure a piece of work with AI support. | Eight agents published; 42,303 visitors and 476,092 views reported in the team statistics sheet (no period reported); no per-agent measurement of use. |
 | Teaching staff | Support for guiding theses and assignments and for teaching responsible use of AI. | No measurement. |
 | Management | A service channel available at any hour that reinforces the library's services. | No measurement. |
 
