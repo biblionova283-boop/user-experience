@@ -4,87 +4,153 @@
 
 # N.º 01 · ApropIA
 
-**Estado registrado:** ● En operación · **Pilar:** Experiencia de usuario
+**Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 4 de diciembre de 2026
 
-> Curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
+> ApropIA reúne en un solo curso de cinco horas una ruta de cinco lecciones, nueve misiones guiadas por un robot y una sección de ética, para que cada persona aprenda a elegir herramientas de IA y a declarar cómo las usa.
 
-**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=es&v=2) — el catálogo de experiencias de aprendizaje (ApropIA destacada, con el conteo de inscritos al pasar el cursor; reconstruido con el recuento del equipo) seguido de la página del curso ApropIA sin logos, nombres ni lugares, con guía, cambio ES/EN y un aviso de «hasta aquí» cuando un enlace saldría de la réplica.
-
-## Para quién
-
-Estudiantes, docentes y personal administrativo.
-
-## Por qué se creó (según el registro)
-
-Desarrollar habilidades para elegir herramientas de IA y aplicarlas con criterio en tareas académicas, de enseñanza e investigación. El problema de origen: por documentar.
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/1egnoI7szKt8KbmOVFNObDeFR37TUPmdOT44L5UvDkJA/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=es)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 1. Identificación de la iniciativa
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+| Campo | Información |
+| --- | --- |
+| Nombre | ApropIA: Formación Nivel 3, curso de introducción a la inteligencia artificial. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Experiencia de usuario, grupo Formación. |
+| Estado | En operación. Estructura verificada en la plataforma de aprendizaje el 3 de diciembre de 2026. |
+| Público | Estudiantes, docentes y personal administrativo. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
 
-- **818** usuarios inscritos, según la lista de participantes de la plataforma leída el 4 de diciembre de 2026 (el panel, con corte al 9 de octubre, decía 741).
-- El recuento de las demás experiencias lo aportó el equipo y no se verificó en la plataforma.
+## 2. Problema y oportunidad
 
-## Datos leídos
+La inteligencia artificial ya forma parte de las tareas académicas, de enseñanza y de investigación, pero elegir una herramienta, verificar lo que produce y declarar cómo se usó no son habilidades que se den por sentadas.
 
-- **5** lecciones
-- **9** misiones
-- **5 h** anunciadas
+La oportunidad es que la biblioteca, que ya forma en búsqueda, evaluación y citación de información, extienda esa alfabetización a la IA. El curso se ubica en el Nivel 3-III de su ruta de alfabetización informacional y está disponible a cualquier hora, también para quien estudia en modalidad virtual.
 
-- Las 5 lecciones, tal como se listan: (1) Introducción a la IA en la vida universitaria; (2) Redacción y estructura de textos académicos; (3) Imágenes y presentaciones; (4) Videos académicos; (5) Aplicaciones para investigación.
-- Las 9 misiones no están asignadas a lecciones en lo leído.
-- La plataforma lista 10 entradas numeradas; una es un registro de asistencia, no un módulo.
+El diagnóstico formal que motivó el curso no está documentado; figura en la sección 9.
 
-## Ruta de documentación
+## 3. Solución e innovación
 
-| Paso | Estado | Detalle |
+ApropIA es un curso introductorio y práctico sobre el uso responsable de la inteligencia artificial en la vida universitaria. Desarrolla habilidades para elegir herramientas de IA y aplicarlas con criterio en tareas académicas, de enseñanza e investigación. Vive como un módulo abierto de la plataforma de aprendizaje de la biblioteca.
+
+**Qué lo diferencia**
+
+- **Misiones con guía:** nueve misiones prácticas acompañadas por un robot animado, que se detiene si la persona prefiere menos movimiento.
+- **Ética incluida:** una sección sobre plagio, desinformación y declaración transparente del uso de IA en los trabajos.
+- **Criterio antes que herramienta:** criterios para elegir modelos según la tarea, con ejemplos para texto, imágenes, video e investigación.
+- **Articulación con la biblioteca:** presenta la suite de agentes de IA (Gems) documentada en la ficha de Intellectus y una sección de automatización con Google Apps Script.
+- **Diseño asistido por IA:** según el responsable del proyecto, el equipo construyó el curso con IA conectada mediante MCP; esa conexión no se pudo verificar.
+
+**En una frase:** ApropIA reúne en un solo curso de cinco horas una ruta de cinco lecciones, nueve misiones guiadas por un robot y una sección de ética, para que cada persona aprenda a elegir herramientas de IA y a declarar cómo las usa.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Funcionamiento y soporte tecnológico
+
+**Cómo se usa:** (1) la persona abre la experiencia en la plataforma con su sesión institucional; (2) elige una lección o consulta las nueve misiones, que ofrecen una segunda forma de orientarse; (3) usa los espacios de ejercicios, foro, calificaciones y certificados, y el control de asistencia.
+
+| Componente | Función | Soporte |
 | --- | --- | --- |
-| 1 · El antes | ◌ Sin línea base | Por documentar: Diagnóstico del problema y punto de partida |
-| 2 · Lo que existe hoy | ● Visto | Estructura inspeccionada con acceso autorizado, 3 dic 2026; La plataforma lista 10 entradas: una es registro de asistencia, no un módulo |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ◐ Declarado | Acceso: restringida |
+| Plataforma de aprendizaje | Contenidos, acceso, seguimiento, calificaciones y certificados. | Módulo abierto de una plataforma de terceros, grupo Biblioteca. |
+| Lecciones | Ruta de cinco lecciones con materiales por tema. | Página de contenido en HTML propio. |
+| Misiones | Nueve misiones prácticas guiadas. | Sección interactiva «Misiones con tu guía». |
+| Robot guía | Acompaña las misiones. | Ilustración animada en SVG con respeto al movimiento reducido. |
+| Intellectus | Presenta los agentes de IA de la biblioteca. | Suite de agentes (Gems). |
+| Apps Script con IA | Ejemplos de automatización para hojas de cálculo, formularios y documentos. | Google Apps Script. |
+
+**Las cinco lecciones**
+
+| Lección | Contenido visible |
+| --- | --- |
+| 1. Introducción a la IA en la vida universitaria | Conceptos de IA, prompts, agentes y aplicaciones en educación superior; mitos y realidades. |
+| 2. Redacción y estructura de textos académicos | Generación y revisión de texto, con materiales sobre ChatGPT, Grammarly, QuillBot y LanguageTool. |
+| 3. Imágenes y presentaciones | Generación de imágenes y diseño de presentaciones, con ejemplos de DALL·E, Canva Magic Media y Adobe Firefly. |
+| 4. Videos académicos | Video a partir de texto, generación de voz y avatares, con ejemplos de Pictory, Lumen5, HeyGen e InVideo. |
+| 5. Aplicaciones para investigación | Búsqueda, revisión de literatura, síntesis y análisis de documentos, con ejemplos de Elicit, SciSpace, Perplexity, NotebookLM y Connected Papers. |
+
+## 5. Resultados y cifras disponibles
+
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
+| --- | --- | --- | --- |
+| Inscritos | 818 | 4 de diciembre de 2026. Lista de participantes de la plataforma (estado «Seguidor»). | Personas inscritas; no equivale a finalización. |
+| Inscritos en el panel | 741 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Cifra anterior; sirve para ver la evolución. |
+| Lecciones | 5 | 3 de diciembre de 2026. Vista de Lecciones. | Ruta principal. |
+| Misiones | 9 | 3 de diciembre de 2026. Vista de Lecciones. | No están asignadas a lecciones en lo leído. |
+| Duración anunciada | 5 horas | Portada del curso. | Anunciada, no medida. |
+| Certificado | 5 horas | Portada del curso. | Anunciado; los requisitos están por confirmar. |
+| Entradas numeradas | 10 | Temario de la plataforma. | Una de ellas es el registro de asistencia, no un módulo. |
+
+Una cifra de inscritos describe cuántas personas se registraron; no mide finalización ni aprendizaje. Esas medidas están por validar (sección 9).
+
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Lo que el curso ofrece | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Una ruta práctica de cinco horas para usar IA con criterio en trabajos académicos y declarar su uso. | 818 inscritos en total, sin desglose por tipo de persona. |
+| Docentes | Orientación para elegir herramientas de IA en redacción, material visual e investigación, y para enseñar su uso ético. | Estructura del curso verificada; sin medición de uso por docentes. |
+| Gestión | Formación abierta al personal administrativo y una sola experiencia con listas de participantes y calificaciones. | Lista de participantes consultada el 4 de diciembre de 2026. |
+
+Aún no hay medición de aprendizaje ni de finalización. Por eso esta ficha presenta alcance y oferta, y no declara impacto.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Cómo se construyó (técnico)
+## 7. Implementación, dificultades y continuidad
 
-Solo lo que registran las fuentes; no se infiere nada.
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Renovación del curso: portada, ruta de lecciones, misiones, ética y selección de modelos | Octubre de 2026 | Publicada, según el inventario del planificador de actualización. |
+| Verificación de la estructura en la plataforma | 3 de diciembre de 2026 | Realizada con acceso autorizado. |
+| Lectura de la lista de participantes | 4 de diciembre de 2026 | 818 inscritos. |
 
-- ● Vive como un módulo de una plataforma de aprendizaje de terceros (tipo «módulo abierto», grupo biblioteca), visto con acceso autorizado el 3 de diciembre de 2026.
-- ● Estructura en la plataforma: 5 lecciones principales y 9 misiones, con 5 horas anunciadas.
-- ◐ Se anuncia un certificado de 5 horas.
-- ◐ Según quien lo gestiona, el curso redirige a la plataforma donde las personas pueden certificarse en los cursos disponibles allí.
-- ◐ Según quien lo gestiona, lo construyó el equipo de BiblioNova con inteligencia artificial conectada por MCP, que también aportó el diseño.
-- ● En la cuenta de IA que usa el equipo hay un planner de actualización de este curso (inventario del curso tal como estaba publicado en octubre de 2026). Lista lo renovado: una portada con banner, estadísticas y tarjetas de texto; una sección de Apps Script con un ejemplo corto; descripciones y secciones internas de las lecciones 1 a 10; una sección sobre la suite de agentes; criterios para elegir modelos; una sección de ética; una identidad visual con un robot guía animado, hecha con SVG animado que se detiene con la preferencia de reducir movimiento; y una sección interactiva «Misiones con tu guía».
-- ● El mismo planner plantea un plan de 7 fases para el equipo docente: diagnóstico académico, diseño instruccional, contenido y fuentes, tono, ética e integridad, validación y piloto, y publicación y mantenimiento. Ninguna de sus 28 tareas estaba marcada cuando se leyó.
-- ● La portada del curso en la plataforma, abierta con acceso autorizado el 3 de diciembre de 2026, es una página de contenido HTML propio (unos 30 bloques de estilo y 5 marcos incrustados): un banner que anuncia 5 lecciones, 5 horas y un certificado de 5 horas; un objetivo declarado; un bloque «Elige tu ruta» con las 5 lecciones; «Misiones con tu guía» con 9 misiones conducidas por el robot guía; y una sección «Google Apps Script + IA» con ejemplos de automatización de hojas de cálculo, formularios y documentos. Coincide con lo que el planner lista como renovado.
-- ● Dentro del curso, la lección 1 trata qué es la IA, qué es un prompt, qué es un agente, la IA en la educación superior y mitos frente a realidades; la segunda entrada compara cinco modelos de IA de uso general; la tercera presenta la suite de agentes de la biblioteca (los mismos de la ficha de Intellectus).
-- ◌ La conexión MCP en sí no se encontró: al buscar en esa cuenta el nombre del curso, el de la plataforma y «MCP» no apareció una sesión que muestre el curso construyéndose por MCP.
+**Dificultades**
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+- Las nueve misiones no están asignadas a lecciones en lo leído.
+- No hay criterios de evaluación de las misiones ni requisitos del certificado documentados.
+- No hay reporte de finalización, aprobación ni certificados emitidos.
+- El planificador de actualización tiene un plan de siete fases y 28 tareas; ninguna estaba marcada al leerlo.
 
-- ◌ Cómo se evalúan las misiones y qué exige el certificado
-- ◌ Qué sesión de IA y qué conexión MCP se usaron para construir y publicar el curso
+**Continuidad**
+
+- **Próximos pasos:** definir la evaluación de las misiones y el certificado, obtener un reporte de finalización con fecha de corte, asignar misiones a lecciones y completar el plan de siete fases (diagnóstico académico, diseño instruccional, contenido y fuentes, tono, ética e integridad, validación y piloto, publicación y mantenimiento).
+- **Sostenibilidad:** mantener el curso y actualizar las herramientas citadas.
+- **Ampliación:** sumar misiones y recursos con la suite Intellectus y una evaluación comparable del aprendizaje.
+- **Réplica:** el módulo puede reproducirse en otras instancias de la plataforma con la misma estructura.
+
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Vista de Lecciones de la plataforma, 3 de diciembre de 2026. | Estructura, lecciones, misiones y horas. | Institucional, restringido. |
+| E02 | Vista de Calificaciones, 4 de diciembre de 2026. | 818 inscritos. | Institucional, restringido. |
+| E03 | Planificador de actualización del curso, octubre de 2026. | Renovación y plan de siete fases. | Cuenta de IA del equipo. |
+| E04 | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado y 741 inscritos. | Interno. |
+| E05 | Réplica anónima del curso preparada para la revisión ciega. | Apariencia y recorrido del curso. | Público. |
+
+## 9. Datos pendientes de validación
+
+- Código de la ficha, fecha formal de inicio y acta que la respalde.
+- Diagnóstico del problema original y línea base antes del curso.
+- Responsables por fase y dedicación del equipo; presupuesto y costos.
+- Criterios de evaluación de las misiones y requisitos para obtener el certificado.
+- Reporte con fecha de corte y definición de cada medida: inscritos, activos, finalizaron, aprobaron y certificados emitidos.
+- Indicador de aprendizaje que permita valorar el avance en competencias de IA.
+- Qué cuenta como módulo: la plataforma lista 10 entradas numeradas y el curso anuncia 5 lecciones.
+- Videollamada del 24/02/2026 citada en el material de origen: confirmar acta o documento.
+- Conexión de IA (MCP) usada para construir el curso: no se encontró evidencia en la cuenta revisada.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 10. Narrativa de innovación para WURI
 
-**● Visto**
+Una biblioteca universitaria suele enseñar a buscar, evaluar y citar información. ApropIA lleva esa misma tarea a la inteligencia artificial: no enseña una herramienta, enseña a elegirla, a verificar lo que produce y a declarar cómo se usó.
 
-- Estructura inspeccionada con acceso autorizado, 3 dic 2026
-- La plataforma lista 10 entradas: una es registro de asistencia, no un módulo
+La innovación está en cómo lo hace: nueve misiones prácticas guiadas por un robot animado, una sección de ética integrada en la ruta, criterios para escoger modelos según la tarea y la conexión con la suite de agentes de la biblioteca, todo en la plataforma donde la comunidad ya aprende y puede certificarse.
 
-**◐ Declarado**
-
-- Certificado de 5 h anunciado
-
-**◌ Por validar**
-
-- Inscritos, finalización y resultado de aprendizaje
+Hoy el curso está en operación y suma 818 inscritos. Lo que falta demostrar es cuántas personas lo terminan y qué aprenden; esa medición es el siguiente paso, y la ficha lo dice abiertamente en lugar de suponerlo.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
