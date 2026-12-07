@@ -6,7 +6,7 @@
 
 La atención de siempre de una biblioteca —orientar, enseñar a buscar, acercar los recursos— ahora en digital y a cualquier hora.
 
-Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 14 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
+Este repositorio reúne las fichas de 4 iniciativas de un conjunto de 9 servicios y herramientas digitales de una biblioteca universitaria. Cada ficha explica qué es la iniciativa, para quién es, por qué se creó y qué evidencia hay, separando lo visto, lo declarado y lo que falta comprobar.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

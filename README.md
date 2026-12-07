@@ -6,7 +6,7 @@
 
 The classic library service of guiding, teaching how to search and bringing resources closer, now digital and available at any hour.
 
-This repository gathers the sheets of 4 initiatives from a set of 14 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
+This repository gathers the sheets of 4 initiatives from a set of 9 digital services and tools of a university library. Each sheet explains what the initiative is, who it is for, why it was created and what evidence exists, separating what was seen, what is declared and what is still to be checked.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
