@@ -6,7 +6,7 @@
 
 **Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 4 December 2026 (review)
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > BiblioClick turns the general list of subscribed resources into a front page with its own entry point for each faculty, so that each person reaches the resources of their discipline in a few clicks.
 
@@ -65,12 +65,12 @@ The person enters the front page, chooses their faculty (or the multidisciplinar
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Visitors | 117,531 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Users reached; the sheet gives no period. |
-| Views | 713.75 (to be confirmed) | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Shown as it appears in the sheet; it may be 713,750, to be confirmed. Page views, not people. |
+| Visitors | 117,531 | No period reported. Cut-off 7 December 2026. | Users reached; the sheet gives no period. |
+| Views | 713.75 (to be confirmed) | No period reported. Cut-off 7 December 2026. | Shown as it appears in the sheet; it may be 713,750, to be confirmed. Page views, not people. |
 | Faculties and routes | 8 + 2 | 3 December 2026. Front page review. | Eight faculties and two complementary routes. |
 | Search operators | 3 | 3 December 2026. | AND, OR, NOT. |
 
-The visitor and view figures were reported in the team statistics sheet (cut-off 7 December 2026) and replace the earlier tracking-dashboard readings; the sheet gives no period, and one person may be counted several times in the views. There is no measurement of relevance or task success.
+The visitor and view figures were reported with cut-off 7 December 2026 and replace the earlier tracking-dashboard readings; the sheet gives no period, and one person may be counted several times in the views. There is no measurement of relevance or task success.
 
 ## 6. Impact on students, teaching staff and management
 
@@ -78,7 +78,7 @@ The visitor and view figures were reported in the team statistics sheet (cut-off
 | --- | --- | --- |
 | Students | Reach the resources of their programme without going through the whole catalogue. | Views per micro-world; no measurement of task success. |
 | Teaching staff | Find databases, books and journals in their area and the search guide. | Use measured in views; no assessment by teaching staff. |
-| Management | See which faculties use the front page and guide the promotion and subscription of resources. | Visitors and views reported in the team statistics sheet (cut-off 7 December 2026, no period reported). |
+| Management | See which faculties use the front page and guide the promotion and subscription of resources. | Visitors and views reported with cut-off 7 December 2026, no period reported. |
 
 The use measured is viewing. The relevance of the resources for each discipline has not yet been tested with students and teaching staff.
 
@@ -88,7 +88,7 @@ The use measured is viewing. The relevance of the resources for each discipline 
 
 | Milestone | Date | Status |
 | --- | --- | --- |
-| Entry in the team statistics sheet | 7 December 2026 | In operation, with 117,531 visitors and views (to be confirmed). |
+| Figures entry | 7 December 2026 | In operation, with 117,531 visitors and views (to be confirmed). |
 | Review of the front page and the search guide | 3 December 2026 | Done. |
 | Anonymous replica of the front page and of each micro-world for blind review | December 2026 | Published. |
 
@@ -110,7 +110,7 @@ The use measured is viewing. The relevance of the resources for each discipline 
 | Code | Evidence | What it supports | Access |
 | --- | --- | --- | --- |
 | E01 | Public front page and micro-worlds, reviewed on 3 December 2026. | Structure by faculty and search guide. | Public. |
-| E02 | Team statistics sheet, cut-off 7 December 2026. | 117,531 visitors and views (713.75, to be confirmed); no period reported. | Internal. |
+| E02 | Figures record, cut-off 7 December 2026. | 117,531 visitors and views (713.75, to be confirmed); no period reported. | Internal. |
 | E03 | Anonymous replica of the front page and the ten pages. | Appearance and walkthrough. | Public. |
 
 ## 9. Data pending validation
@@ -130,7 +130,7 @@ A university library usually offers a single list of resources for the whole com
 
 The innovation lies in that organisation by micro-worlds and in a search guide that teaches how to build equations, supported by a dashboard that measures where each page is used.
 
-Today it operates and the team statistics sheet reports 117,531 visitors and 713.75 views (to be confirmed), with no period reported. What remains to be shown is whether people find what they need faster; that relevance test is the next step.
+Today it operates and the figures reported are 117,531 visitors and 713.75 views (to be confirmed), with no period reported. What remains to be shown is whether people find what they need faster; that relevance test is the next step.
 
 ---
 

@@ -6,7 +6,7 @@
 
 **Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 4 de diciembre de 2026 (revisión)
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > BiblioClick convierte la lista general de recursos suscritos en una portada con una entrada propia para cada facultad, para que cada persona llegue en pocos clics a los recursos de su disciplina.
 
@@ -65,12 +65,12 @@ La persona entra a la portada, elige su facultad (o la ruta multidisciplinar o d
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Visitantes | 117.531 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Usuarios alcanzados; la hoja no indica periodo. |
-| Vistas | 713.75 (dato por confirmar) | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Se muestra tal como aparece en la hoja; podría ser 713.750, dato por confirmar. Vistas de página, no personas. |
+| Visitantes | 117.531 | Sin periodo informado. Corte 7 de diciembre de 2026. | Usuarios alcanzados; la hoja no indica periodo. |
+| Vistas | 713.75 (dato por confirmar) | Sin periodo informado. Corte 7 de diciembre de 2026. | Se muestra tal como aparece en la hoja; podría ser 713.750, dato por confirmar. Vistas de página, no personas. |
 | Facultades y rutas | 8 + 2 | 3 de diciembre de 2026. Revisión de la portada. | Ocho facultades y dos rutas complementarias. |
 | Operadores de búsqueda | 3 | 3 de diciembre de 2026. | AND, OR, NOT. |
 
-Las cifras de visitantes y vistas fueron reportadas en la hoja de estadística del equipo (corte 7 de diciembre de 2026) y reemplazan las lecturas anteriores del panel de seguimiento; la hoja no informa periodo, y una persona puede contarse varias veces en las vistas. No hay medición de pertinencia ni de éxito de tarea.
+Las cifras de visitantes y vistas fueron reportadas con corte 7 de diciembre de 2026 y reemplazan las lecturas anteriores del panel de seguimiento; la hoja no informa periodo, y una persona puede contarse varias veces en las vistas. No hay medición de pertinencia ni de éxito de tarea.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
@@ -78,7 +78,7 @@ Las cifras de visitantes y vistas fueron reportadas en la hoja de estadística d
 | --- | --- | --- |
 | Estudiantes | Llegar a los recursos de su programa sin recorrer el catálogo completo. | Vistas por micromundo; sin medición de éxito de tarea. |
 | Docentes | Encontrar bases, libros y revistas de su área y la guía de búsqueda. | Uso medido en vistas; sin valoración docente. |
-| Gestión | Ver qué facultades usan la portada y orientar la difusión y la suscripción de recursos. | Visitantes y vistas reportados en la hoja de estadística del equipo (corte 7 de diciembre de 2026, sin periodo informado). |
+| Gestión | Ver qué facultades usan la portada y orientar la difusión y la suscripción de recursos. | Visitantes y vistas reportados con corte 7 de diciembre de 2026, sin periodo informado. |
 
 El uso medido es de visualización. La pertinencia de los recursos para cada disciplina aún no se ha puesto a prueba con estudiantes y docentes.
 
@@ -88,7 +88,7 @@ El uso medido es de visualización. La pertinencia de los recursos para cada dis
 
 | Hito | Fecha | Estado |
 | --- | --- | --- |
-| Registro en la hoja de estadística del equipo | 7 de diciembre de 2026 | Operación, con 117.531 visitantes y vistas (dato por confirmar). |
+| Registro de cifras | 7 de diciembre de 2026 | Operación, con 117.531 visitantes y vistas (dato por confirmar). |
 | Revisión de la portada y de la guía de búsqueda | 3 de diciembre de 2026 | Realizada. |
 | Réplica anónima de la portada y de cada micromundo para la revisión ciega | Diciembre de 2026 | Publicada. |
 
@@ -110,7 +110,7 @@ El uso medido es de visualización. La pertinencia de los recursos para cada dis
 | Cód. | Evidencia | Qué respalda | Acceso |
 | --- | --- | --- | --- |
 | E01 | Portada pública y micromundos, revisados el 3 de diciembre de 2026. | Estructura por facultad y guía de búsqueda. | Público. |
-| E02 | Hoja de estadística del equipo, corte 7 de diciembre de 2026. | 117.531 visitantes y vistas (713.75, dato por confirmar); sin periodo informado. | Interno. |
+| E02 | Registro de cifras, corte 7 de diciembre de 2026. | 117.531 visitantes y vistas (713.75, dato por confirmar); sin periodo informado. | Interno. |
 | E03 | Réplica anónima de la portada y de las diez páginas. | Apariencia y recorrido. | Público. |
 
 ## 9. Datos pendientes de validación
@@ -130,7 +130,7 @@ Una biblioteca universitaria suele ofrecer un único listado de recursos para to
 
 La innovación está en esa organización por micromundos y en una guía de búsqueda que enseña a construir ecuaciones, apoyadas en un panel que mide dónde se usa cada página.
 
-Hoy opera y la hoja de estadística del equipo reporta 117.531 visitantes y 713.75 vistas (dato por confirmar), sin periodo informado. Lo que falta demostrar es si las personas encuentran más rápido lo que necesitan; esa prueba de pertinencia es el siguiente paso.
+Hoy opera y se reportan 117.531 visitantes y 713.75 vistas (dato por confirmar), sin periodo informado. Lo que falta demostrar es si las personas encuentran más rápido lo que necesitan; esa prueba de pertinencia es el siguiente paso.
 
 ---
 
