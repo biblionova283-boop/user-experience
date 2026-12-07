@@ -47,6 +47,10 @@ Intellectus es una suite de ocho agentes de IA, cada uno creado como un Gem de G
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
+## Componente · Catalog-IA
+
+Catalog-IA se suma a Intellectus como componente. Es un modelo de lenguaje, registrado **en desarrollo**, que asignaría metadatos, materias y clasificación Dewey de forma semiautomática en procesos técnicos, con validación humana prevista: la IA propone y la persona catalogadora acepta, corrige o rechaza. Aún no hay evidencia pública de operación; quedan pendientes el modelo usado, una muestra piloto, el acuerdo con la catalogación experta y el tiempo por registro. Su antigua ficha independiente: [Google Docs](https://docs.google.com/document/d/1jOiBM_-M4x-yRMoCif39PW-nD6UgbXWZrahCwdUzMbM/preview).
+
 ## 4. Funcionamiento y soporte tecnológico
 
 La persona abre la página de la suite, elige el agente que necesita y lo abre en Gemini con su cuenta. Cada agente conversa dentro de su especialidad, con base en su instrucción de sistema y sus documentos.
