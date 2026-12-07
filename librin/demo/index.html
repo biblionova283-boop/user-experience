@@ -139,18 +139,60 @@ main{max-width:58rem;margin:1rem auto 6rem;padding:0 1rem}
     document.getElementById("gv").textContent = U.voz;
     say();
   }
+  /* ---------- motor de voz: elige voz por idioma, parte en frases, vigila bloqueos ---------- */
+  var BNV = (function () {
+    var syn = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voices = [], tok = 0;
+    function load() { try { voices = syn.getVoices() || []; } catch (e) {} }
+    if (syn) { load(); if (syn.addEventListener) syn.addEventListener("voiceschanged", load); }
+    function pick(l) {
+      var p = l.slice(0, 2).toLowerCase(), best = null;
+      voices.forEach(function (v) { var vl = String(v.lang || "").replace("_", "-").toLowerCase(); if (vl.indexOf(p) !== 0) return; if (vl === l.toLowerCase()) { if (!best || String(best.lang).replace("_", "-").toLowerCase() !== l.toLowerCase()) best = v; } else if (!best) best = v; });
+      return best;
+    }
+    function chunks(t) {
+      var parts = t.match(/[^.!?;:]+[.!?;:]*s*/g) || [t], out = [], cur = "";
+      parts.forEach(function (s) { if (cur && (cur + s).length > 150) { out.push(cur); cur = s; } else cur += s; });
+      if (cur) out.push(cur);
+      return out.map(function (s) { return s.trim(); }).filter(Boolean);
+    }
+    return {
+      ok: !!syn,
+      cancel: function () { tok++; if (syn) syn.cancel(); },
+      speak: function (text, l, end, fail) {
+        if (!syn) { if (fail) fail("no-synth"); return; }
+        var my = ++tok; syn.cancel(); load();
+        if (voices.length && !pick(l)) { if (fail) setTimeout(function () { if (my === tok) fail("no-voice"); }, 0); return; }
+        var q = chunks(text), i = 0;
+        function next() {
+          if (my !== tok) return;
+          if (i >= q.length) { if (end) end(); return; }
+          var u = new SpeechSynthesisUtterance(q[i++]), v = pick(l), fired = false, wd;
+          u.lang = v && v.lang ? v.lang : l; if (v) u.voice = v;
+          function adv() { if (fired || my !== tok) return; fired = true; clearTimeout(wd); next(); }
+          u.onend = adv;
+          u.onerror = function (e) { if (fired || my !== tok) return; var er = e && e.error; if (er === "interrupted" || er === "canceled") return; fired = true; clearTimeout(wd); tok++; if (fail) fail(er || "error"); };
+          wd = setTimeout(function () { if (fired || my !== tok) return; fired = true; try { syn.cancel(); } catch (x) {} setTimeout(next, 60); }, q[i - 1].length * 110 + 5000);
+          syn.speak(u);
+        }
+        setTimeout(next, 120);
+      }
+    };
+  })();
+  function noVoz(gv) {
+    var lab = document.getElementById("gvt") || gv; if (!lab) return; var old = lab.textContent;
+    lab.textContent = document.documentElement.lang === "en" ? "No voice available" : "Sin voz disponible";
+    setTimeout(function () { if (lab.textContent !== old) lab.textContent = old; }, 4500);
+  }
   var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null, voz = false, tm = null, gv = document.getElementById("gv");
   if (!synth) gv.hidden = true;
-  function stopVoz() { if (synth) synth.cancel(); clearTimeout(tm); }
+  function stopVoz() { BNV.cancel(); clearTimeout(tm); }
   function offVoz() { stopVoz(); voz = false; gv.setAttribute("aria-pressed", "false"); }
-  var sayId = 0;
+    var sayId = 0;
   function say() {
-    stopVoz(); var my = ++sayId;
-    if (!voz || !synth || panel.hidden) return;
-    var g = D.guide[paso], u = new SpeechSynthesisUtterance((g[lang][0] + ". " + g[lang][1]).replace(/[←→✕✓✦]/g, "")), done = false;
-    u.lang = lang === "es" ? "es-ES" : "en-US";
+    stopVoz(); var my = ++sayId; if (!voz || !synth || panel.hidden) return;
+    var g = D.guide[paso], txt = (g[lang][0] + ". " + g[lang][1]).replace(/[←→✕✓✦]/g, ""), done = false;
     function nx() { if (done || my !== sayId) return; done = true; if (!voz || panel.hidden) return; if (paso >= D.guide.length - 1) offVoz(); else tm = setTimeout(function () { show(paso + 1); }, 900); }
-    u.onend = nx; u.onerror = nx; synth.speak(u);
+    BNV.speak(txt, lang === "es" ? "es-ES" : "en-US", nx, function () { if (my !== sayId) return; offVoz(); noVoz(gv); });
   }
   gv.addEventListener("click", function () {
     voz = !voz; gv.setAttribute("aria-pressed", voz ? "true" : "false");
