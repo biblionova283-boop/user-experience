@@ -4,100 +4,136 @@
 
 # No. 03 · Intellectus
 
-**Registered state:** ● In operation · **Pillar:** User experience
+**Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
 
-> A suite of artificial-intelligence agents (Gems) trained with an in-house methodology, to make searching, citing and researching with AI friendlier.
+> Intellectus brings together eight AI assistants with their own methodology so that searching, citing and researching with artificial intelligence is friendlier and more reliable.
 
-**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=en&v=2) — the suite page as the community sees it (eight Gemini Gems), cleaned of logos, names, places and Gem links, with a guide and an ES/EN switch. "Open in Gemini" shows a "this is as far as it goes" notice.
-
-## For whom
-
-Students, teachers and researchers.
-
-## Why it was created (per the registry)
-
-To support searching, citing, research, open science and legal queries.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/11q6WIjb3jRdUzZYRMaSPDasaTk4-uN3-a-B8XOlSmSc/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=en)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Library tracking panel (cut-off 9 October 2026)
+## 1. Identification of the initiative
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+| Field | Information |
+| --- | --- |
+| Name | Intellectus: suite of artificial intelligence agents (Gems) for searching, citing and researching. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | User experience. |
+| Status | In operation. Page with eight agents; lead's documentation read on 3 December 2026. |
+| Audience | Students, teaching staff and researchers. |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-- **8** assistants in operation, each with a published link:
+## 2. Problem and opportunity
 
-- **Astra_Biblio** — academic search
-- **MentorMind** — research mentor
-- **LexBot Constitucional** — legal assistant
-- **Asesor de Ciencia Abierta** — science and publishing
-- **ATLAS** — bibliometrics and impact
-- **Google Scholar** — research training
-- **Normas APA 7** — citation and style
-- **Estilo Vancouver** — citation in health sciences
+Searching, citing and researching with artificial intelligence requires knowing what to ask it and how to verify what it answers; general tools do not know the subscribed databases, the citation standards or the library's methodology.
 
-- They are grouped under Intellectus because they match the 8 of its own page; to be confirmed with the owner.
+The opportunity is to offer specialised assistants, trained with the library's own documents and guides, that teach how to do it instead of delivering ready-made answers.
 
-## Figures read
+The formal diagnosis that motivated the suite is not documented; it appears in section 9.
 
-- **5** in the historical record
-- **8** on the current page
+## 3. Solution and innovation
 
-- Source A, historical record: 5 assistants (academic search, research mentor, constitutional law, open science, open-access publishing).
-- Source B, the owner's documentation: 8 assistants, listed in the technical section below.
-- They are two sources with different dates: not a series, and no growth or usage is inferred.
+Intellectus is a suite of eight AI agents, each created as a Gemini Gem with written instructions and its own knowledge base, and published on a page of the project. They cover academic search, research mentoring, open-access publishing, open science, constitutional law, mathematics, football coaching and version control.
 
-## Documentation route
+**What sets it apart**
 
-| Step | State | Detail |
+- **Own methodology:** the agents are trained with manuals, citation guides and library documents.
+- **They teach instead of solving:** Astra Biblio teaches how to search, MentorMind how to think like a researcher, ATLAS how to publish at no cost.
+- **Linked to one another:** MentorMind connects with Astra Biblio to look for sources.
+- **Explicit rules:** the legal assistant does not give legal advice and refers to official sources.
+
+**In one sentence:** Intellectus brings together eight AI assistants with their own methodology so that searching, citing and researching with artificial intelligence is friendlier and more reliable.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Operation and technology support
+
+The person opens the suite's page, chooses the agent they need and opens it in Gemini with their account. Each agent converses within its specialty, based on its system instruction and its documents.
+
+| Agent | What it does | Knowledge base |
 | --- | --- | --- |
-| 1 · The before | ◐ Historical figure | Historical record of 5 assistants: data from another source, not the earlier process |
-| 2 · What exists today | ● Seen | Own page with 8 assistants (earlier audit, not re-read) |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| Astra Biblio | Turns a topic into search equations and guides citation in APA 7, Vancouver, IEEE and a national standard. | Portal manual, citation and operator guides. |
+| MentorMind | Guides theses, monographs and articles step by step, with commands /pregunta, /objetivos and /diseno. | Theoretical framework, template and types of research (8 files). |
+| ATLAS | Indicates whether a journal is covered by the consortium's agreements and supports open-access publishing. | Agreements guide and 2026 journal list. |
+| Open science adviser | Advises on the university's open science strategy and plan. | Open science folder. |
+| LexBot Constitucional | Supports the study of constitutional law; it is not legal advice. | Academic PDFs and official sources. |
+| El Piloso | Explains mathematics with Pólya's method, with hints before answers. | Mathematics PDFs. |
+| ProCoach Fútbol | Plans training sessions and microcycles. | Knowledge file. |
+| Git adviser | Teaches version control along a six-level path. | 7 files of notes and reference. |
 
-<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+## 5. Results and available figures
 
-## How it was built (technical)
-
-Only what the sources record; nothing is inferred.
-
-- ◐ Per the owner's documentation (8 formats dated 5 Nov 2026, read locally on 3 Dec 2026), the suite has 8 AI agents, each one created as a Gem in Google Gemini and published on the project's own page.
-- ◐ The 5 agents of the earlier registry (academic search, research mentor, constitutional law, open science, open-access publishing) match the topics of agents 01 to 05; agents 06 to 08 (maths, football training, Git) are additional.
-- ◐ Each agent has written instructions (4,000 to 11,800 characters) and a knowledge base of documents, listed below. The text of the instructions was not read; only their size and the files are recorded.
-- ◐ The public hub repository mentions a folder of these Gems on the route of this project.
-
-| Agent | What it does | Knowledge base | Instructions (characters) |
+| Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| 01 Astra Biblio | Turns a topic or keywords into Boolean search equations ready to paste into the library portal and the subscribed databases, and guides citation in APA 7, Vancouver, IEEE and a national standard. It does not deliver results: it teaches how to find them. | Portal manual, four citation guides, operators guide, 3 ASTRA files (library resources, keywords, portal) | 10,800 |
-| 02 MentorMind | Mentor that guides theses, monographs, articles and proposals step by step, from the problem and the question to the objectives and the method, checking coherence. Grounded in three research-method authors; commands /pregunta, /objetivos and /diseno. It does not build the project: it teaches to think like a researcher. Connects with Astra Biblio to look for sources. | Theoretical framework, research template, research types, standards guide, methodology documents and a knowledge file (8 files) | 6,100 |
-| 03 ATLAS | Guide to publishing open access without paying the article fee: tells whether a journal is covered by the national consortium agreements and accompanies the author in five phases. | Infographic, transformative-agreements guide, a 2026 journal list (spreadsheet), a folder of journal lists, knowledge file | 11,800 |
-| 04 Eccar, open-science advisor | Guides on the university's open-science strategy: its four pillars, the 2026–2028 implementation plan and the supporting infrastructure, in line with the UNESCO 2021 Recommendation, the national open-science policy and the FAIR principles. | Open-science folder and a knowledge file | 5,300 |
-| 05 LexBot Constitucional | Supports the study of constitutional law: state structure, rights, constitutional actions, constitutional review and case law. Teaches how to verify in the Constitution, the court's records and the legal databases. It is not legal advice. | Academic PDFs (including material on one constitutional action) and a knowledge file with official sources | 4,900 |
-| 06 El Piloso | Maths assistant that explains concepts and solves exercises step by step with Pólya's method, from arithmetic to calculus, statistics and financial maths. It checks the student's procedure, gives hints rather than only answers and recommends free books. | A maths PDF and a knowledge file | 4,000 |
-| 07 ProCoach Fútbol | Tactical planning and training method for adult football: designs sessions, microcycles, game systems and tasks (objective, organisation, load, variants), combining tactical, structured and classical periodisation. | A knowledge file | 4,500 |
-| 08 Asesor de Git | Teaches Git and version control progressively, with a free book as the main source: a route of 6 levels from first commits to branches, GitHub and workflows, with practical challenges and warnings before commands that can lose work. | 7 files: Git notes, cheat sheet, best practices, branching, git-flow, the book and a knowledge file | 4,300 |
+| Agents in the suite | 8 | Lead's documentation (5 November 2026), read on 3 December 2026. | Each with a published link. |
+| Agents in the dashboard | 8 | 9 October 2026. Library tracking dashboard. | Reported figure; matches the page. |
+| Agents in the historical record | 5 | Earlier record. | Data from another source, does not form a series. |
+| Instructions per agent | 4,000 to 11,800 characters | Lead's documentation. | Only the size is recorded. |
 
-**Not documented yet, to confirm with the owner:**
+These are counts of what exists, not of use: no conversations, users or satisfaction have been measured. This sheet does not infer growth or impact.
 
-- ◌ The full text of each agent's instructions (only the size is recorded)
-- ◌ Usage of each agent, with a definition and a period
+## 6. Impact on students, teaching staff and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Learn to build search equations, cite and structure a piece of work with AI support. | Eight agents published; no measurement of use. |
+| Teaching staff | Support for guiding theses and assignments and for teaching responsible use of AI. | No measurement. |
+| Management | A service channel available at any hour that reinforces the library's services. | No measurement. |
+
+The impacts are design expectations; they will be confirmed when usage records per agent exist.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 7. Implementation, difficulties and continuity
 
-**● Seen**
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Documentation of the eight agents | 5 November 2026 | Done by the lead. |
+| Entry in the tracking dashboard | 9 October 2026 | 8 agents in operation. |
+| Local reading of the documentation | 3 December 2026 | Done. |
+| Anonymous replica of the suite's page | December 2026 | Published. |
 
-- Own page with 8 assistants (earlier audit, not re-read)
+**Difficulties**
 
-**◐ Declared**
+- The full text of each agent's instructions was not read, only its size.
+- Use per agent is not measured.
+- The agents depend on a third-party platform for their execution.
 
-- Historical record with 5 assistants
+**Continuity**
 
-**◌ To validate**
+- **Next steps:** define usage indicators per agent, document the review of instructions and knowledge bases, and assess the quality of the answers.
+- **Sustainability:** assign who updates the documents and instructions of each agent.
+- **Expansion:** add agents by area, as has already happened with the last three.
+- **Replication:** the methodology of agent plus knowledge base can be reproduced in other libraries.
 
-- Current figure with date and usage metrics
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Lead's documentation of the eight agents, 5 November 2026. | Functions, instructions and knowledge bases. | Internal. |
+| E02 | Suite page with the eight agents. | Existence and access. | Public. |
+| E03 | Tracking dashboard record, 9 October 2026. | 8 agents in operation. | Internal. |
+| E04 | Anonymous replica of the suite's page. | Appearance and walkthrough. | Public. |
+
+## 9. Data pending validation
+
+- Formal diagnosis that motivated the suite and baseline.
+- Full text of each agent's instructions and its version control.
+- Use of each agent, with definition and period.
+- Assessment of the quality of the answers and of the absence of invented information.
+- Sheet code, start date, persons responsible, budget and completion metrics.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 10. Innovation narrative for WURI
+
+Artificial intelligence is already part of academic search and writing, but a general tool does not know which databases the library subscribes to or how to cite under each standard. Intellectus responds with eight assistants trained with the library's methodology and documents.
+
+The innovation lies in each agent teaching instead of solving: search equations that the person learns to write, a mentor that helps think through the problem, a guide that says whether publishing in open access will be free of cost.
+
+Today the suite is in operation with eight agents. What remains to be shown is how much they are used and how well they answer; that measurement is the next step.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.

@@ -4,100 +4,136 @@
 
 # N.º 03 · Intellectus
 
-**Estado registrado:** ● En operación · **Pilar:** Experiencia de usuario
+**Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
 
-> Suite de agentes de inteligencia artificial (Gems) entrenados con una metodología propia, para que buscar, citar e investigar con IA sea más amigable.
+> Intellectus reúne ocho asistentes de IA con metodología propia para que buscar, citar e investigar con inteligencia artificial sea más amigable y más confiable.
 
-**Réplica interactiva:** [abrir la demostración](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es&v=2) — la página de la suite tal como la ve la comunidad (ocho Gems de Gemini), sin logos, nombres, lugares ni enlaces a los Gems, con guía y cambio ES/EN. «Abrir en Gemini» muestra un aviso de «hasta aquí».
-
-## Para quién
-
-Estudiantes, docentes e investigadores.
-
-## Por qué se creó (según el registro)
-
-Acompañar la búsqueda, la citación, la investigación, la ciencia abierta y la consulta jurídica.
+**Ficha técnica completa:** [Google Docs](https://docs.google.com/document/d/11q6WIjb3jRdUzZYRMaSPDasaTk4-uN3-a-B8XOlSmSc/preview) · **Réplica interactiva:** [abrir](https://biblionova283-boop.github.io/user-experience/intellectus/demo/?lang=es)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Panel de seguimiento de la biblioteca (corte 9 de octubre de 2026)
+## 1. Identificación de la iniciativa
 
-Medidas que reporta el equipo de la biblioteca en su panel de seguimiento. Son cifras reportadas por el equipo, no verificadas aquí.
+| Campo | Información |
+| --- | --- |
+| Nombre | Intellectus: suite de agentes de inteligencia artificial (Gems) para buscar, citar e investigar. |
+| Institución y unidad | Institución de Educación Superior - Área de Biblioteca. |
+| Pilar en BiblioNova | Experiencia de usuario. |
+| Estado | En operación. Página con ocho agentes; documentación del responsable leída el 3 de diciembre de 2026. |
+| Público | Estudiantes, docentes e investigadores. |
+| Equipo | Equipo de Bibliotecas. |
+| Contacto | biblionova283@gmail.com |
 
-- **8** asistentes en operación, cada uno con enlace publicado:
+## 2. Problema y oportunidad
 
-- **Astra_Biblio** — búsqueda académica
-- **MentorMind** — mentor de investigación
-- **LexBot Constitucional** — asistente jurídico
-- **Asesor de Ciencia Abierta** — ciencia y publicación
-- **ATLAS** — bibliometría e impacto
-- **Google Scholar** — formación investigativa
-- **Normas APA 7** — citación y estilo
-- **Estilo Vancouver** — citación en ciencias de la salud
+Buscar, citar e investigar con inteligencia artificial exige saber qué pedirle y cómo verificar lo que responde; las herramientas generales no conocen las bases suscritas, las normas de citación ni la metodología de la biblioteca.
 
-- Se agrupan bajo Intellectus porque coinciden con los 8 de su propia página; por confirmar con quien lo gestiona.
+La oportunidad es ofrecer asistentes especializados, entrenados con documentos y guías propias, que enseñen a hacerlo en lugar de entregar respuestas hechas.
 
-## Datos leídos
+El diagnóstico formal que motivó la suite no está documentado; figura en la sección 9.
 
-- **5** en el registro histórico
-- **8** en la página actual
+## 3. Solución e innovación
 
-- Fuente A, registro histórico: 5 asistentes (búsqueda académica, mentor de investigación, jurídico constitucional, ciencia abierta, publicación en acceso abierto).
-- Fuente B, documentación del responsable: 8 asistentes, listados en la sección técnica de abajo.
-- Son dos fuentes con fechas distintas: no forman una serie y no se infiere crecimiento ni uso.
+Intellectus es una suite de ocho agentes de IA, cada uno creado como un Gem de Gemini con instrucciones escritas y una base de conocimiento propia, y publicados en una página del proyecto. Cubren búsqueda académica, mentoría de investigación, publicación en acceso abierto, ciencia abierta, derecho constitucional, matemáticas, entrenamiento de fútbol y control de versiones.
 
-## Ruta de documentación
+**Qué lo diferencia**
 
-| Paso | Estado | Detalle |
+- **Metodología propia:** los agentes se entrenan con manuales, guías de citación y documentos de la biblioteca.
+- **Enseñan en lugar de resolver:** Astra Biblio enseña a buscar, MentorMind a pensar como investigador, ATLAS a publicar sin costo.
+- **Articulados entre sí:** MentorMind se conecta con Astra Biblio para buscar fuentes.
+- **Reglas explícitas:** el asistente jurídico no da asesoría legal y remite a fuentes oficiales.
+
+**En una frase:** Intellectus reúne ocho asistentes de IA con metodología propia para que buscar, citar e investigar con inteligencia artificial sea más amigable y más confiable.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Funcionamiento y soporte tecnológico
+
+La persona abre la página de la suite, elige el agente que necesita y lo abre en Gemini con su cuenta. Cada agente conversa dentro de su especialidad, con base en su instrucción de sistema y sus documentos.
+
+| Agente | Qué hace | Base de conocimiento |
 | --- | --- | --- |
-| 1 · El antes | ◐ Dato histórico | Registro histórico de 5 asistentes: dato de otra fuente, no el proceso previo |
-| 2 · Lo que existe hoy | ● Visto | Página propia con 8 asistentes (auditoría previa, no releída) |
-| 3 · El después | ◌ Por validar | Sin comparación antes/después |
-| 4 · La evidencia | ● Visto | Acceso: abierta |
+| Astra Biblio | Convierte un tema en ecuaciones de búsqueda y orienta la citación en APA 7, Vancouver, IEEE y una norma nacional. | Manual del portal, guías de citación y de operadores. |
+| MentorMind | Guía tesis, monografías y artículos paso a paso, con comandos /pregunta, /objetivos y /diseno. | Marco teórico, plantilla y tipos de investigación (8 archivos). |
+| ATLAS | Indica si una revista está cubierta por los acuerdos del consorcio y acompaña la publicación en acceso abierto. | Guía de acuerdos y listado de revistas 2026. |
+| Asesor de ciencia abierta | Orienta sobre la estrategia y el plan de ciencia abierta de la universidad. | Carpeta de ciencia abierta. |
+| LexBot Constitucional | Apoya el estudio del derecho constitucional; no es asesoría jurídica. | PDF académicos y fuentes oficiales. |
+| El Piloso | Explica matemáticas con el método de Pólya, con pistas antes que respuestas. | PDF de matemáticas. |
+| ProCoach Fútbol | Planifica sesiones y microciclos de entrenamiento. | Archivo de conocimiento. |
+| Asesor de Git | Enseña control de versiones en una ruta de seis niveles. | 7 archivos de apuntes y referencia. |
 
-<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+## 5. Resultados y cifras disponibles
 
-## Cómo se construyó (técnico)
-
-Solo lo que registran las fuentes; no se infiere nada.
-
-- ◐ Según la documentación del responsable (8 formatos con fecha 5 de noviembre de 2026, leídos localmente el 3 de diciembre de 2026), la suite tiene 8 agentes de IA, cada uno creado como un Gem en Google Gemini y publicado en la página propia del proyecto.
-- ◐ Los 5 agentes del registro anterior (búsqueda académica, mentor de investigación, jurídico constitucional, ciencia abierta, publicación en acceso abierto) coinciden en tema con los agentes 01 a 05; los agentes 06 a 08 (matemáticas, entrenamiento de fútbol, Git) son adicionales.
-- ◐ Cada agente tiene instrucciones escritas (de 4.000 a 11.800 caracteres) y una base de conocimiento con documentos, que se listan abajo. El texto de las instrucciones no se leyó; solo se registran su tamaño y los archivos.
-- ◐ El repositorio público del hub menciona una carpeta con estos Gems en la ruta de este proyecto.
-
-| Agente | Qué hace | Base de conocimiento | Instrucciones (caracteres) |
+| Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| 01 Astra Biblio | Convierte un tema o palabras clave en ecuaciones de búsqueda booleanas listas para pegar en el portal y en las bases suscritas, y orienta la citación en APA 7, Vancouver, IEEE y una norma nacional. No entrega resultados: enseña a encontrarlos. | Manual del portal, cuatro guías de citación, guía de operadores, 3 archivos ASTRA (recursos, palabras clave, portal) | 10,800 |
-| 02 MentorMind | Mentor que guía tesis, monografías, artículos y anteproyectos paso a paso, del problema y la pregunta a los objetivos y el diseño metodológico, revisando la coherencia. Se fundamenta en tres autores de metodología; comandos /pregunta, /objetivos y /diseno. No construye el proyecto: enseña a pensar como investigador. Se conecta con Astra Biblio para buscar fuentes. | Marco teórico, plantilla de investigación, tipos de investigación, guía de normas, documentos de metodología y un archivo de conocimiento (8 archivos) | 6,100 |
-| 03 ATLAS | Guía para publicar en acceso abierto sin asumir el costo del artículo: indica si la revista está cubierta por los acuerdos del consorcio nacional y acompaña en cinco fases. | Infografía, guía de acuerdos transformativos, listado de revistas 2026 (hoja de cálculo), carpeta de listados de revistas, archivo de conocimiento | 11,800 |
-| 04 Eccar, open-science advisor | Orienta sobre la estrategia de ciencia abierta de la universidad: sus cuatro pilares, el plan de implementación 2026–2028 y la infraestructura de apoyo, en línea con la Recomendación UNESCO 2021, la política nacional de ciencia abierta y los principios FAIR. | Carpeta de ciencia abierta y un archivo de conocimiento | 5,300 |
-| 05 LexBot Constitucional | Apoya el estudio del derecho constitucional: estructura del Estado, derechos, acciones constitucionales, control constitucional y jurisprudencia. Enseña a verificar en la Constitución, la relatoría de la corte y las bases jurídicas. No es asesoría jurídica. | PDF académicos (incluye material sobre una acción constitucional) y un archivo de conocimiento con fuentes oficiales | 4,900 |
-| 06 El Piloso | Asistente de matemáticas que explica conceptos y resuelve ejercicios paso a paso con el método de Pólya, de la aritmética al cálculo, la estadística y las matemáticas financieras. Revisa el procedimiento del estudiante, da pistas en lugar de solo respuestas y recomienda libros gratuitos. | Un PDF de matemáticas y un archivo de conocimiento | 4,000 |
-| 07 ProCoach Fútbol | Planificación táctica y metodología del entrenamiento para fútbol de adultos: diseña sesiones, microciclos, sistemas de juego y tareas (objetivo, organización, carga, variantes), combinando periodización táctica, entrenamiento estructurado y periodización clásica. | Un archivo de conocimiento | 4,500 |
-| 08 Asesor de Git | Enseña Git y control de versiones de forma progresiva, con un libro gratuito como fuente principal: ruta de 6 niveles, de los primeros commits a ramas, GitHub y flujos de trabajo, con retos prácticos y advertencias antes de comandos que pueden hacer perder trabajo. | 7 archivos: apuntes de Git, hoja de referencia, buenas prácticas, ramas, git-flow, el libro y un archivo de conocimiento | 4,300 |
+| Agentes en la suite | 8 | Documentación del responsable (5 de noviembre de 2026), leída el 3 de diciembre de 2026. | Cada uno con enlace publicado. |
+| Agentes en el panel | 8 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Cifra reportada; coincide con la página. |
+| Agentes en el registro histórico | 5 | Registro anterior. | Dato de otra fuente, no forma una serie. |
+| Instrucciones por agente | 4.000 a 11.800 caracteres | Documentación del responsable. | Solo se registra el tamaño. |
 
-**Aún sin documentar, por confirmar con quien lo gestiona:**
+Son conteos de lo que existe, no de uso: no hay conversaciones, usuarios ni satisfacción medidos. Esta ficha no infiere crecimiento ni impacto.
 
-- ◌ El texto completo de las instrucciones de cada agente (solo se registra el tamaño)
-- ◌ El uso de cada agente, con definición y periodo
+## 6. Impacto en estudiantes, docentes y gestión
+
+| Grupo | Impacto esperado | Evidencia hasta hoy |
+| --- | --- | --- |
+| Estudiantes | Aprender a construir ecuaciones de búsqueda, citar y estructurar un trabajo con apoyo de IA. | Ocho agentes publicados; sin medición de uso. |
+| Docentes | Un apoyo para guiar tesis y trabajos y para enseñar uso responsable de la IA. | Sin medición. |
+| Gestión | Un canal de atención a cualquier hora que refuerza los servicios de la biblioteca. | Sin medición. |
+
+Los impactos son expectativas de diseño; se confirmarán cuando existan registros de uso por agente.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## Qué se vio, qué se declara y qué falta
+## 7. Implementación, dificultades y continuidad
 
-**● Visto**
+| Hito | Fecha | Estado |
+| --- | --- | --- |
+| Documentación de los ocho agentes | 5 de noviembre de 2026 | Realizada por el responsable. |
+| Registro en el panel de seguimiento | 9 de octubre de 2026 | 8 agentes en operación. |
+| Lectura local de la documentación | 3 de diciembre de 2026 | Realizada. |
+| Réplica anónima de la página de la suite | Diciembre de 2026 | Publicada. |
 
-- Página propia con 8 asistentes (auditoría previa, no releída)
+**Dificultades**
 
-**◐ Declarado**
+- No se leyó el texto completo de las instrucciones de cada agente, solo su tamaño.
+- El uso por agente no se mide.
+- Los agentes dependen de una plataforma de terceros para su ejecución.
 
-- Registro histórico con 5 asistentes
+**Continuidad**
 
-**◌ Por validar**
+- **Próximos pasos:** definir indicadores de uso por agente, documentar la revisión de instrucciones y de bases de conocimiento, y evaluar la calidad de las respuestas.
+- **Sostenibilidad:** asignar quién actualiza los documentos y las instrucciones de cada agente.
+- **Ampliación:** sumar agentes por área, como ya ocurre con los tres últimos.
+- **Réplica:** la metodología de agente más base de conocimiento puede reproducirse en otras bibliotecas.
 
-- Cifra vigente con fecha y métricas de uso
+## 8. Evidencias para la postulación
+
+| Cód. | Evidencia | Qué respalda | Acceso |
+| --- | --- | --- | --- |
+| E01 | Documentación del responsable de los ocho agentes, 5 de noviembre de 2026. | Funciones, instrucciones y bases de conocimiento. | Interno. |
+| E02 | Página de la suite con los ocho agentes. | Existencia y acceso. | Público. |
+| E03 | Registro del panel de seguimiento, 9 de octubre de 2026. | 8 agentes en operación. | Interno. |
+| E04 | Réplica anónima de la página de la suite. | Apariencia y recorrido. | Público. |
+
+## 9. Datos pendientes de validación
+
+- Diagnóstico formal que motivó la suite y línea base.
+- Texto completo de las instrucciones de cada agente y su control de versiones.
+- Uso de cada agente con definición y periodo.
+- Evaluación de la calidad de las respuestas y de la ausencia de información inventada.
+- Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 10. Narrativa de innovación para WURI
+
+La inteligencia artificial ya está en la búsqueda y la escritura académicas, pero una herramienta general no sabe qué bases suscribe la biblioteca ni cómo se cita en cada norma. Intellectus responde con ocho asistentes entrenados con la metodología y los documentos de la biblioteca.
+
+La innovación está en que cada agente enseña en lugar de resolver: ecuaciones de búsqueda que la persona aprende a escribir, un mentor que ayuda a pensar el problema, una guía que dice si publicar en acceso abierto no tendrá costo.
+
+Hoy la suite está en operación con ocho agentes. Lo que falta demostrar es cuánto se usan y qué tan bien responden; esa medición es el siguiente paso.
 
 ---
 
-Existir un servicio, un enlace o un formulario no se toma como prueba de resultados. Los conteos describen lo leído, no impacto.
+Todo lo que figura arriba procede de la ficha técnica vigente; lo marcado como pendiente no está verificado.
