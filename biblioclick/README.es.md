@@ -4,7 +4,9 @@
 
 # N.º 02 · BiblioClick
 
-**Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 9 de octubre de 2026 (panel de seguimiento) y 4 de diciembre de 2026 (revisión)
+**Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 4 de diciembre de 2026 (revisión)
+
+**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
 
 > BiblioClick convierte la lista general de recursos suscritos en una portada con una entrada propia para cada facultad, para que cada persona llegue en pocos clics a los recursos de su disciplina.
 
@@ -63,14 +65,12 @@ La persona entra a la portada, elige su facultad (o la ruta multidisciplinar o d
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Vistas, últimos 12 meses | 486.504 | 10 oct 2025 – 9 oct 2026. 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Vistas de página, no personas. |
-| Vistas en micromundos | 125.751 | Mismo periodo y fuente. | Suma de las nueve páginas por facultad. |
-| Vistas en el portal general | 360.753 | Mismo periodo y fuente. | Entrada general. |
-| Micromundo con más vistas | 64.970 | Ciencias de la Salud y del Deporte; mismo periodo. | Vistas de página. |
+| Visitantes | 117.531 | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Usuarios alcanzados; la hoja no indica periodo. |
+| Vistas | 713.75 (dato por confirmar) | Sin periodo informado. Reportado en la hoja de estadística del equipo, corte 7 de diciembre de 2026. | Se muestra tal como aparece en la hoja; podría ser 713.750, dato por confirmar. Vistas de página, no personas. |
 | Facultades y rutas | 8 + 2 | 3 de diciembre de 2026. Revisión de la portada. | Ocho facultades y dos rutas complementarias. |
 | Operadores de búsqueda | 3 | 3 de diciembre de 2026. | AND, OR, NOT. |
 
-Las cifras son vistas de página reportadas por el panel; una persona puede contarse varias veces. El panel guarda además un acumulado desde enero de 2021, anterior a los micromundos, por lo que no se usa como historia del servicio. No hay medición de pertinencia ni de éxito de tarea.
+Las cifras de visitantes y vistas fueron reportadas en la hoja de estadística del equipo (corte 7 de diciembre de 2026) y reemplazan las lecturas anteriores del panel de seguimiento; la hoja no informa periodo, y una persona puede contarse varias veces en las vistas. No hay medición de pertinencia ni de éxito de tarea.
 
 ## 6. Impacto en estudiantes, docentes y gestión
 
@@ -78,7 +78,7 @@ Las cifras son vistas de página reportadas por el panel; una persona puede cont
 | --- | --- | --- |
 | Estudiantes | Llegar a los recursos de su programa sin recorrer el catálogo completo. | Vistas por micromundo; sin medición de éxito de tarea. |
 | Docentes | Encontrar bases, libros y revistas de su área y la guía de búsqueda. | Uso medido en vistas; sin valoración docente. |
-| Gestión | Ver qué facultades usan la portada y orientar la difusión y la suscripción de recursos. | Panel de vistas por página, con corte al 9 de octubre de 2026. |
+| Gestión | Ver qué facultades usan la portada y orientar la difusión y la suscripción de recursos. | Visitantes y vistas reportados en la hoja de estadística del equipo (corte 7 de diciembre de 2026, sin periodo informado). |
 
 El uso medido es de visualización. La pertinencia de los recursos para cada disciplina aún no se ha puesto a prueba con estudiantes y docentes.
 
@@ -88,7 +88,7 @@ El uso medido es de visualización. La pertinencia de los recursos para cada dis
 
 | Hito | Fecha | Estado |
 | --- | --- | --- |
-| Registro en el panel de seguimiento | 9 de octubre de 2026 | Operación, con vistas por micromundo. |
+| Registro en la hoja de estadística del equipo | 7 de diciembre de 2026 | Operación, con 117.531 visitantes y vistas (dato por confirmar). |
 | Revisión de la portada y de la guía de búsqueda | 3 de diciembre de 2026 | Realizada. |
 | Réplica anónima de la portada y de cada micromundo para la revisión ciega | Diciembre de 2026 | Publicada. |
 
@@ -110,7 +110,7 @@ El uso medido es de visualización. La pertinencia de los recursos para cada dis
 | Cód. | Evidencia | Qué respalda | Acceso |
 | --- | --- | --- | --- |
 | E01 | Portada pública y micromundos, revisados el 3 de diciembre de 2026. | Estructura por facultad y guía de búsqueda. | Público. |
-| E02 | Panel de vistas de los últimos 12 meses, corte 9 de octubre de 2026. | 486.504 vistas y desglose por micromundo. | Interno. |
+| E02 | Hoja de estadística del equipo, corte 7 de diciembre de 2026. | 117.531 visitantes y vistas (713.75, dato por confirmar); sin periodo informado. | Interno. |
 | E03 | Réplica anónima de la portada y de las diez páginas. | Apariencia y recorrido. | Público. |
 
 ## 9. Datos pendientes de validación
@@ -119,6 +119,7 @@ El uso medido es de visualización. La pertinencia de los recursos para cada dis
 - Prueba de pertinencia: éxito de tarea, tiempo y valoración docente.
 - Cómo se mantienen las páginas por facultad y cómo se configura el acceso a recursos suscritos.
 - Qué registra exactamente el plugin de estadísticas y definición de «visitante».
+- Periodo de los visitantes y de las vistas, y confirmación del valor de vistas («713.75», probablemente 713.750).
 - Código de la ficha, fecha de inicio, responsables, presupuesto y métricas de finalización.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
@@ -129,7 +130,7 @@ Una biblioteca universitaria suele ofrecer un único listado de recursos para to
 
 La innovación está en esa organización por micromundos y en una guía de búsqueda que enseña a construir ecuaciones, apoyadas en un panel que mide dónde se usa cada página.
 
-Hoy opera y registra 486.504 vistas en doce meses. Lo que falta demostrar es si las personas encuentran más rápido lo que necesitan; esa prueba de pertinencia es el siguiente paso.
+Hoy opera y la hoja de estadística del equipo reporta 117.531 visitantes y 713.75 vistas (dato por confirmar), sin periodo informado. Lo que falta demostrar es si las personas encuentran más rápido lo que necesitan; esa prueba de pertinencia es el siguiente paso.
 
 ---
 

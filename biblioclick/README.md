@@ -4,7 +4,9 @@
 
 # No. 02 · BiblioClick
 
-**Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 9 October 2026 (tracking dashboard) and 4 December 2026 (review)
+**Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 4 December 2026 (review)
+
+**Data cut-off: 7 December 2026 (team statistics sheet)**
 
 > BiblioClick turns the general list of subscribed resources into a front page with its own entry point for each faculty, so that each person reaches the resources of their discipline in a few clicks.
 
@@ -63,14 +65,12 @@ The person enters the front page, chooses their faculty (or the multidisciplinar
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Views, last 12 months | 486,504 | 10 Oct 2025 – 9 Oct 2026. 9 October 2026. Library tracking dashboard. | Page views, not people. |
-| Views in micro-worlds | 125,751 | Same period and source. | Sum of the nine pages by faculty. |
-| Views on the general portal | 360,753 | Same period and source. | General entry point. |
-| Micro-world with most views | 64,970 | Health and Sports Sciences; same period. | Page views. |
+| Visitors | 117,531 | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Users reached; the sheet gives no period. |
+| Views | 713.75 (to be confirmed) | No period reported. Reported in the team statistics sheet, cut-off 7 December 2026. | Shown as it appears in the sheet; it may be 713,750, to be confirmed. Page views, not people. |
 | Faculties and routes | 8 + 2 | 3 December 2026. Front page review. | Eight faculties and two complementary routes. |
 | Search operators | 3 | 3 December 2026. | AND, OR, NOT. |
 
-The figures are page views reported by the dashboard; one person may be counted several times. The dashboard also keeps a cumulative total since January 2021, prior to the micro-worlds, so it is not used as the history of the service. There is no measurement of relevance or task success.
+The visitor and view figures were reported in the team statistics sheet (cut-off 7 December 2026) and replace the earlier tracking-dashboard readings; the sheet gives no period, and one person may be counted several times in the views. There is no measurement of relevance or task success.
 
 ## 6. Impact on students, teaching staff and management
 
@@ -78,7 +78,7 @@ The figures are page views reported by the dashboard; one person may be counted 
 | --- | --- | --- |
 | Students | Reach the resources of their programme without going through the whole catalogue. | Views per micro-world; no measurement of task success. |
 | Teaching staff | Find databases, books and journals in their area and the search guide. | Use measured in views; no assessment by teaching staff. |
-| Management | See which faculties use the front page and guide the promotion and subscription of resources. | Dashboard of views per page, cut off at 9 October 2026. |
+| Management | See which faculties use the front page and guide the promotion and subscription of resources. | Visitors and views reported in the team statistics sheet (cut-off 7 December 2026, no period reported). |
 
 The use measured is viewing. The relevance of the resources for each discipline has not yet been tested with students and teaching staff.
 
@@ -88,7 +88,7 @@ The use measured is viewing. The relevance of the resources for each discipline 
 
 | Milestone | Date | Status |
 | --- | --- | --- |
-| Entry in the tracking dashboard | 9 October 2026 | In operation, with views per micro-world. |
+| Entry in the team statistics sheet | 7 December 2026 | In operation, with 117,531 visitors and views (to be confirmed). |
 | Review of the front page and the search guide | 3 December 2026 | Done. |
 | Anonymous replica of the front page and of each micro-world for blind review | December 2026 | Published. |
 
@@ -110,7 +110,7 @@ The use measured is viewing. The relevance of the resources for each discipline 
 | Code | Evidence | What it supports | Access |
 | --- | --- | --- | --- |
 | E01 | Public front page and micro-worlds, reviewed on 3 December 2026. | Structure by faculty and search guide. | Public. |
-| E02 | Dashboard of views for the last 12 months, cut-off 9 October 2026. | 486,504 views and breakdown by micro-world. | Internal. |
+| E02 | Team statistics sheet, cut-off 7 December 2026. | 117,531 visitors and views (713.75, to be confirmed); no period reported. | Internal. |
 | E03 | Anonymous replica of the front page and the ten pages. | Appearance and walkthrough. | Public. |
 
 ## 9. Data pending validation
@@ -119,6 +119,7 @@ The use measured is viewing. The relevance of the resources for each discipline 
 - Relevance test: task success, time and assessment by teaching staff.
 - How the pages by faculty are maintained and how access to subscribed resources is configured.
 - What exactly the statistics plugin records and definition of "visitor".
+- Period of the visitors and views, and confirmation of the views value ("713.75", probably 713,750).
 - Sheet code, start date, persons responsible, budget and completion metrics.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
@@ -129,7 +130,7 @@ A university library usually offers a single list of resources for the whole com
 
 The innovation lies in that organisation by micro-worlds and in a search guide that teaches how to build equations, supported by a dashboard that measures where each page is used.
 
-Today it operates and records 486,504 views in twelve months. What remains to be shown is whether people find what they need faster; that relevance test is the next step.
+Today it operates and the team statistics sheet reports 117,531 visitors and 713.75 views (to be confirmed), with no period reported. What remains to be shown is whether people find what they need faster; that relevance test is the next step.
 
 ---
 
