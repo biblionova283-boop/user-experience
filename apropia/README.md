@@ -8,7 +8,7 @@
 
 > ApropIA brings together, in a single five-hour course, a path of five lessons, nine missions guided by a robot and an ethics section, so that each person learns to choose AI tools and to declare how they use them.
 
-**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/1egnoI7szKt8KbmOVFNObDeFR37TUPmdOT44L5UvDkJA/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=en)
+**Full technical sheet (now covering all learning experiences, with ApropIA as the featured one):** [Google Docs](https://docs.google.com/document/d/1egnoI7szKt8KbmOVFNObDeFR37TUPmdOT44L5UvDkJA/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/user-experience/apropia/demo/?lang=en)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
