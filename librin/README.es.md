@@ -6,7 +6,7 @@
 
 **Estado:** ◌ Por documentar · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 13 de noviembre de 2026 (revisión del código); panel de seguimiento al 9 de octubre de 2026
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > Librín reúne en un solo chat la conversación libre y los trámites guiados con botones para resolver, desde un único lugar, las consultas y gestiones de la biblioteca.
 
@@ -77,8 +77,8 @@ La persona abre la burbuja, escribe o elige un botón, y el asistente responde o
 | Flujos externos nombrados | 3 | 13 de noviembre de 2026. README. | Dependencias fuera del repositorio. |
 | Pruebas registradas | 0 | 13 de noviembre de 2026. | No se encontraron pruebas ejecutadas. |
 | Estado en el panel | Por documentar | 9 de octubre de 2026. Panel de seguimiento. | Sin enlace publicado. |
-| Estado en la hoja de estadística | En desarrollo | 7 de diciembre de 2026. Reportado en la hoja de estadística del equipo. | La hoja no trae cifras de uso para Librín. |
-| Usuarios alcanzados y solicitudes | Sin cifras | 7 de diciembre de 2026. Hoja de estadística del equipo; sin periodo informado. | No hay dato que mostrar. |
+| Estado informado | En desarrollo | 7 de diciembre de 2026. | La hoja no trae cifras de uso para Librín. |
+| Usuarios alcanzados y solicitudes | Sin cifras | 7 de diciembre de 2026; sin periodo informado. | No hay dato que mostrar. |
 
 Librín todavía no tiene cifras de uso: no hay conversaciones, trámites ni satisfacción medidos. Esta ficha no las supone.
 

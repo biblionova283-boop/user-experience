@@ -6,7 +6,7 @@
 
 **Status:** ◌ To be documented · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 13 November 2026 (code review); tracking dashboard as of 9 October 2026
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > Librín brings together, in a single chat, free conversation and procedures guided with buttons, to resolve the library's queries and requests from one single place.
 
@@ -77,8 +77,8 @@ The person opens the bubble, types or chooses a button, and the assistant answer
 | External flows named | 3 | 13 November 2026. README. | Dependencies outside the repository. |
 | Recorded tests | 0 | 13 November 2026. | No executed tests were found. |
 | Status in the dashboard | To be documented | 9 October 2026. Tracking dashboard. | No published link. |
-| Status in the statistics sheet | In development | 7 December 2026. Reported in the team statistics sheet. | The sheet has no usage figures for Librín. |
-| Users reached and requests | No figures | 7 December 2026. Team statistics sheet; no period reported. | No data to show. |
+| Reported status | In development | 7 December 2026. | The sheet has no usage figures for Librín. |
+| Users reached and requests | No figures | 7 December 2026; no period reported. | No data to show. |
 
 Librín does not yet have usage figures: no conversations, procedures or satisfaction have been measured. This sheet does not assume them.
 
