@@ -55,6 +55,8 @@ main{max-width:78rem}#root{padding:0;overflow:hidden}#root #banner{width:100%;le
 .guia .gtools>[aria-pressed=true]{background:rgba(255,255,255,.22);border-color:#fff}
 .guia .gtools>.rep{background:var(--verde,#7FB536);border-color:var(--verde,#7FB536);color:#1d2b0b;font-weight:600}
 @media (max-width:36rem){.guia .gnav button{min-height:46px;font-size:.9rem}.guia .gtools{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.guia .gtools>*{min-height:44px;padding:.4rem .5rem;font-size:.78rem}.guia .gk{padding-right:5rem}}
+.guia .gtools{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))!important;gap:.45rem!important}
+.guia .gtools>.rep{order:2}
 </style>
 </head>
 <body>
@@ -955,7 +957,7 @@ Ver Más
   <div class="gp" aria-hidden="true"><i></i></div>
   <p class="gk"></p><h2 class="gt"></h2><p class="gx" aria-live="polite"></p>
   <div class="gnav"><button type="button" id="ga"></button><button type="button" id="gn" class="pr"></button></div>
-  <div class="gtools"><button type="button" id="gv" aria-pressed="false"><span id="gvt"></span></button><a id="gh" href="https://docs.google.com/document/d/13tOwSf59CVGVl88UiS_LogxeuUYG9vthbooi_v1ZEiY/preview" target="_blank" rel="noopener noreferrer"><span></span></a></div>
+  <div class="gtools"><button type="button" id="gv" aria-pressed="false"><span id="gvt"></span></button></div>
 </section>
 <script>
 (function () {
@@ -999,7 +1001,7 @@ Ver Más
     panel.querySelector(".gp i").style.width = ((paso + 1) / D.guide.length * 100) + "%";
     var a = document.getElementById("ga"), s = document.getElementById("gn"), c = document.getElementById("gs");
     a.textContent = U.prev; a.disabled = paso === 0; s.textContent = paso === D.guide.length - 1 ? U.fin : U.next; c.textContent = U.close;
-    panel.querySelector("#gh span").textContent = U.gh;
+
     document.getElementById("gv").textContent = U.voz;
     say();
   }
