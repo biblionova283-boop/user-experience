@@ -4,91 +4,143 @@
 
 # No. 04 · Librín
 
-**Registered state:** ○ To document · **Pillar:** User experience
+**Status:** ◌ To be documented · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 13 November 2026 (code review); tracking dashboard as of 9 October 2026
 
-> Conversational assistant for the digital library's services, with a web interface and a server.
+> Librín brings together, in a single chat, free conversation and procedures guided with buttons, to resolve the library's queries and requests from one single place.
 
-**Interactive replica:** [open the demo](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=en&v=2) — a demonstration chat with sample answers (no server, no real data), built from what the documentation and the planning board record; it lists what is left before launch, with a guide and an ES/EN switch.
-
-## For whom
-
-Students, teachers, alumni and external users of the digital library (the profiles the assistant distinguishes when guiding access).
-
-## Why it was created (per the registry)
-
-According to its routes, to let people verify, book, renew and request loans or support from a chat. The formal motivation is not documented.
+**Full technical sheet:** [Google Docs](https://docs.google.com/document/d/10f7DAwfGbnIZg0RLPc6vW-mZJm-iae2ym1nHu7Gylws/preview) · **Interactive replica:** [open](https://biblionova283-boop.github.io/user-experience/librin/demo/?lang=en)
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it looks and behaves
+## 1. Identification of the initiative
 
-- **Mascot:** Librín is a book with a friendly face (orange spine, blue cover, classification label); it lives as a floating bubble with a greeting and opens a blue chat window with a green status dot.
-- **Personality** (per its system prompt): friendly, enthusiastic, patient and helpful; warm, close tone, moderate emojis, short answers.
-- **Two modes:** free conversation about the library and guided flows with buttons: access to the digital library, space booking, loan, support, databases and booking renewal.
-- **Rules present in the code:** four kinds of space (individual, double, group, interactive room), 45-minute bookings and one active booking per ID.
-- **Replica:** the demo reproduces that look and those flows with sample answers and a fictitious catalogue that is queried according to what the person asks (books, free spaces); there is no server and no real data.
+| Field | Information |
+| --- | --- |
+| Name | Librín: conversational assistant of the digital library. |
+| Institution and unit | Higher-education institution - Library Area. |
+| Pillar in BiblioNova | User experience. |
+| Status | To be documented in the tracking dashboard. Code and documentation reviewed; no recorded tests and no published link. |
+| Audience | Students, teaching staff, alumni and external users of the digital library. |
+| Team | Libraries Team. |
+| Contact | biblionova283@gmail.com |
 
-## Library tracking panel (cut-off 9 October 2026)
+## 2. Problem and opportunity
 
-Measures reported by the library team in its tracking panel. They are team-reported figures, not verified here.
+The most frequent queries of a digital library (how to log in, how to book a space, how to request or renew a loan, whom to turn to when something fails) are usually resolved at the desk or by phone, and depend on someone being available.
 
-State: **to document**, no published link.
+The opportunity is to handle them at any hour from a chat that is also connected to the library's system. With the connection to Koha, the assistant will be able to renew loans, search for a physical book and give library information from within the conversation.
 
-## Figures read
+The formal motivation of the project is not documented; it appears in section 9.
 
-- **6** service routes
-- **3** external flows named
-- **0** tests recorded (not found or not tested)
+## 3. Solution and innovation
 
-- 6 declared service routes: /api/chat, /api/verify, /api/book, /api/renew, /api/loan, /api/support.
-- The README names 3 external flows for those 6 routes; 3 declared dependencies; code reviewed on 13 November 2026.
-- No tests are recorded as run.
+Librín is the mascot and virtual assistant of the digital library: a book with a friendly face that lives as a floating bubble on the site and opens a chat window. It converses freely about the library and guides procedures with buttons.
 
-## Documentation route
+**What sets it apart**
 
-| Step | State | Detail |
+- **Two modes in one:** free conversation and guided flows with buttons for access, space booking, loans, support, databases and booking renewal.
+- **Connected to the library's system:** with Koha it will be able to renew, search for a physical book and provide precise information, not just general answers.
+- **Carefully crafted personality:** friendly, approachable and brief tone, defined in its system instruction.
+- **Built-in service rules:** four types of space, 45-minute bookings and a single active booking per document.
+
+**In one sentence:** Librín brings together, in a single chat, free conversation and procedures guided with buttons, to resolve the library's queries and requests from one single place.
+
+<p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
+
+## 4. Operation and technology support
+
+The person opens the bubble, types or chooses a button, and the assistant answers or starts the procedure. Operations run on a server with six service routes; three flows external to the repository resolve part of them.
+
+| Route | Function | Status |
 | --- | --- | --- |
-| 1 · The before | ◌ No baseline | To document: Scope, functions and audience |
-| 2 · What exists today | ● Seen | README read; code reviewed on 13 Nov 2026 |
-| 3 · The after | ◌ To validate | No before/after comparison |
-| 4 · The evidence | ● Seen | Access: open |
+| /api/chat | Free conversation about the library. | Declared in the code. |
+| /api/verify | Verify the person and guide access. | Declared in the code. |
+| /api/book | Book spaces. | Declared in the code. |
+| /api/renew | Renew a booking. | Declared in the code. |
+| /api/loan | Request a loan. | Declared in the code. |
+| /api/support | Channel support requests. | Declared in the code. |
+
+| Component | Detail |
+| --- | --- |
+| Interface | Website with floating bubble and chat window. |
+| Server | Six service routes, reviewed in the code on 13 November 2026. |
+| External flows | Three, named in the README; the systems they connect are yet to be specified. |
+| Planned integration | Koha, to renew, search for physical books and give information. |
+
+## 5. Results and available figures
+
+| Data point | Value | Date and source | How to read it |
+| --- | --- | --- | --- |
+| Service routes | 6 | 13 November 2026. Code and README. | Declared, not tested in operation. |
+| External flows named | 3 | 13 November 2026. README. | Dependencies outside the repository. |
+| Recorded tests | 0 | 13 November 2026. | No executed tests were found. |
+| Status in the dashboard | To be documented | 9 October 2026. Tracking dashboard. | No published link. |
+
+Librín does not yet have usage figures: no conversations, procedures or satisfaction have been measured. This sheet does not assume them.
+
+## 6. Impact on students, teaching staff and management
+
+| Group | Expected impact | Evidence to date |
+| --- | --- | --- |
+| Students | Resolve at any hour how to log in, book and renew, without waiting for a person. | No measurement; description of functions. |
+| Teaching staff | Consult services and databases from a single channel. | No measurement; description of functions. |
+| Management | Offload repetitive queries from the service desk and concentrate procedures in one channel. | No measurement. |
+
+The impacts are design expectations. They will be confirmed when the assistant is operating and usage records exist.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## How it was built (technical)
+## 7. Implementation, difficulties and continuity
 
-Only what the sources record; nothing is inferred.
+| Milestone | Date | Status |
+| --- | --- | --- |
+| Entry of the assistant in the tracking dashboard | 9 October 2026 | To be documented. |
+| Review of the code and the README | 13 November 2026 | Done. |
+| Demonstration with fictitious data for blind review | December 2026 | Published. |
 
-- ● A public code repository, read without signing in on 3 Dec 2026: an HTML interface plus a Node.js/Express server.
-- ● Per its README, the server calls the Groq API with the model llama-3.3-70b-versatile; the key is read from an environment variable. Earlier documentation described another provider and does not match the current server.
-- ● Declared dependencies: express, cors and dotenv.
-- ● Six POST routes: /api/chat, /api/verificar, /api/reserva, /api/renovar, /api/prestamo and /api/soporte.
-- ● Library operations depend on n8n flows kept outside the repository (local webhook on port 5678); the README names 3 flow routes for the 6 server routes.
-- ● The repository also holds a PHP connector and files from other proposals.
-- ● The README states that the instructions were not run during centralisation and that provider and model availability was not tested. No code was downloaded or run in this review.
+**Difficulties**
 
-**Not documented yet, to confirm with the owner:**
+- Operations depend on flows outside the repository.
+- There are no recorded executed tests.
+- There is no record of a public deployment or of who sustains it.
 
-- ◌ The n8n flows and their permissions
-- ◌ Whether it is deployed, and which implementation is kept (Express or the PHP connector)
-- ◌ Authentication, file exposure and CORS before any deployment
+**Continuity**
+
+- **Next steps:** document scope, functions and audience; confirm deployment, authentication and CORS; identify the three external flows and their owners; connect with Koha; test with fictitious data and define usage and resolution indicators.
+- **Sustainability:** define who hosts, updates and operates the assistant.
+- **Expansion:** add routes and services once the existing ones have been tested.
+- **Replication:** the interface can be reused in other library portals.
+
+## 8. Evidence for the application
+
+| Code | Evidence | What it supports | Access |
+| --- | --- | --- | --- |
+| E01 | Assistant README and code, reviewed on 13 November 2026. | Functions, routes and rules. | Internal. |
+| E02 | Tracking dashboard record, 9 October 2026. | "To be documented" status. | Internal. |
+| E03 | Demonstration with fictitious data. | Appearance and chat flows. | Public. |
+
+## 9. Data pending validation
+
+- Sheet code, start date and persons responsible.
+- Formal motivation and baseline of service before the assistant.
+- Approved scope, functions and audience.
+- Detail of the Koha integration: which operations, with what permissions and since when.
+- Identification of the three external flows, their owners and their status.
+- Public deployment, authentication and who sustains the service.
+- End-to-end tests with fictitious data.
+- Usage indicators: conversations, procedures completed, queries resolved without human intervention and satisfaction.
+- Budget, costs and team dedication.
 
 <p align="center"><img src="../assets/divider.svg" alt="" width="100%"></p>
 
-## What was seen, what is declared and what is missing
+## 10. Innovation narrative for WURI
 
-**● Seen**
+A digital library is open at all hours, but its service usually depends on staff schedules. Librín proposes an assistant that converses warmly and, by connecting to the library's system, resolves real requests: renewing, booking, searching for a physical book.
 
-- README read; code reviewed on 13 Nov 2026
+The innovation lies in joining two things that almost always come apart: free conversation and procedures guided with buttons, with built-in service rules and a mascot that makes the first contact friendly.
 
-**◐ Declared**
-
-- Operations depend on flows outside the repository
-
-**◌ To validate**
-
-- Deployment, authentication and CORS; test with fictitious data
+Today it is an initiative in documentation: the code exists and was reviewed, but there are still no tests or usage figures. The sheet presents it as such, as a design promise with a clear path to validation.
 
 ---
 
-A service, a link or a form existing is not taken as proof of results. Counts describe what was read, not impact.
+Everything above comes from the current technical sheet; items marked pending are not verified.
