@@ -6,7 +6,7 @@
 
 **Status:** ● In operation · **Pillar:** User experience · **Version:** 1.0 · **Data cut-off:** 4 December 2026
 
-**Data cut-off: 7 December 2026 (team statistics sheet)**
+**Data cut-off: 7 December 2026**
 
 > ApropIA brings together, in a single five-hour course, a path of five lessons, nine missions guided by a robot and an ethics section, so that each person learns to choose AI tools and to declare how they use them.
 
@@ -77,19 +77,19 @@ ApropIA is an introductory, hands-on course on the responsible use of artificial
 
 | Data point | Value | Date and source | How to read it |
 | --- | --- | --- | --- |
-| Enrolled in ApropIA | 818 | 29 Apr 2025 – 7 Dec 2026. Reported in the team statistics sheet (cut-off 7 December 2026). | Users reached (enrolled); not equivalent to completion. The platform participant list of 4 December 2026 also showed 818. |
+| Enrolled in ApropIA | 818 | 29 Apr 2025 – 7 Dec 2026. Cut-off 7 December 2026. | Users reached (enrolled); not equivalent to completion. The platform participant list of 4 December 2026 also showed 818. |
 | Enrolled in the dashboard | 741 | 9 October 2026. Library tracking dashboard. | Earlier figure; useful to see the evolution. |
 | Lessons | 5 | 3 December 2026. Lessons view. | Main path. |
 | Missions | 9 | 3 December 2026. Lessons view. | Not assigned to lessons in what was read. |
 | Announced duration | 5 hours | Course front page. | Announced, not measured. |
 | Certificate | 5 hours | Course front page. | Announced; requirements are yet to be confirmed. |
 | Numbered entries | 10 | Platform syllabus. | One of them is the attendance record, not a module. |
-| Learning experiences measured | 12 | Team statistics sheet, cut-off 7 December 2026. | ApropIA is one of the 12; the general sheet is no longer about ApropIA alone. |
-| Enrolled across the 12 experiences | 3,570 | Team statistics sheet, cut-off 7 December 2026. | Sum of the 12 rows; the total does not appear in the sheet. Replaces the figure of the earlier sheet. |
+| Learning experiences measured | 12 | Figures record, cut-off 7 December 2026. | ApropIA is one of the 12; the general sheet is no longer about ApropIA alone. |
+| Enrolled across the 12 experiences | 3,570 | Figures record, cut-off 7 December 2026. | Sum of the 12 rows; the total does not appear in the sheet. Replaces the figure of the earlier sheet. |
 
 **Learning experiences: enrolled (users reached) and period**
 
-Reported in the team statistics sheet; cut-off 7 December 2026.
+Cut-off 7 December 2026.
 
 | Experience | Enrolled | Creation date / period |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ An enrolment figure describes how many people registered; it does not measure co
 
 | Group | What the course offers | Evidence to date |
 | --- | --- | --- |
-| Students | A hands-on five-hour path to use AI with judgement in academic work and to declare its use. | 818 enrolled in ApropIA (team statistics sheet, 7 December 2026), with no breakdown by type of person; 3,570 enrolled across the 12 learning experiences. |
+| Students | A hands-on five-hour path to use AI with judgement in academic work and to declare its use. | 818 enrolled in ApropIA (7 December 2026), with no breakdown by type of person; 3,570 enrolled across the 12 learning experiences. |
 | Teaching staff | Guidance for choosing AI tools in writing, visual material and research, and for teaching their ethical use. | Course structure verified; no measurement of use by teaching staff. |
 | Management | Training open to administrative staff and a single experience with participant lists and grades. | Participant list consulted on 4 December 2026. |
 
@@ -130,7 +130,7 @@ There is still no measurement of learning or completion. For that reason this sh
 | Course renewal: front page, lesson path, missions, ethics and model selection | October 2026 | Published, according to the update planner's inventory. |
 | Verification of the structure on the platform | 3 December 2026 | Done with authorised access. |
 | Reading of the participant list | 4 December 2026 | 818 enrolled. |
-| Reading of the team statistics sheet | 7 December 2026 | 12 experiences, 3,570 enrolled; ApropIA 818. |
+| Reading of figures | 7 December 2026 | 12 experiences, 3,570 enrolled; ApropIA 818. |
 
 **Difficulties**
 
@@ -152,7 +152,7 @@ There is still no measurement of learning or completion. For that reason this sh
 | --- | --- | --- | --- |
 | E01 | Platform Lessons view, 3 December 2026. | Structure, lessons, missions and hours. | Institutional, restricted. |
 | E02 | Grades view, 4 December 2026. | 818 enrolled. | Institutional, restricted. |
-| E06 | Team statistics sheet, 7 December 2026. | 12 experiences, 3,570 enrolled; ApropIA 818 with its period. | Internal. |
+| E06 | Figures record, 7 December 2026. | 12 experiences, 3,570 enrolled; ApropIA 818 with its period. | Internal. |
 | E03 | Course update planner, October 2026. | Renewal and seven-phase plan. | Team's AI account. |
 | E04 | Tracking dashboard record, 9 October 2026. | Status and 741 enrolled. | Internal. |
 | E05 | Anonymous replica of the course prepared for blind review. | Appearance and walkthrough of the course. | Public. |
@@ -177,7 +177,7 @@ A university library usually teaches how to search, evaluate and cite informatio
 
 The innovation lies in how it does so: nine hands-on missions guided by an animated robot, an ethics section built into the path, criteria for choosing models according to the task and the link with the library's suite of agents, all on the platform where the community already learns and can get certified.
 
-Today the course is in operation and has 818 enrolled (29 Apr 2025 – 7 Dec 2026, team statistics sheet), within an offer of 12 learning experiences with 3,570 enrolled in total. What remains to be shown is how many people finish it and what they learn; that measurement is the next step, and the sheet says so openly instead of assuming it.
+Today the course is in operation and has 818 enrolled (29 Apr 2025 – 7 Dec 2026), within an offer of 12 learning experiences with 3,570 enrolled in total. What remains to be shown is how many people finish it and what they learn; that measurement is the next step, and the sheet says so openly instead of assuming it.
 
 ---
 

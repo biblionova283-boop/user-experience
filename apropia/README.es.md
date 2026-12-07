@@ -6,7 +6,7 @@
 
 **Estado:** ● En operación · **Pilar:** Experiencia de usuario · **Versión:** 1.0 · **Corte de datos:** 4 de diciembre de 2026
 
-**Fecha de corte de datos: 7 de diciembre de 2026 (hoja de estadística del equipo)**
+**Fecha de corte de datos: 7 de diciembre de 2026**
 
 > ApropIA reúne en un solo curso de cinco horas una ruta de cinco lecciones, nueve misiones guiadas por un robot y una sección de ética, para que cada persona aprenda a elegir herramientas de IA y a declarar cómo las usa.
 
@@ -77,19 +77,19 @@ ApropIA es un curso introductorio y práctico sobre el uso responsable de la int
 
 | Dato | Valor | Fecha y fuente | Cómo leerlo |
 | --- | --- | --- | --- |
-| Inscritos en ApropIA | 818 | 29 abr 2025 – 7 dic 2026. Reportado en la hoja de estadística del equipo (corte 7 de diciembre de 2026). | Usuarios alcanzados (inscritos); no equivale a finalización. La lista de participantes de la plataforma del 4 de diciembre de 2026 también mostraba 818. |
+| Inscritos en ApropIA | 818 | 29 abr 2025 – 7 dic 2026. Corte 7 de diciembre de 2026. | Usuarios alcanzados (inscritos); no equivale a finalización. La lista de participantes de la plataforma del 4 de diciembre de 2026 también mostraba 818. |
 | Inscritos en el panel | 741 | 9 de octubre de 2026. Panel de seguimiento de la biblioteca. | Cifra anterior; sirve para ver la evolución. |
 | Lecciones | 5 | 3 de diciembre de 2026. Vista de Lecciones. | Ruta principal. |
 | Misiones | 9 | 3 de diciembre de 2026. Vista de Lecciones. | No están asignadas a lecciones en lo leído. |
 | Duración anunciada | 5 horas | Portada del curso. | Anunciada, no medida. |
 | Certificado | 5 horas | Portada del curso. | Anunciado; los requisitos están por confirmar. |
 | Entradas numeradas | 10 | Temario de la plataforma. | Una de ellas es el registro de asistencia, no un módulo. |
-| Experiencias de aprendizaje medidas | 12 | Hoja de estadística del equipo, corte 7 de diciembre de 2026. | ApropIA es una de las 12; la ficha general ya no es solo de ApropIA. |
-| Inscritos en las 12 experiencias | 3.570 | Hoja de estadística del equipo, corte 7 de diciembre de 2026. | Suma de las 12 filas; el total no figura en la hoja. Reemplaza la cifra de la ficha anterior. |
+| Experiencias de aprendizaje medidas | 12 | Registro de cifras, corte 7 de diciembre de 2026. | ApropIA es una de las 12; la ficha general ya no es solo de ApropIA. |
+| Inscritos en las 12 experiencias | 3.570 | Registro de cifras, corte 7 de diciembre de 2026. | Suma de las 12 filas; el total no figura en la hoja. Reemplaza la cifra de la ficha anterior. |
 
 **Experiencias de aprendizaje: inscritos (usuarios alcanzados) y periodo**
 
-Reportado en la hoja de estadística del equipo; corte 7 de diciembre de 2026.
+Corte 7 de diciembre de 2026.
 
 | Experiencia | Inscritos | Fecha de creación / periodo |
 | --- | --- | --- |
@@ -115,7 +115,7 @@ Una cifra de inscritos describe cuántas personas se registraron; no mide finali
 
 | Grupo | Lo que el curso ofrece | Evidencia hasta hoy |
 | --- | --- | --- |
-| Estudiantes | Una ruta práctica de cinco horas para usar IA con criterio en trabajos académicos y declarar su uso. | 818 inscritos en ApropIA (hoja de estadística del equipo, 7 de diciembre de 2026), sin desglose por tipo de persona; 3.570 inscritos sumando las 12 experiencias de aprendizaje. |
+| Estudiantes | Una ruta práctica de cinco horas para usar IA con criterio en trabajos académicos y declarar su uso. | 818 inscritos en ApropIA (7 de diciembre de 2026), sin desglose por tipo de persona; 3.570 inscritos sumando las 12 experiencias de aprendizaje. |
 | Docentes | Orientación para elegir herramientas de IA en redacción, material visual e investigación, y para enseñar su uso ético. | Estructura del curso verificada; sin medición de uso por docentes. |
 | Gestión | Formación abierta al personal administrativo y una sola experiencia con listas de participantes y calificaciones. | Lista de participantes consultada el 4 de diciembre de 2026. |
 
@@ -130,7 +130,7 @@ Aún no hay medición de aprendizaje ni de finalización. Por eso esta ficha pre
 | Renovación del curso: portada, ruta de lecciones, misiones, ética y selección de modelos | Octubre de 2026 | Publicada, según el inventario del planificador de actualización. |
 | Verificación de la estructura en la plataforma | 3 de diciembre de 2026 | Realizada con acceso autorizado. |
 | Lectura de la lista de participantes | 4 de diciembre de 2026 | 818 inscritos. |
-| Lectura de la hoja de estadística del equipo | 7 de diciembre de 2026 | 12 experiencias, 3.570 inscritos; ApropIA 818. |
+| Lectura de cifras | 7 de diciembre de 2026 | 12 experiencias, 3.570 inscritos; ApropIA 818. |
 
 **Dificultades**
 
@@ -152,7 +152,7 @@ Aún no hay medición de aprendizaje ni de finalización. Por eso esta ficha pre
 | --- | --- | --- | --- |
 | E01 | Vista de Lecciones de la plataforma, 3 de diciembre de 2026. | Estructura, lecciones, misiones y horas. | Institucional, restringido. |
 | E02 | Vista de Calificaciones, 4 de diciembre de 2026. | 818 inscritos. | Institucional, restringido. |
-| E06 | Hoja de estadística del equipo, 7 de diciembre de 2026. | 12 experiencias, 3.570 inscritos; ApropIA 818 con su periodo. | Interno. |
+| E06 | Registro de cifras, 7 de diciembre de 2026. | 12 experiencias, 3.570 inscritos; ApropIA 818 con su periodo. | Interno. |
 | E03 | Planificador de actualización del curso, octubre de 2026. | Renovación y plan de siete fases. | Cuenta de IA del equipo. |
 | E04 | Registro del panel de seguimiento, 9 de octubre de 2026. | Estado y 741 inscritos. | Interno. |
 | E05 | Réplica anónima del curso preparada para la revisión ciega. | Apariencia y recorrido del curso. | Público. |
@@ -177,7 +177,7 @@ Una biblioteca universitaria suele enseñar a buscar, evaluar y citar informaci�
 
 La innovación está en cómo lo hace: nueve misiones prácticas guiadas por un robot animado, una sección de ética integrada en la ruta, criterios para escoger modelos según la tarea y la conexión con la suite de agentes de la biblioteca, todo en la plataforma donde la comunidad ya aprende y puede certificarse.
 
-Hoy el curso está en operación y suma 818 inscritos (29 abr 2025 – 7 dic 2026, hoja de estadística del equipo), dentro de una oferta de 12 experiencias de aprendizaje con 3.570 inscritos en total. Lo que falta demostrar es cuántas personas lo terminan y qué aprenden; esa medición es el siguiente paso, y la ficha lo dice abiertamente en lugar de suponerlo.
+Hoy el curso está en operación y suma 818 inscritos (29 abr 2025 – 7 dic 2026), dentro de una oferta de 12 experiencias de aprendizaje con 3.570 inscritos en total. Lo que falta demostrar es cuántas personas lo terminan y qué aprenden; esa medición es el siguiente paso, y la ficha lo dice abiertamente en lugar de suponerlo.
 
 ---
 
